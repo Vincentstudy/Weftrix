@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: aiops-config
+  namespace: aiops
+  labels:
+    app.kubernetes.io/name: aiops
+data:
+  # 数据目录（SQLite / dsh_home / workspace），以 PVC 持久化
+  AIOPS_DATA_DIR: "/data"
+  AIOPS_DATABASE_URL: "sqlite:////data/aiops.db"
+  AIOPS_DSH_HOME: "/data/dsh_home"
+  AIOPS_WORKSPACE: "/data/workspace"
+  # sdk | auto | local；镜像未装 deepseek-harness-sdk 时 auto 自动回退本地运行时
+  AIOPS_DSH_RUNTIME_MODE: "auto"
+  AIOPS_ADMIN_USER: "admin"

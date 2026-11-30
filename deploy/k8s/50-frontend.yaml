@@ -1,0 +1,63 @@
+# frontend：nginx 静态资源 + /api/ 反向代理到 backend:8000
+# 必须与 backend 同命名空间（Service 名解析依赖同 ns）
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: frontend
+  namespace: aiops
+  labels:
+    app.kubernetes.io/name: aiops
+    app: aiops-frontend
+spec:
+  replicas: 2   # 无状态，可扩缩
+  selector:
+    matchLabels:
+      app: aiops-frontend
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: aiops
+        app: aiops-frontend
+    spec:
+      containers:
+        - name: frontend
+          image: <registry>/aiops/frontend:v1.0.0   # TODO: 改为实际镜像地址与 tag
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 80
+          readinessProbe:
+            httpGet:
+              path: /
+              port: 80
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /
+              port: 80
+            initialDelaySeconds: 15
+            periodSeconds: 20
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              cpu: 500m
+              memory: 256Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: frontend
+  namespace: aiops
+  labels:
+    app.kubernetes.io/name: aiops
+    app: aiops-frontend
+spec:
+  selector:
+    app: aiops-frontend
+  ports:
+    - name: http
+      port: 80
+      targetPort: 80

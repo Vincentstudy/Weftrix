@@ -1,0 +1,43 @@
+# MySQL 部署覆盖文件（默认 docker-compose.yml 使用 SQLite）
+#
+# 用法：
+#   docker compose -f docker-compose.yml -f docker-compose.mysql.yml up -d --build
+#
+# 可选环境变量（写入 .env 或命令行前置）：
+#   MYSQL_IMAGE    MySQL 镜像，默认 mysql:8.4
+#   MYSQL_PASSWORD 业务账号密码，默认 aiops123
+#   MYSQL_ROOT_PASSWORD root 密码，默认 root123
+services:
+  mysql:
+    image: ${MYSQL_IMAGE:-mysql:8.4}
+    environment:
+      MYSQL_DATABASE: aiops
+      MYSQL_USER: aiops
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-aiops123}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-root123}
+      TZ: Asia/Shanghai
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_0900_ai_ci
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 20s
+    restart: unless-stopped
+
+  backend:
+    environment:
+      # 覆盖 Dockerfile 中的 SQLite 默认值；密码含特殊字符时需 URL 编码
+      AIOPS_DATABASE_URL: mysql+pymysql://aiops:${MYSQL_PASSWORD:-aiops123}@mysql:3306/aiops?charset=utf8mb4
+    depends_on:
+      mysql:
+        condition: service_healthy
+
+volumes:
+  mysql-data:

@@ -1,0 +1,666 @@
+// 暗色模式：令牌 + 业务页面局部适配
+html.dark {
+  color-scheme: dark;
+
+  --app-bg: #0f1115;
+  --app-bg-gradient: linear-gradient(180deg, #0f1115 0%, #12151b 100%);
+  --app-surface: #181b21;
+  --app-surface-soft: #1e2229;
+  --app-surface-hover: #232830;
+  --app-border: #2a2f38;
+  --app-border-strong: #3a4150;
+  --app-text-1: #e6eaf2;
+  --app-text-2: #aab4c3;
+  --app-text-3: #7d8798;
+  --app-shadow-sm: 0 1px 2px rgb(0 0 0 / 30%);
+  --app-shadow: 0 6px 22px rgb(0 0 0 / 35%);
+
+  --app-sidebar-bg: #161a20;
+  --app-header-bg: #161a20;
+  --app-tabbar-bg: #161a20;
+
+  body {
+    background-color: var(--app-bg);
+    color: var(--app-text-1);
+  }
+
+  // ---------------- 通用卡片与页面
+  .page-card,
+  .art-card,
+  .glass-card {
+    background: var(--app-surface) !important;
+    border-color: var(--app-border) !important;
+    box-shadow: var(--app-shadow-sm) !important;
+  }
+
+  .page-tabs {
+    background: var(--app-surface) !important;
+    border-color: var(--app-border) !important;
+  }
+
+  .page-tabs .pt-badge {
+    color: #fb923c !important;
+    background: rgb(234 88 12 / 18%) !important;
+  }
+
+  .market-card .mc-actions {
+    border-top-color: var(--app-border) !important;
+  }
+
+  .srv-page,
+  .plugin-page,
+  .chat-view {
+    background: var(--app-bg-gradient) !important;
+  }
+
+  .srv-page::before,
+  .srv-page::after,
+  .plugin-page::before,
+  .plugin-page::after {
+    opacity: 0.35;
+  }
+
+  // ---------------- 标题与文本
+  .hero-title,
+  .section-title,
+  .pc-name,
+  .detail-title,
+  .chat-title,
+  .page-header h2,
+  .flow-node .fn-text span,
+  .dt-name {
+    color: var(--app-text-1) !important;
+  }
+
+  .page-desc,
+  .pc-desc,
+  .dt-desc,
+  .detail-desc,
+  .chat-subtitle,
+  .pc-sub,
+  .flow-node .fn-text small,
+  .form-tip,
+  .upload-tip {
+    color: var(--app-text-3) !important;
+  }
+
+  // ---------------- 胶囊 / 区块 / 代码
+  .meta-chip {
+    color: var(--app-text-2) !important;
+    background: rgb(255 255 255 / 5%) !important;
+    border-color: var(--app-border) !important;
+  }
+
+  .flow-strip {
+    background: rgb(255 255 255 / 3%) !important;
+    border-color: var(--app-border) !important;
+  }
+
+  .flow-node {
+    background: var(--app-surface-soft) !important;
+    border-color: var(--app-border) !important;
+  }
+
+  .url-box,
+  .pc-prompt,
+  .detail-tool,
+  .code-block,
+  .config-head,
+  .upload-area .el-upload-dragger {
+    color: var(--app-text-2) !important;
+    background: var(--app-surface-soft) !important;
+    border-color: var(--app-border) !important;
+  }
+
+  .pc-prompt,
+  .code-block {
+    color: var(--app-text-2) !important;
+  }
+
+  .tool-chip {
+    color: var(--app-text-2) !important;
+    background: var(--app-primary-softer) !important;
+    border-color: var(--app-primary-soft) !important;
+  }
+
+  .pc-actions {
+    border-top-color: var(--app-border) !important;
+  }
+
+  // ---------------- 对话
+  .message-bubble {
+    color: var(--app-text-1) !important;
+    background: var(--app-surface) !important;
+    border-color: var(--app-border) !important;
+  }
+
+  .message.user .message-bubble {
+    color: var(--app-text-1) !important;
+    background: var(--app-surface-soft) !important;
+    border-color: var(--app-border) !important;
+  }
+
+  .message-meta .message-time,
+  .message-role {
+    color: var(--app-text-3) !important;
+  }
+
+  .message-bubble h1,
+  .message-bubble h2,
+  .message-bubble h3,
+  .message-bubble h4,
+  .message-bubble p,
+  .message-bubble li,
+  .message-bubble td,
+  .message-bubble strong {
+    color: var(--app-text-1);
+  }
+
+  .message-bubble table {
+    border-color: var(--app-border) !important;
+  }
+
+  .message-bubble th {
+    color: var(--app-text-1) !important;
+    background: var(--app-surface-soft) !important;
+  }
+
+  .message-bubble td {
+    border-color: var(--app-border) !important;
+  }
+
+  .message-bubble code {
+    color: #ffb86b;
+    background: rgb(255 255 255 / 6%);
+  }
+
+  .message-bubble pre {
+    background: #11141a !important;
+    border-color: var(--app-border) !important;
+  }
+
+  // ---------------- 表单 / 上传
+  .el-dialog,
+  .el-drawer {
+    background: var(--app-surface);
+  }
+
+  .el-dialog__title,
+  .el-drawer__header {
+    color: var(--app-text-1);
+  }
+
+  .divider-text,
+  .pc-author,
+  .pc-version,
+  .detail-key {
+    color: var(--app-text-3) !important;
+  }
+
+  // ---------------- MCP 客户端页
+  .mcp-page {
+    background: var(--app-bg-gradient) !important;
+  }
+
+  .mcp-page .page-title,
+  .mcp-page .name-text {
+    color: var(--app-text-1) !important;
+  }
+
+  .mcp-page .mono,
+  .mcp-page .page-desc {
+    color: var(--app-text-3) !important;
+  }
+
+  .mcp-page .server-table th.el-table__cell {
+    color: var(--app-text-2) !important;
+    background: var(--app-surface-soft) !important;
+  }
+
+  .mcp-page .server-icon.off,
+  .mcp-page .tool-count.disabled {
+    color: var(--app-text-3) !important;
+    background: var(--app-surface-soft) !important;
+  }
+
+  .mcp-page .conn-chip {
+    background: var(--app-surface-soft) !important;
+    border-color: var(--app-border) !important;
+  }
+
+  .mcp-page .conn-text {
+    color: var(--app-text-2) !important;
+  }
+
+  // MCP 工具弹窗（teleport 到 body）
+  .tools-dialog .tdh-title {
+    color: var(--app-text-1) !important;
+  }
+
+  .tools-dialog .tdh-sub,
+  .tools-dialog .tool-desc {
+    color: var(--app-text-3) !important;
+  }
+
+  .tools-dialog .tool-name {
+    color: var(--app-text-1) !important;
+  }
+
+  .tools-dialog .tool-card {
+    background: var(--app-surface-soft) !important;
+    border-color: var(--app-border) !important;
+  }
+
+  .tools-dialog .tool-full {
+    color: var(--app-primary) !important;
+    background: var(--app-primary-softer) !important;
+  }
+
+  // ---------------- 定时任务弹窗（teleport 到 body）
+  .schedule-dialog {
+    .dlg-head h3 {
+      color: var(--app-text-1) !important;
+    }
+
+    .dlg-head p,
+    .side-tip {
+      color: var(--app-text-3) !important;
+    }
+
+    .field-label {
+      color: var(--app-text-2) !important;
+    }
+
+    .freq-text {
+      color: var(--app-text-2) !important;
+    }
+
+    .prompt-box {
+      border-color: var(--app-border) !important;
+    }
+
+    .prompt-tools {
+      background: var(--app-surface-soft) !important;
+      border-top-color: var(--app-border) !important;
+    }
+
+    .side-card {
+      background: var(--app-surface-soft) !important;
+      border-color: var(--app-border) !important;
+    }
+
+    .side-state {
+      color: var(--app-text-3) !important;
+    }
+
+    .side-state.on {
+      color: #22c55e !important;
+    }
+  }
+
+  .task-expert {
+    color: #c4b5fd !important;
+    background: rgb(124 58 237 / 22%) !important;
+  }
+
+  // ---------------- Preset / 轨迹
+  .preset-name {
+    color: var(--app-text-1) !important;
+  }
+
+  .preset-desc {
+    color: var(--app-text-3) !important;
+  }
+
+  .preset-prompt {
+    color: var(--app-text-2) !important;
+    background: var(--app-surface-soft) !important;
+  }
+
+  .run-result .result-text {
+    color: var(--app-text-1) !important;
+    background: var(--app-surface-soft) !important;
+  }
+
+  .payload {
+    color: var(--app-text-2) !important;
+    background: var(--app-surface-soft) !important;
+    border-color: var(--app-border) !important;
+  }
+
+  .seq {
+    color: var(--app-text-3) !important;
+  }
+
+  // ---------------- 对话输入区
+  .composer {
+    background: var(--app-surface) !important;
+    border-color: var(--app-border) !important;
+  }
+
+  .composer-textarea .el-textarea__inner {
+    color: var(--app-text-1) !important;
+  }
+
+  .composer .icon-btn {
+    color: var(--app-text-2) !important;
+
+    &:hover {
+      background: var(--app-surface-hover) !important;
+    }
+  }
+
+  // ---------------- 对话正文细节
+  .message-bubble table {
+    background: var(--app-surface) !important;
+  }
+
+  .message-bubble .table-wrap {
+    background: var(--app-surface) !important;
+    border-color: var(--app-border) !important;
+    box-shadow: var(--app-shadow-sm) !important;
+  }
+
+  .message-bubble td {
+    color: var(--app-text-2) !important;
+  }
+
+  .message-bubble td:first-child {
+    color: var(--app-text-1) !important;
+  }
+
+  .message-bubble tbody tr:nth-child(even) td {
+    background: var(--app-surface-soft) !important;
+  }
+
+  .message-bubble tbody tr:hover td {
+    background: var(--app-surface-hover) !important;
+  }
+
+  .message-bubble blockquote {
+    color: var(--app-text-2) !important;
+    background: var(--app-primary-softer) !important;
+    border-left-color: var(--app-primary) !important;
+  }
+
+  .message-bubble hr {
+    border-top-color: var(--app-border) !important;
+  }
+
+  // ---------------- 对话页框架（头部 / 面板）
+  .chat-main {
+    background: var(--app-surface) !important;
+    border-color: var(--app-border) !important;
+    box-shadow: var(--app-shadow) !important;
+  }
+
+  .chat-header {
+    background: transparent !important;
+    border-bottom-color: var(--app-border) !important;
+  }
+
+  .chat-header-icon {
+    color: #a5b4fc !important;
+    background: rgb(99 102 241 / 18%) !important;
+  }
+
+  .chat-title {
+    color: var(--app-text-1) !important;
+  }
+
+  .chat-subtitle {
+    color: var(--app-text-3) !important;
+  }
+
+  .header-tools {
+    background: var(--app-surface-soft) !important;
+    border-color: var(--app-border) !important;
+    box-shadow: none !important;
+  }
+
+  .header-tools .ws-trigger {
+    color: var(--app-text-2) !important;
+
+    &:hover {
+      color: #c7d2fe !important;
+      background: var(--app-surface-hover) !important;
+      box-shadow: 0 0 0 1px var(--app-border) inset !important;
+    }
+
+    &.bound {
+      color: #c7d2fe !important;
+      background: var(--app-primary-softer) !important;
+    }
+  }
+
+  .header-divider {
+    background: var(--app-border-strong) !important;
+  }
+
+  .header-select .el-select__wrapper {
+    background: var(--app-surface-soft) !important;
+    box-shadow: 0 0 0 1px var(--app-border) inset !important;
+
+    &:hover,
+    &.is-focused {
+      background: var(--app-surface-hover) !important;
+      box-shadow: 0 0 0 1px var(--app-border-strong) inset !important;
+    }
+  }
+
+  .header-select .el-select__selected-item {
+    color: var(--app-text-1) !important;
+  }
+
+  .header-select .el-select__placeholder {
+    color: var(--app-text-2) !important;
+  }
+
+  .header-select .el-select__suffix {
+    color: var(--app-text-3) !important;
+  }
+
+  .team-hint {
+    color: #c7d2fe !important;
+    background: rgb(99 102 241 / 18%) !important;
+    border-color: rgb(129 140 248 / 35%) !important;
+  }
+
+  // 顶部下拉弹层挂在 body 上
+  .chat-header-popper.el-select__popper {
+    background: var(--app-surface) !important;
+    border-color: var(--app-border) !important;
+    box-shadow: var(--app-shadow) !important;
+
+    .el-select-dropdown__item {
+      color: var(--app-text-1) !important;
+
+      &.is-hovering {
+        background: var(--app-surface-hover) !important;
+      }
+
+      &.is-selected {
+        color: var(--app-primary) !important;
+      }
+    }
+
+    .header-opt-name {
+      color: var(--app-text-1) !important;
+    }
+
+    .header-opt-meta {
+      color: var(--app-text-3) !important;
+    }
+  }
+
+  // ---------------- 消息流细节
+  .empty-state .empty-title {
+    color: var(--app-text-1) !important;
+  }
+
+  .empty-state .empty-desc {
+    color: var(--app-text-3) !important;
+
+    strong {
+      color: #7dd3fc !important;
+    }
+  }
+
+  .thinking-card {
+    background: linear-gradient(135deg, rgb(14 165 233 / 10%) 0%, rgb(99 102 241 / 10%) 100%) !important;
+    border-color: rgb(56 189 248 / 25%) !important;
+
+    .thinking-title {
+      color: var(--app-text-1) !important;
+    }
+
+    .thinking-summary,
+    .thinking-toggle {
+      color: var(--app-text-3) !important;
+    }
+
+    .reasoning-text {
+      color: var(--app-text-2) !important;
+      border-left-color: rgb(56 189 248 / 35%) !important;
+    }
+  }
+
+  .ask-card {
+    background: var(--app-surface-soft) !important;
+    border-color: var(--app-border-strong) !important;
+
+    &.answered,
+    &.skipped,
+    &.timeout {
+      background: var(--app-surface) !important;
+    }
+  }
+
+  .tool-call-item {
+    background: var(--app-surface-soft) !important;
+    border-color: var(--app-border) !important;
+
+    .tool-call-name {
+      color: var(--app-text-1) !important;
+    }
+
+    .tool-call-result {
+      color: var(--app-text-2) !important;
+      border-top-color: var(--app-border) !important;
+    }
+  }
+
+  .msg-token-usage {
+    color: var(--app-text-3) !important;
+  }
+
+  .msg-action-btn {
+    color: var(--app-text-2) !important;
+
+    &:hover {
+      color: #a5b4fc !important;
+      background: rgb(99 102 241 / 16%) !important;
+    }
+  }
+
+  .run-state {
+    background: var(--app-surface-soft) !important;
+    border-color: var(--app-border) !important;
+
+    &__head {
+      color: var(--app-text-2) !important;
+    }
+
+    .stat {
+      color: var(--app-text-2) !important;
+      background: var(--app-surface-hover) !important;
+    }
+
+    &__empty {
+      color: var(--app-text-3) !important;
+    }
+
+    &.running {
+      color: #6ee7b7 !important;
+      background: rgb(16 185 129 / 12%) !important;
+      border-color: rgb(16 185 129 / 30%) !important;
+    }
+
+    &.ok {
+      background: rgb(34 197 94 / 10%) !important;
+      border-color: rgb(34 197 94 / 28%) !important;
+
+      .status-text {
+        color: #86efac !important;
+      }
+    }
+
+    &.failed {
+      background: rgb(239 68 68 / 10%) !important;
+      border-color: rgb(239 68 68 / 28%) !important;
+
+      .status-text {
+        color: #fca5a5 !important;
+      }
+    }
+
+    &.timeout {
+      background: rgb(245 158 11 / 10%) !important;
+      border-color: rgb(245 158 11 / 28%) !important;
+
+      .status-text {
+        color: #fcd34d !important;
+      }
+    }
+  }
+
+  .run-hint {
+    color: var(--app-text-3) !important;
+    background: var(--app-surface-soft) !important;
+    border-color: var(--app-border) !important;
+  }
+
+  .web-sources {
+    background: rgb(99 102 241 / 10%) !important;
+    border-color: rgb(129 140 248 / 28%) !important;
+  }
+
+  .web-sources-head {
+    color: #c7d2fe !important;
+  }
+
+  .web-sources-engine {
+    color: #c7d2fe !important;
+    background: rgb(99 102 241 / 22%) !important;
+  }
+
+  .web-sources-count {
+    color: var(--app-text-3) !important;
+  }
+
+  .web-source-item {
+    background: var(--app-surface) !important;
+
+    &:hover {
+      background: var(--app-surface-hover) !important;
+    }
+  }
+
+  .web-source-index {
+    color: #c7d2fe !important;
+    background: rgb(99 102 241 / 22%) !important;
+  }
+
+  .web-source-title {
+    color: var(--app-text-1) !important;
+  }
+
+  .web-source-snippet {
+    color: var(--app-text-3) !important;
+  }
+
+  // ---------------- 输入区
+  .composer-hint {
+    color: var(--app-text-3) !important;
+  }
+}

@@ -1,0 +1,208 @@
+// Teek 风格设计令牌 + 基础样式
+:root {
+  color-scheme: light;
+
+  // 主题色（运行时由 store 覆盖）
+  --app-primary: #5d87ff;
+  --app-primary-soft: rgb(93 135 255 / 10%);
+  --app-primary-softer: rgb(93 135 255 / 6%);
+  --app-primary-shadow: rgb(93 135 255 / 22%);
+
+  // 背景与表面
+  --app-bg: #f5f7fa;
+  --app-bg-gradient: linear-gradient(180deg, #f7f9fc 0%, #f2f5fa 100%);
+  --app-surface: #fff;
+  --app-surface-soft: #f8fafc;
+  --app-surface-hover: #f2f6fc;
+  --app-border: #e8ebf0;
+  --app-border-strong: #d8dfe9;
+
+  // 文本层级
+  --app-text-1: #1f2d3d;
+  --app-text-2: #5b6b7f;
+  --app-text-3: #8a97a8;
+
+  // 圆角与阴影
+  --app-radius-sm: 8px;
+  --app-radius: 10px;
+  --app-radius-lg: 14px;
+  --app-shadow-sm: 0 1px 2px rgb(16 24 40 / 4%);
+  --app-shadow: 0 4px 18px rgb(16 24 40 / 6%);
+  --app-shadow-lg: 0 12px 32px rgb(16 24 40 / 10%);
+
+  // 布局骨架
+  --app-sidebar-bg: #fff;
+  --app-header-bg: #fff;
+  --app-tabbar-bg: #fff;
+  --app-sidebar-width: 232px;
+  --app-sidebar-collapsed-width: 68px;
+  --app-header-height: 58px;
+
+  // 兼容旧变量
+  --art-bg-color: var(--app-bg);
+  --art-card-radius: var(--app-radius);
+  --art-menu-active: var(--app-primary);
+}
+
+.light {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family:
+    'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', 'PingFang SC',
+    'Hiragino Sans GB', 'Source Han Sans SC', 'Microsoft YaHei', Arial, sans-serif;
+  color: var(--app-text-1);
+  background-color: var(--app-bg);
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.25s, color 0.25s;
+}
+
+// ---------------------------------------------------------------- 通用容器
+.page-container {
+  height: 100%;
+  padding: 16px;
+  overflow: auto;
+  background: transparent;
+}
+
+.page-card,
+.art-card {
+  padding: 16px 20px;
+  background: var(--app-surface);
+  border: 1px solid var(--app-border);
+  border-radius: var(--app-radius);
+  box-shadow: var(--app-shadow-sm);
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+
+  h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--app-text-1);
+  }
+}
+
+// ---------------------------------------------------------------- 滚动条
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--app-border-strong);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--app-text-3);
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+// ---------------------------------------------------------------- Element Plus 微调
+.el-button {
+  border-radius: var(--app-radius-sm);
+}
+
+.el-input__wrapper,
+.el-textarea__inner,
+.el-select__wrapper {
+  border-radius: var(--app-radius-sm);
+}
+
+.el-card {
+  border-color: var(--app-border);
+  border-radius: var(--app-radius);
+  box-shadow: var(--app-shadow-sm);
+}
+
+.el-dialog {
+  border-radius: var(--app-radius-lg);
+}
+
+/* 市场插件安装后的生效范围提示弹窗 */
+.market-plugin-hint {
+  max-width: 460px !important;
+  border-radius: 14px !important;
+  overflow: hidden;
+
+  .el-message-box__header {
+    padding: 14px 18px 0;
+  }
+
+  .el-message-box__title {
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    color: #0f172a !important;
+  }
+
+  .el-message-box__content {
+    padding: 14px 18px 4px !important;
+  }
+
+  .el-message-box__btns {
+    padding: 10px 18px 16px;
+  }
+
+  .el-button--primary {
+    background: linear-gradient(135deg, #5b4cf0, #8b7cf6) !important;
+    border: none !important;
+    padding: 8px 22px !important;
+    font-weight: 600 !important;
+  }
+}
+
+.el-drawer {
+  --el-drawer-padding-primary: 20px;
+}
+
+.el-table {
+  --el-table-border-color: var(--app-border);
+  --el-table-header-bg-color: var(--app-surface-soft);
+  --el-table-header-text-color: var(--app-text-2);
+
+  th.el-table__cell {
+    font-weight: 600;
+  }
+}
+
+.el-tag {
+  border-radius: 6px;
+}
+
+// ---------------------------------------------------------------- 路由过渡
+.fade-slide-enter-active,
+.fade-slide-leave-active {
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.fade-slide-enter-from {
+  opacity: 0;
+  transform: translateY(6px);
+}
+
+.fade-slide-leave-to {
+  opacity: 0;
+  transform: translateY(-4px);
+}

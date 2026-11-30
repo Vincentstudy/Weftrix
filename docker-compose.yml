@@ -1,0 +1,63 @@
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "${BACKEND_PORT:-8000}:8000"
+    volumes:
+      - aiops-data:/data
+    environment:
+      # local=本地运行时（默认，无需 dsh）；sdk=真实 dsh 运行时；auto=装了就优先 SDK
+      AIOPS_DSH_RUNTIME_MODE: ${AIOPS_DSH_RUNTIME_MODE:-local}
+      AIOPS_SECRET_KEY: ${AIOPS_SECRET_KEY:-}
+      AIOPS_ADMIN_USER: ${AIOPS_ADMIN_USER:-admin}
+      AIOPS_ADMIN_PASSWORD: ${AIOPS_ADMIN_PASSWORD:-}
+      # 自有知识库向量库（Weaviate）：容器内通过服务名访问
+      AIOPS_WEAVIATE_URL: http://weaviate:8086
+      AIOPS_WEAVIATE_GRPC: weaviate:50051
+      # 开启 Weaviate 鉴权后填入 API Key
+      AIOPS_WEAVIATE_API_KEY: ""
+    depends_on:
+      weaviate:
+        condition: service_started
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3).read()"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "${WEB_PORT:-8080}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+  # 自有知识库向量库：向量由平台计算（vectorizer=none），Weaviate 只负责存储与近邻检索
+  weaviate:
+    image: swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/semitechnologies/weaviate:1.39.2
+    command:
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8086"
+      - --scheme
+      - http
+    ports:
+      - "${WEAVIATE_HTTP_PORT:-8086}:8086"   # HTTP API（REST）
+      - "${WEAVIATE_GRPC_PORT:-50051}:50051" # gRPC
+    volumes:
+      - weaviate-data:/var/lib/weaviate
+    restart: on-failure:0
+    environment:
+      QUERY_DEFAULTS_LIMIT: 25
+      AUTHENTICATION_ANONYMOUS_ACCESS_ENABLED: "true"
+      PERSISTENCE_DATA_PATH: "/var/lib/weaviate"
+      CLUSTER_HOSTNAME: "node1"
+
+volumes:
+  aiops-data:
+  weaviate-data:

@@ -1,0 +1,43 @@
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+exclude = [
+    "__pycache__",
+    ".venv",
+    "venv",
+    "dist",
+    "build",
+    ".pytest_cache",
+    ".ruff_cache",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "BLE"]
+ignore = [
+    # 存量代码迁移期：允许超长行，后续逐步收敛
+    "E501",
+    # FastAPI 的 Depends()/Query() 等作为默认参数是框架惯例
+    "B008",
+]
+
+[tool.ruff.lint.per-file-ignores]
+# 测试与迁移期脚本允许更宽松的写法
+"tests/**/*.py" = ["B011", "BLE001"]
+"scripts/**/*.py" = ["BLE001"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+line-ending = "lf"
+
+[tool.mypy]
+python_version = "3.11"
+ignore_missing_imports = true
+check_untyped_defs = true
+no_implicit_optional = true
+warn_unused_ignores = false
+warn_redundant_casts = true
+warn_unused_configs = true
+# 首期只对核心包做类型检查，存量业务模块逐步纳入
+files = ["app/core"]

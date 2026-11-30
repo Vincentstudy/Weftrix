@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weftrix 品牌标识</title>
+    <style>
+      :root {
+        --ink: #17181b;
+        --muted: #7b92a2;
+        --accent: #5fe3d0;
+        --line: rgba(126, 179, 214, 0.18);
+        font-family: "Inter", "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 48px 40px;
+        color: var(--ink);
+        background: #f4f2ec;
+      }
+
+      header {
+        max-width: 1040px;
+        margin: 0 auto 28px;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: 24px;
+        letter-spacing: 0.02em;
+      }
+
+      header p {
+        margin: 0;
+        font-size: 13px;
+        line-height: 1.8;
+        color: #6c6f75;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+        max-width: 1040px;
+        margin: 0 auto;
+      }
+
+      .stage {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        padding: 36px 32px;
+        border-radius: 14px;
+        border: 1px solid rgba(23, 24, 27, 0.08);
+      }
+
+      .stage--dark {
+        color: #eaf4fa;
+        background:
+          radial-gradient(60% 80% at 18% 20%, rgba(56, 138, 190, 0.24), transparent 65%),
+          #060a11;
+        border-color: rgba(126, 179, 214, 0.22);
+      }
+
+      .stage--light {
+        color: #17181b;
+        background: #fffefb;
+      }
+
+      .stage img {
+        width: 72px;
+        height: 72px;
+        flex-shrink: 0;
+      }
+
+      .lockup {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+      }
+
+      .lockup strong {
+        font-family: "Bahnschrift", "DIN Alternate", "Segoe UI", sans-serif;
+        font-size: 30px;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        line-height: 1;
+      }
+
+      .lockup span {
+        font-family: "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+        font-size: 9.5px;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        opacity: 0.55;
+      }
+
+      .scales {
+        max-width: 1040px;
+        margin: 20px auto 0;
+        padding: 28px 32px;
+        background: #fffefb;
+        border: 1px solid rgba(23, 24, 27, 0.08);
+        border-radius: 14px;
+      }
+
+      .scales h2 {
+        margin: 0 0 20px;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        color: #6c6f75;
+        text-transform: uppercase;
+      }
+
+      .scale-row {
+        display: flex;
+        align-items: flex-end;
+        gap: 28px;
+        flex-wrap: wrap;
+      }
+
+      .scale-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        font-family: "JetBrains Mono", Consolas, monospace;
+        font-size: 10px;
+        color: #8b8d92;
+      }
+
+      .scale-item img {
+        display: block;
+        border-radius: 22%;
+      }
+
+      .notes {
+        max-width: 1040px;
+        margin: 24px auto 0;
+        font-size: 12.5px;
+        line-height: 2;
+        color: #6c6f75;
+      }
+
+      .notes b {
+        color: #17181b;
+      }
+
+      @media (width <= 760px) {
+        body {
+          padding: 28px 20px;
+        }
+
+        .grid {
+          grid-template-columns: 1fr;
+        }
+
+        .stage {
+          padding: 28px 24px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Weftrix 品牌标识</h1>
+      <p>折面丝带 W：四段折面在同一条丝带上转折，青绿到冰蓝依次过渡。适用于深色控制台、浅色文档与浏览器图标。</p>
+    </header>
+
+    <section class="grid">
+      <div class="stage stage--dark">
+        <img src="../frontend/public/logo.png" alt="Weftrix logo" />
+        <div class="lockup">
+          <strong>Weftrix</strong>
+          <span>Intelligent Agent Platform</span>
+        </div>
+      </div>
+
+      <div class="stage stage--light">
+        <img src="../frontend/public/logo.png" alt="Weftrix logo" />
+        <div class="lockup">
+          <strong>Weftrix</strong>
+          <span>Intelligent Agent Platform</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="scales">
+      <h2>Scale</h2>
+      <div class="scale-row">
+        <div class="scale-item">
+          <img src="../frontend/public/logo.png" alt="" width="16" height="16" />
+          <span>16</span>
+        </div>
+        <div class="scale-item">
+          <img src="../frontend/public/logo.png" alt="" width="24" height="24" />
+          <span>24</span>
+        </div>
+        <div class="scale-item">
+          <img src="../frontend/public/logo.png" alt="" width="32" height="32" />
+          <span>32</span>
+        </div>
+        <div class="scale-item">
+          <img src="../frontend/public/logo.png" alt="" width="48" height="48" />
+          <span>48</span>
+        </div>
+        <div class="scale-item">
+          <img src="../frontend/public/logo.png" alt="" width="96" height="96" />
+          <span>96</span>
+        </div>
+      </div>
+    </section>
+
+    <p class="notes">
+      <b>构成：</b>W 取自 Weftrix 首字母，一条连续丝带经过四次折面转折，形成编织般的明暗节奏；青绿到冰蓝的冷色过渡对应平台「可观测、可治理」的视觉体系。
+    </p>
+  </body>
+</html>

@@ -1,0 +1,80 @@
+# backend：FastAPI + dsh 运行时
+# 注意 1：Service 名必须为 backend —— 前端镜像 nginx 上游写死 http://backend:8000
+# 注意 2：SQLite 单写者，replicas 固定 1，策略用 Recreate 防止滚动期双写
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: backend
+  namespace: aiops
+  labels:
+    app.kubernetes.io/name: aiops
+    app: aiops-backend
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app: aiops-backend
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: aiops
+        app: aiops-backend
+    spec:
+      containers:
+        - name: backend
+          image: <registry>/aiops/backend:v1.0.0   # TODO: 改为实际镜像地址与 tag
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8000
+          envFrom:
+            - configMapRef:
+                name: aiops-config
+            - secretRef:
+                name: aiops-secret
+          volumeMounts:
+            - name: data
+              mountPath: /data
+          readinessProbe:
+            httpGet:
+              path: /api/health
+              port: 8000
+            initialDelaySeconds: 10
+            periodSeconds: 10
+            timeoutSeconds: 3
+          livenessProbe:
+            httpGet:
+              path: /api/health
+              port: 8000
+            initialDelaySeconds: 30
+            periodSeconds: 30
+            timeoutSeconds: 3
+          resources:
+            requests:
+              cpu: 250m
+              memory: 512Mi
+            limits:
+              cpu: "2"
+              memory: 2Gi
+      volumes:
+        - name: data
+          persistentVolumeClaim:
+            claimName: aiops-data
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: backend   # 名称不可改：前端 nginx 上游为 http://backend:8000
+  namespace: aiops
+  labels:
+    app.kubernetes.io/name: aiops
+    app: aiops-backend
+spec:
+  selector:
+    app: aiops-backend
+  ports:
+    - name: http
+      port: 8000
+      targetPort: 8000

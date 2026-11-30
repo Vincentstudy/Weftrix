@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: aiops-data
+  namespace: aiops
+  labels:
+    app.kubernetes.io/name: aiops
+spec:
+  accessModes:
+    - ReadWriteOnce   # 单节点单 Pod 读写：SQLite 单写者，backend 必须 1 副本
+  resources:
+    requests:
+      storage: 10Gi
+  # storageClassName: <your-sc>   # 集群默认 StorageClass 可用时留空；否则显式指定或先建静态 PV
