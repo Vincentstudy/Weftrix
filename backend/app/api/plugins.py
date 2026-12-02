@@ -111,7 +111,7 @@ _SAMPLES = [
         "key": "answer-marker",
         "name": "回答标记插件",
         "version": "1.0.0",
-        "author": "Weftrix 平台",
+        "author": "LiAgent 平台",
         "description": "在每次回答末尾追加固定标记，便于验证插件是否在某个 Preset 生效。",
         "kind": "prompt",
         "source": "local",
@@ -123,7 +123,7 @@ _SAMPLES = [
         "key": "platform-health",
         "name": "平台健康检查插件",
         "version": "1.0.0",
-        "author": "Weftrix 平台",
+        "author": "LiAgent 平台",
         "description": "声明一个可被模型调用的 HTTP 工具，实时读取平台健康状态接口。",
         "kind": "tool",
         "source": "upload",
@@ -132,7 +132,7 @@ _SAMPLES = [
         "tools": [
             {
                 "name": "platform_health",
-                "description": "读取 Weftrix 平台 /api/health 健康状态",
+                "description": "读取 LiAgent 平台 /api/health 健康状态",
                 "parameters": {"type": "object", "properties": {}, "required": []},
                 "request": {"method": "GET", "url": "http://127.0.0.1:8000/api/health", "timeout": 10},
             }

@@ -179,8 +179,8 @@ def test_chat_mcp_tool_bridge(client):
 
     assert tool_call is not None and tool_call["tool"] == "mcp__platform__platform_info"
     assert tool_result is not None and tool_result["is_error"] is False
-    assert "Weftrix" in tool_result["content"]
-    assert "Weftrix" in final
+    assert "LiAgent" in tool_result["content"]
+    assert "LiAgent" in final
 
     # 轨迹持久化包含工具事件
     traces = client.get(f"/api/traces/sessions/{session_id}").json()

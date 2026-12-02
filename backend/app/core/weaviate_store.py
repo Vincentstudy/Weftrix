@@ -168,7 +168,7 @@ def ensure_class(name: str) -> bool:
         return False
     body = {
         "class": name,
-        "description": "Weftrix 平台自有知识库切片（向量由平台计算）",
+        "description": "LiAgent 平台自有知识库切片（向量由平台计算）",
         "vectorizer": "none",
         "properties": PROPERTIES,
     }

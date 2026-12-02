@@ -1,22 +1,18 @@
-<img src="frontend/public/logo.png" width="72" alt="Weftrix" />
+<img src="frontend/public/logo.png" width="72" alt="LiAgent" />
 
-## Weftrix Agent Platform
+## LiAgent Agent Platform
 
-[简体中文](README.md) · **English**
+**English** · [简体中文](README.md)
 
 A self-hosted general-purpose agent platform built on DeepSeek Harness (DSH).
 
-[**🚀 Quick Start**](#quick-start) · [**🧩 Core Capabilities**](#core-capabilities) · [**📖 Feature Guide**](#feature-guide) · [**🏗 Architecture**](#architecture) · [**🧪 Testing**](#testing)
-
-![Version](https://img.shields.io/badge/version-v0.1.0-blue)
-
-If Weftrix helps you, please click **Star** in the upper-right corner to support the project.
-
-Weftrix brings DSH Agents from development experiments into team production: on top of the official DSH Runtime, Skills, Tools and MCP ecosystem, it provides a deployable workspace, enterprise knowledge base, identity and access control, admin console, audit governance and file delivery.
-
-> **In one sentence:** DSH runs the Agent; Weftrix turns the Agent into a deployable, manageable product.
-
-This repository contains the self-hosted edition of Weftrix: a Vue 3 workspace, a FastAPI backend and a DSH runtime adapter layer.
+> **Fork notice: LiAgent is a fork of Weftrix, not an original project.**
+> Upstream: [suwtyunwei/Weftrix](https://github.com/suwtyunwei/Weftrix), Apache 2.0. This repository keeps the upstream LICENSE file and all copyright/attribution notices; the core code (Vue 3 workspace, FastAPI backend, DSH runtime adapter) is the upstream author's work.
+> Changes in this fork:
+> - Product branding changed from Weftrix to LiAgent (UI titles, login page, FastAPI title, Compose project name in the deploy script);
+> - Added a read-only tool `fs__file_stats` (`backend/app/core/workspace_tools.py`): returns a workspace file's size, last-modified time, extension and text line count, through the same register → dispatch → permission chain, usable under the read-only preset;
+> - Deploy directory and data volume renamed to `/data/local/liagent` and `liagent_aiops-data` (fresh installs; migrating data from a Weftrix volume needs manual handling).
+> Unchanged on purpose: the internal DSH profile name (`weftrix`) and MCP server name (`weftrix-platform`) are compatibility identifiers.
 
 ## Quick Start
 
@@ -38,9 +34,9 @@ SQLite is used by default (persisted in the `aiops-data` volume) and works out o
 
 For the real DSH SDK runtime, the Docker image ships **Node.js 24 + global dsh CLI (`0.2.2-rc.5`)** out of the box. A manual install requires Node.js 24+ (dsh needs `>=24.9.0`) followed by `npm i -g @deepseek-ai/dsh@0.2.2-rc.5` (see [Installation](#installation-manual--development)). If the SDK is missing, the platform automatically falls back to the built-in local runtime and all features remain usable.
 
-## Why Weftrix
+## Why LiAgent
 
-Running an Agent demo and operating an Agent platform for a team are two very different things. Weftrix fills in the product and infrastructure layer around DSH, so you do not have to assemble authentication, knowledge base, administration, governance and delivery systems yourself.
+Running an Agent demo and operating an Agent platform for a team are two very different things. LiAgent fills in the product and infrastructure layer around DSH, so you do not have to assemble authentication, knowledge base, administration, governance and delivery systems yourself.
 
 - **Stay DSH-native.** Use the official DSH Runtime, Skills, Tools, MCP integrations and sub-agent capabilities directly, instead of switching to a fragmented private runtime.
 - **Deploy a complete product.** Workspace, admin console, API, document processing, retrieval and infrastructure can start together.
@@ -48,7 +44,7 @@ Running an Agent demo and operating an Agent platform for a team are two very di
 - **Serve both users and administrators.** Employees get a usable workspace, while administrators can manage accounts, models, knowledge, capabilities, quotas and audit records.
 - **Scale from a single machine to a team without a rewrite.** The same codebase grows from local development to team deployment.
 
-If all you need is a low-level Agent Runtime, DSH may already be enough. When you need to turn it into a deployable product for real users, choose Weftrix.
+If all you need is a low-level Agent Runtime, DSH may already be enough. When you need to turn it into a deployable product for real users, choose LiAgent.
 
 ## Core Capabilities
 
@@ -356,13 +352,13 @@ sudo bash deploy/deploy.sh
 sudo bash deploy/deploy.sh --runtime sdk
 
 # Custom deployment directory and port
-sudo bash deploy/deploy.sh --dir /data/local/weftrix --web-port 8082 --runtime sdk
+sudo bash deploy/deploy.sh --dir /data/local/liagent --web-port 8082 --runtime sdk
 ```
 
 | Flag | Description | Default |
 | --- | --- | --- |
 | `--runtime local\|sdk\|auto` | Runtime mode (persisted to the database, effective immediately) | `local` |
-| `--dir PATH` | Deployment directory; sources are synced here | `/data/local/weftrix` |
+| `--dir PATH` | Deployment directory; sources are synced here | `/data/local/liagent` |
 | `--web-port PORT` | Public web port | `8080` |
 | `--backend-port PORT` | Public backend port | `8000` |
 | `--admin-user NAME` | Initial admin account | `admin` |
@@ -370,7 +366,7 @@ sudo bash deploy/deploy.sh --dir /data/local/weftrix --web-port 8082 --runtime s
 | `--mysql` | Use MySQL instead of the built-in SQLite | off |
 | `--no-build` | Skip the image build, just start | off |
 
-When it finishes, the script prints the access URL, admin credentials and dsh component versions. Re-running is safe: secrets and passwords in `.env` are preserved and the `weftrix_aiops-data` volume is kept; if `--runtime` is omitted, the previous mode is reused.
+When it finishes, the script prints the access URL, admin credentials and dsh component versions. Re-running is safe: secrets and passwords in `.env` are preserved and the `liagent_aiops-data` volume is kept; if `--runtime` is omitted, the previous mode is reused.
 
 Common operations (run inside the deployment directory):
 

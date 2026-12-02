@@ -2,10 +2,10 @@
   <aside class="app-sidebar" :class="{ collapsed: app.collapsed }">
     <div class="brand" @click="router.push('/chat')">
       <span class="brand-mark">
-        <img src="/logo.png?v=3" alt="Weftrix" />
+        <img src="/logo.png?v=3" alt="LiAgent" />
       </span>
       <span v-show="!app.collapsed" class="brand-text">
-        <strong>Weftrix</strong>
+        <strong>LiAgent</strong>
         <small>智能体平台</small>
       </span>
     </div>

@@ -11,6 +11,75 @@ from app.core.local_runtime import LocalHarnessRuntime
 from app.core.workspace_tools import execute_fs_tool, list_dir, read_file, resolve_member
 
 
+def test_file_stats_text_file():
+    """LiAgent 新增只读工具 fs__file_stats：大小 / 修改时间 / 扩展名 / 行数。"""
+    from app.core.workspace_tools import file_stats
+
+    session = "unit-fs-stats"
+    ws = "data/test-artifacts/unit-fs-stats"
+    asyncio.run(
+        execute_fs_tool(session, "fs__write_file",
+                        {"path": "notes/todo.md", "content": "line1\nline2\nline3"},
+                        workspace_dir=ws)
+    )
+    stats = file_stats(session, "notes/todo.md", workspace_dir=ws)
+    assert stats["path"] == "notes/todo.md"
+    assert stats["size"] == len("line1\nline2\nline3".encode())
+    assert stats["extension"] == "md"
+    assert stats["is_text"] is True
+    assert stats["line_count"] == 3
+    assert stats["modified_at"]
+
+    out = asyncio.run(
+        execute_fs_tool(session, "fs__file_stats", {"path": "notes/todo.md"}, workspace_dir=ws)
+    )
+    assert "行数：3" in out and "最后修改" in out
+
+
+def test_file_stats_rejects_dir_missing_and_escape():
+    from app.core.workspace_tools import file_stats
+
+    session = "unit-fs-stats-err"
+    ws = "data/test-artifacts/unit-fs-stats-err"
+    asyncio.run(
+        execute_fs_tool(session, "fs__write_file",
+                        {"path": "a.txt", "content": "x"}, workspace_dir=ws)
+    )
+    with pytest.raises(FileNotFoundError):
+        file_stats(session, "nope.txt", workspace_dir=ws)
+    with pytest.raises(IsADirectoryError):
+        file_stats(session, "", workspace_dir=ws)
+    with pytest.raises(PermissionError):
+        file_stats(session, "../../etc/passwd", workspace_dir=ws)
+
+
+def test_file_stats_binary_has_no_line_count():
+    from app.core.workspace_tools import file_stats
+
+    session = "unit-fs-stats-bin"
+    ws = "data/test-artifacts/unit-fs-stats-bin"
+    asyncio.run(
+        execute_fs_tool(session, "fs__write_file",
+                        {"path": "a.bin", "content": "x"}, workspace_dir=ws)
+    )
+    # 直接写一份含 NUL 字节的二进制文件
+    from app.core.workspace_tools import resolve_member
+
+    _, target = resolve_member(session, "b.bin", ws)
+    target.write_bytes(b"\x00\x01\x02binary")
+    stats = file_stats(session, "b.bin", workspace_dir=ws)
+    assert stats["is_text"] is False
+    assert stats["line_count"] is None
+
+
+def test_file_stats_allowed_in_readonly_mode():
+    """只读预设可用 fs__file_stats（只读工具，不含写/执行关键字），写工具仍被拦截。"""
+    runtime = _runtime("readonly", "unit-fs-stats-ro")
+    assert runtime._deny_reason("fs__file_stats") is None
+    assert runtime._deny_reason("fs__read_file") is None
+    assert "无权限" in runtime._deny_reason("fs__write_file")
+
+
 def test_write_read_list_delete():
     session = "unit-fs-basic"
     # 绑定到独立测试目录，避免 PROJECT_ROOT 下真实文件干扰

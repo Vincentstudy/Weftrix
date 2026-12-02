@@ -584,7 +584,7 @@ class LocalHarnessRuntime:
                 f"\n\n【权限预设】当前为「{_ACCESS_MODE_LABELS.get(mode, mode)}」："
                 + _ACCESS_MODE_PROMPTS.get(mode, _ACCESS_MODE_PROMPTS["workspace"])
                 + "\n\n【工作区】当前会话工作区是用户项目根目录。"
-                "可用内置工具操作文件：fs__list_files / fs__read_file / fs__write_file / fs__mkdir / fs__delete_file，"
+                "可用内置工具操作文件：fs__list_files / fs__read_file / fs__file_stats / fs__write_file / fs__mkdir / fs__delete_file，"
                 "path 参数一律使用相对工作区根目录的路径（例如 'backend/app/main.py'、'data/output.xlsx'），"
                 "不要写绝对路径。"
                 "用户要求新建文件、保存内容或整理目录时，必须调用对应工具真实落盘，禁止只口头声称已完成；"

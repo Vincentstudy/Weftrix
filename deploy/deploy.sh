@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
-# Weftrix 一键部署脚本（Docker Compose）
+# LiAgent 一键部署脚本（Docker Compose）
 #
 # 用法（在代码根目录或任意位置执行均可，脚本会自动把代码同步到部署目录）：
 #   sudo bash deploy/deploy.sh                       # 默认：本地运行时、Web 端口 8080
 #   sudo bash deploy/deploy.sh --runtime sdk         # SDK 运行时（镜像内置 Node.js + dsh CLI）
-#   sudo bash deploy/deploy.sh --dir /data/local/weftrix --web-port 8081
+#   sudo bash deploy/deploy.sh --dir /data/local/liagent --web-port 8081
 #
 # 选项：
 #   --runtime local|sdk|auto   运行时模式，默认 local（镜像内置 Node.js 24 + dsh CLI，sdk 开箱可用）
-#   --dir PATH                 部署目录，默认 /data/local/weftrix
+#   --dir PATH                 部署目录，默认 /data/local/liagent
 #   --web-port PORT            Web 对外端口，默认 8080（被占用时自动顺延）
 #   --backend-port PORT        后端对外端口，默认 8000（被占用时自动顺延）
 #   --admin-user NAME          初始管理员账号，默认 admin
@@ -26,7 +26,7 @@ SRC_DIR=$(cd "$SCRIPT_DIR/.." && pwd)
 
 RUNTIME_MODE="local"
 RUNTIME_EXPLICIT=0
-DEPLOY_DIR="/data/local/weftrix"
+DEPLOY_DIR="/data/local/liagent"
 WEB_PORT=""
 BACKEND_PORT=""
 ADMIN_USER="admin"
@@ -40,14 +40,14 @@ die()  { printf "\033[31m[deploy]\033[0m %s\n" "$*" >&2; exit 1; }
 
 usage() {
   cat <<'TXT'
-Weftrix 一键部署（Docker Compose）
+LiAgent 一键部署（Docker Compose）
 
 用法：
   sudo bash deploy/deploy.sh [选项]
 
 选项：
   --runtime local|sdk|auto   运行时模式，默认 local（镜像内置 Node.js 24 + dsh CLI，sdk 开箱可用）
-  --dir PATH                 部署目录，默认 /data/local/weftrix
+  --dir PATH                 部署目录，默认 /data/local/liagent
   --web-port PORT            Web 对外端口，默认 8080（被占用时自动顺延）
   --backend-port PORT        后端对外端口，默认 8000（被占用时自动顺延）
   --admin-user NAME          初始管理员账号，默认 admin
@@ -114,7 +114,7 @@ ENV_FILE="$DEPLOY_DIR/.env"
 port_busy() { ss -lnt 2>/dev/null | awk '{print $4}' | grep -qE "[:.]$1\$"; }
 port_of_ours() {
   docker ps --format '{{.Names}}|{{.Ports}}' 2>/dev/null \
-    | grep '^weftrix-' | grep -q ":$1->"
+    | grep '^liagent-' | grep -q ":$1->"
 }
 pick_port() {
   local start="$1" p="$1" i=0
@@ -161,7 +161,7 @@ fi
 umask 077
 cat > "$ENV_FILE" <<EOF
 # 由 deploy/deploy.sh 生成，重复部署会保留密钥与密码
-COMPOSE_PROJECT_NAME=weftrix
+COMPOSE_PROJECT_NAME=liagent
 AIOPS_DSH_RUNTIME_MODE=$RUNTIME_MODE
 AIOPS_SECRET_KEY=$SECRET_KEY
 AIOPS_ADMIN_USER=$ADMIN_USER
@@ -191,13 +191,13 @@ fi
 log "等待后端健康检查（最多 5 分钟）"
 ok=0
 for i in $(seq 1 60); do
-  if curl -fsS --max-time 3 "http://127.0.0.1:${WEB_PORT}/api/health" >/tmp/weftrix_health.$$ 2>/dev/null; then
+  if curl -fsS --max-time 3 "http://127.0.0.1:${WEB_PORT}/api/health" >/tmp/liagent_health.$$ 2>/dev/null; then
     ok=1; break
   fi
   sleep 5
 done
-[ "$ok" -eq 1 ] || { docker compose "${COMPOSE_FILES[@]}" logs --tail 80 backend || true; rm -f /tmp/weftrix_health.$$; die "健康检查失败，请查看上方日志"; }
-HEALTH=$(cat /tmp/weftrix_health.$$); rm -f /tmp/weftrix_health.$$
+[ "$ok" -eq 1 ] || { docker compose "${COMPOSE_FILES[@]}" logs --tail 80 backend || true; rm -f /tmp/liagent_health.$$; die "健康检查失败，请查看上方日志"; }
+HEALTH=$(cat /tmp/liagent_health.$$); rm -f /tmp/liagent_health.$$
 log "健康检查通过：$HEALTH"
 
 # ---------- 7. 功能自检（登录 + 运行时 + dsh） ----------
@@ -247,13 +247,13 @@ fi
 cat <<EOF
 
 ============================================================
- Weftrix 部署完成
+ LiAgent 部署完成
 ------------------------------------------------------------
  访问地址 : http://<服务器IP>:${WEB_PORT}
  部署目录 : ${DEPLOY_DIR}
  管理员   : ${ADMIN_USER} / ${ADMIN_PASSWORD}$([ "$ENV_NEW" -eq 1 ] && echo "（首次初始化密码）" || echo "（沿用上次配置）")
  运行时   : ${EFFECTIVE_MODE:-$RUNTIME_MODE}
- 数据卷   : weftrix_aiops-data（docker volume ls 查看）
+ 数据卷   : liagent_aiops-data（docker volume ls 查看）
 ------------------------------------------------------------
  常用命令（在 ${DEPLOY_DIR} 下执行）：
    docker compose ps                       # 查看状态

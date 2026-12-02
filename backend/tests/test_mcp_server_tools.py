@@ -191,7 +191,7 @@ def test_every_tool_callable(smoke):
 def test_key_tools_return_expected_shape(smoke):
     """关键工具的返回内容正确（不是空壳）。"""
     _, results, session_id, kb = smoke
-    assert "Weftrix" in results["platform_info"]["text"]
+    assert "LiAgent" in results["platform_info"]["text"]
     assert '"status":"ok"' in results["platform_health"]["text"]
     assert session_id in results["get_session_messages"]["text"]
     assert kb["name"] in results["list_own_knowledge_bases"]["text"]

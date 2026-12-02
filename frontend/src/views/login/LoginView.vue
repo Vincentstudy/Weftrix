@@ -18,7 +18,7 @@
           <img src="/logo.png?v=3" alt="" />
         </span>
         <div class="brand-text">
-          <span class="brand-word">Weftrix</span>
+          <span class="brand-word">LiAgent</span>
           <span class="brand-sub">Intelligent Agent Platform</span>
         </div>
       </div>
@@ -33,10 +33,10 @@
     <main class="login-main">
       <!-- 左：品牌叙述 -->
       <section class="intro">
-        <p class="kicker"><span class="kicker-rule" />Weftrix Console</p>
+        <p class="kicker"><span class="kicker-rule" />LiAgent Console</p>
         <h1>让智能成为<br /><span class="title-accent">基础设施</span></h1>
         <p class="lead">
-          Weftrix 将模型、工具与知识编排为可运行、可观测、可治理的智能体系统，
+          LiAgent 将模型、工具与知识编排为可运行、可观测、可治理的智能体系统，
           让复杂任务在受控环境中自动完成。
         </p>
 

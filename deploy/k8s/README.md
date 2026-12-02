@@ -1,4 +1,4 @@
-# Weftrix 智能体平台 — Kubernetes 部署指南
+# LiAgent 智能体平台 — Kubernetes 部署指南
 
 本目录包含将平台部署到 Kubernetes 所需的完整清单（YAML）与操作说明。
 

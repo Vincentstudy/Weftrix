@@ -2,14 +2,14 @@
   "key": "health-check-demo",
   "name": "平台健康巡检插件",
   "version": "1.0.0",
-  "author": "Weftrix 演示",
+  "author": "LiAgent 演示",
   "description": "演示插件：声明 health_check 工具，实时读取平台 /api/health 健康状态，供模型在对话中调用。",
   "kind": "tool",
   "system_prompt": "当用户询问平台是否健康、服务是否正常时，调用 health_check 工具获取真实结果，不要编造。回答中说明结果来自平台健康巡检插件。",
   "tools": [
     {
       "name": "health_check",
-      "description": "读取 Weftrix 平台 /api/health 健康状态",
+      "description": "读取 LiAgent 平台 /api/health 健康状态",
       "parameters": {
         "type": "object",
         "properties": {},

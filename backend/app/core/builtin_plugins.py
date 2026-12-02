@@ -13,7 +13,7 @@ from typing import Any
 
 from .platform_capabilities import CAPABILITIES
 
-BUILTIN_AUTHOR = "Weftrix 平台"
+BUILTIN_AUTHOR = "LiAgent 平台"
 BUILTIN_VERSION = "1.0.0"
 # 平台内部能力：声明在插件里（可启停），但不作为可调用工具下发给模型
 PLATFORM_ONLY_CAPABILITIES = {"chat_mode_guard"}

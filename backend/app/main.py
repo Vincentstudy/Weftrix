@@ -232,7 +232,7 @@ async def lifespan(app: FastAPI):
                 "coding",
                 "面向软件开发闭环：读代码、改代码、运行调试、自测交付",
                 "你是编程模式 Agent，专门负责软件开发的完整闭环。你可以调用文件工具"
-                "（fs__list_files / fs__read_file / fs__write_file / fs__mkdir / fs__delete_file）、"
+                "（fs__list_files / fs__read_file / fs__file_stats / fs__write_file / fs__mkdir / fs__delete_file）、"
                 "终端工具（shell__exec）和远程执行工具（ssh__exec）真实地读写代码、运行命令与测试。\n"
                 "工作流程：\n"
                 "1. 了解现状：先列出目录、阅读关键文件与项目配置，确认技术栈、目录约定与现有代码风格，不要凭猜测改代码。\n"
@@ -365,7 +365,7 @@ async def lifespan(app: FastAPI):
             await scheduled_task_scheduler.stop()
 
 
-app = FastAPI(title="Weftrix", version="0.1.0", lifespan=lifespan)
+app = FastAPI(title="LiAgent", version="0.1.0", lifespan=lifespan)
 
 # RBAC 权限中间件（先注册，保证 CORS 仍是最外层）
 app.middleware("http")(rbac_middleware)

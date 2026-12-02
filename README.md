@@ -1,22 +1,30 @@
-<img src="frontend/public/logo.png" width="72" alt="Weftrix" />
+<img src="frontend/public/logo.png" width="72" alt="LiAgent" />
 
-## Weftrix 智能体平台
+## LiAgent 智能体平台
 
 **简体中文** · [English](README.en.md)
 
 基于 DeepSeek Harness（DSH）的自托管通用智能体平台。
 
+> **来源说明：LiAgent 是 Weftrix 的 Fork，不是原创项目。**
+> 上游项目：[suwtyunwei/Weftrix](https://github.com/suwtyunwei/Weftrix)，Apache 2.0 协议；本仓库保留上游的 LICENSE 文件与全部版权/署名信息，平台核心代码（Vue 3 工作区、FastAPI 后端、DSH 运行时适配层）为上游作者的作品。
+> 本 Fork 的改动：
+> - 产品品牌由 Weftrix 改为 LiAgent（界面标题、登录页、FastAPI 标题、部署脚本的 Compose 项目名）；
+> - 新增只读工具 `fs__file_stats`（见 `backend/app/core/workspace_tools.py`）：返回工作区内文件的大小、最后修改时间、扩展名与文本行数，走注册—下发—权限拦截全链路，只读预设可用；
+> - 部署目录与数据卷随品牌改为 `/data/local/liagent` 与 `liagent_aiops-data`（全新部署；从 Weftrix 迁移时数据卷需手动处理，见部署说明）。
+> 未改动的部分：DSH 运行时、知识库、权限模型等核心逻辑与上游一致；内部 DSH profile 名（`weftrix`）与 MCP Server 名（`weftrix-platform`）为兼容性标识，故意保留未改。
+
 [**🚀 快速开始**](#快速开始) · [**🧩 核心能力**](#核心能力) · [**📖 功能详解**](#功能详解) · [**🏗 架构**](#架构) · [**🧪 测试**](#测试与验收)
 
 ![Version](https://img.shields.io/badge/version-v0.1.0-blue)
 
-如果 Weftrix 对你有帮助，欢迎点击右上角 **Star** 支持项目。
+如果 LiAgent 对你有帮助，欢迎点击右上角 **Star** 支持项目。
 
-Weftrix 把 DSH Agent 从开发实验带入团队生产：在官方 DSH Runtime、Skills、Tools 与 MCP 生态之上，提供可部署的工作区、企业知识库、身份与权限、后台管理、审计治理与文件交付。
+LiAgent 把 DSH Agent 从开发实验带入团队生产：在官方 DSH Runtime、Skills、Tools 与 MCP 生态之上，提供可部署的工作区、企业知识库、身份与权限、后台管理、审计治理与文件交付。
 
-> **一句话：** DSH 负责运行 Agent，Weftrix 负责把 Agent 变成可部署、可管理的产品。
+> **一句话：** DSH 负责运行 Agent，LiAgent 负责把 Agent 变成可部署、可管理的产品。
 
-本仓库包含 Weftrix 的自托管版本：Vue 3 工作区、FastAPI 后端与 DSH 运行时适配层。
+本仓库包含 LiAgent 的自托管版本：Vue 3 工作区、FastAPI 后端与 DSH 运行时适配层。
 
 ## 快速开始
 
@@ -38,9 +46,9 @@ http://localhost:8080/
 
 如需真实 DSH SDK 运行时：Docker 镜像已预装 **Node.js 24 + 全局 dsh CLI（`0.2.2-rc.5`）**，开箱可用；手动部署需先安装 Node.js 24+（dsh 要求 `>=24.9.0`），并执行 `npm i -g @deepseek-ai/dsh@0.2.2-rc.5`（见[安装步骤](#安装步骤手动--开发环境)）。未安装 SDK 时平台自动回退内置本地运行时，仍可完整体验。
 
-## 为什么选择 Weftrix
+## 为什么选择 LiAgent
 
-运行一个 Agent Demo，和为一个团队运营 Agent 平台是完全不同的两件事。Weftrix 在 DSH 之外补齐产品与基础设施层，让你不必自己拼装认证、知识库、管理、治理与交付系统。
+运行一个 Agent Demo，和为一个团队运营 Agent 平台是完全不同的两件事。LiAgent 在 DSH 之外补齐产品与基础设施层，让你不必自己拼装认证、知识库、管理、治理与交付系统。
 
 - **保持 DSH 原生。** 直接使用官方 DSH Runtime、Skills、Tools、MCP 集成与子 Agent 能力，而不是换一套割裂的私有运行时。
 - **部署一个完整产品。** 工作区、管理后台、API、文档处理、检索与基础设施可以一起启动。
@@ -48,7 +56,7 @@ http://localhost:8080/
 - **既服务使用者，也服务管理员。** 员工有可用的工作区，管理员能管理账号、模型、知识、能力、配额与审计记录。
 - **从单机走到团队无需推倒重来。** 同一套代码基础，从本地开发扩展到团队部署。
 
-如果你只需要一个底层的 Agent Runtime，DSH 可能已经足够；当你需要把它变成面向真实用户的可部署产品时，选择 Weftrix。
+如果你只需要一个底层的 Agent Runtime，DSH 可能已经足够；当你需要把它变成面向真实用户的可部署产品时，选择 LiAgent。
 
 ## 核心能力
 
@@ -356,13 +364,13 @@ sudo bash deploy/deploy.sh
 sudo bash deploy/deploy.sh --runtime sdk
 
 # 指定部署目录与端口
-sudo bash deploy/deploy.sh --dir /data/local/weftrix --web-port 8082 --runtime sdk
+sudo bash deploy/deploy.sh --dir /data/local/liagent --web-port 8082 --runtime sdk
 ```
 
 | 参数 | 说明 | 默认值 |
 | --- | --- | --- |
 | `--runtime local\|sdk\|auto` | 运行时模式（会写入数据库，立即生效） | `local` |
-| `--dir PATH` | 部署目录，源码会同步到这里 | `/data/local/weftrix` |
+| `--dir PATH` | 部署目录，源码会同步到这里 | `/data/local/liagent` |
 | `--web-port PORT` | Web 对外端口 | `8080` |
 | `--backend-port PORT` | 后端对外端口 | `8000` |
 | `--admin-user NAME` | 初始管理员账号 | `admin` |
@@ -370,7 +378,7 @@ sudo bash deploy/deploy.sh --dir /data/local/weftrix --web-port 8082 --runtime s
 | `--mysql` | 使用 MySQL 替代内置 SQLite | 关闭 |
 | `--no-build` | 跳过镜像构建，仅启动 | 关闭 |
 
-执行结束会打印访问地址、管理员账号密码与 dsh 组件版本。重复执行是安全的：`.env` 里的密钥与密码会保留，数据卷 `weftrix_aiops-data` 不会丢失；未显式传 `--runtime` 时沿用上次部署的模式。
+执行结束会打印访问地址、管理员账号密码与 dsh 组件版本。重复执行是安全的：`.env` 里的密钥与密码会保留，数据卷 `liagent_aiops-data` 不会丢失；未显式传 `--runtime` 时沿用上次部署的模式。
 
 常用运维命令（在部署目录下执行）：
 

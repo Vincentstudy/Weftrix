@@ -79,7 +79,7 @@ def get_catalog(request: Request) -> dict[str, Any]:
 
     total = sum(group["count"] for group in groups)
     return {
-        "title": schema.get("info", {}).get("title", "Weftrix"),
+        "title": schema.get("info", {}).get("title", "LiAgent"),
         "version": schema.get("info", {}).get("version", ""),
         "base_path": "/api",
         "docs_url": request.app.docs_url or "/docs",

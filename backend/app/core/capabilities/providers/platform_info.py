@@ -35,7 +35,7 @@ def platform_info(_args: dict[str, Any]) -> dict[str, Any]:
     from ...dsh_runtime import DshRuntime
 
     return {
-        "name": "Weftrix",
+        "name": "LiAgent",
         "version": "0.1.0",
         "tagline": "让智能，触手可及",
         "dsh_runtime_mode": settings.dsh_runtime_mode,

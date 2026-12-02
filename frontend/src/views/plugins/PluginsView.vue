@@ -822,7 +822,7 @@ async function installMarket(p: MarketPlugin) {
               </div>
             </div>
             <p style="margin:0 0 8px">该插件（主题 / 界面扩展类）通过 <code style="padding:1px 6px;background:#f1f5f9;border-radius:4px;font-size:11.5px;color:#0f172a">dsh --profile web</code> 安装，属于 <b>DSH 官方 Web GUI 客户端扩展</b>，未注册聊天工具。</p>
-            <p style="margin:0 0 8px">在当前 Weftrix 平台对话界面里 <b>看不到效果</b>，请打开 DSH 官方 Web GUI 客户端体验。</p>
+            <p style="margin:0 0 8px">在当前 LiAgent 平台对话界面里 <b>看不到效果</b>，请打开 DSH 官方 Web GUI 客户端体验。</p>
             <p style="margin:0;color:#64748b;font-size:12px">想要在对话中直接用自定义工具？→ 已安装插件 → 新建自研插件（Tool）→ 挂到 Preset 即可。</p>
           </div>`,
           '生效范围说明',

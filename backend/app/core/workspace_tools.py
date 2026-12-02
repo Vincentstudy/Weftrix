@@ -58,6 +58,20 @@ FS_TOOL_SPECS: list[dict[str, Any]] = [
     {
         "type": "function",
         "function": {
+            "name": "fs__file_stats",
+            "description": "只读：返回当前会话工作区内一个文件的统计信息（大小、最后修改时间、类型/扩展名、文本行数），不读取文件内容。path 为相对工作区根目录的文件路径。",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "path": {"type": "string", "description": "相对工作区根目录的文件路径，如 notes/todo.md"},
+                },
+                "required": ["path"],
+            },
+        },
+    },
+    {
+        "type": "function",
+        "function": {
             "name": "fs__write_file",
             "description": (
                 "在当前会话工作区内创建或覆盖写入文本文件；父目录不存在会自动创建。"
@@ -248,6 +262,47 @@ def read_file(
     }
 
 
+def file_stats(
+    session_id: str, rel: str, workspace_dir: str | None = None
+) -> dict[str, Any]:
+    """只读：返回工作区内一个文件的统计信息（不读取文件内容进模型上下文）。
+
+    返回：路径、大小（字节）、最后修改时间（UTC ISO）、扩展名、是否为文本、
+    文本行数（二进制文件为 None）。目录、缺失文件与越界路径直接抛错，
+    与 read_file / list_dir 保持一致的错误语义。
+    """
+    root, target = resolve_member(session_id, rel, workspace_dir)
+    if not target.exists():
+        raise FileNotFoundError(f"文件不存在：{rel}")
+    if target.is_dir():
+        raise IsADirectoryError(f"{rel} 是目录，不是文件；请用 fs__list_files 列出目录内容")
+    stat = target.stat()
+    modified = datetime.fromtimestamp(stat.st_mtime, tz=timezone.utc).isoformat()
+    with target.open("rb") as fh:
+        head = fh.read(8192)
+        is_text = b"\x00" not in head
+        line_count: int | None = None
+        if is_text:
+            line_count = head.count(b"\n")
+            while chunk := fh.read(65536):
+                line_count += chunk.count(b"\n")
+            # 末尾没有换行符的非空文件，最后一行也要计入
+            if stat.st_size > 0:
+                with target.open("rb") as tail_fh:
+                    tail_fh.seek(max(stat.st_size - 1, 0))
+                    if tail_fh.read(1) != b"\n":
+                        line_count += 1
+    return {
+        "path": _rel(root, target),
+        "size": stat.st_size,
+        "size_human": format_size(stat.st_size),
+        "modified_at": modified,
+        "extension": target.suffix.lstrip(".").lower(),
+        "is_text": is_text,
+        "line_count": line_count,
+    }
+
+
 def write_file(
     session_id: str, rel: str, content: str, workspace_dir: str | None = None
 ) -> dict[str, Any]:
@@ -350,6 +405,19 @@ async def execute_fs_tool(
         if data["truncated"]:
             header += f"，仅显示前 {format_size(_MAX_READ_BYTES)}"
         return f"{header}\n---\n{data['content'] or '（空文件）'}"
+
+    if action == "file_stats":
+        data = file_stats(session_id, rel, workspace_dir)
+        lines = [
+            f"文件：{data['path']}（{data['size_human']}，{data['size']} 字节）",
+            f"最后修改：{data['modified_at']}",
+            f"扩展名：{data['extension'] or '（无）'}",
+        ]
+        if data["is_text"]:
+            lines.append(f"行数：{data['line_count']}")
+        else:
+            lines.append("类型：二进制文件（不行数统计）")
+        return "\n".join(lines)
 
     if action == "write_file":
         data = write_file(session_id, rel, str(args.get("content") or ""), workspace_dir)

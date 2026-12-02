@@ -27,7 +27,7 @@ from ..core.platform_capabilities import CAPABILITIES
 mcp = FastMCP(
     name="weftrix-platform",
     instructions=(
-        "Weftrix 智能体平台内置 MCP Server，提供平台信息的只读查询能力："
+        "LiAgent 智能体平台内置 MCP Server，提供平台信息的只读查询能力："
         "会话与消息、运行轨迹、Agent 预设、模型配置、用量、知识库、"
         "MCP 客户端、插件、工作区文件、审计日志、用户与角色、长期记忆，"
         "以及知识库检索与联网搜索。"

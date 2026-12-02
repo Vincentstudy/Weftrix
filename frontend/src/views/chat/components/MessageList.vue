@@ -1,7 +1,7 @@
 <template>
   <el-scrollbar ref="scrollbarRef" class="message-scroll" wrap-class="message-wrap" @scroll="handleScroll">
     <div class="message-list">
-      <!-- 空状态：与 Weftrix 智能助手一致的欢迎视图 -->
+      <!-- 空状态：与 LiAgent 智能助手一致的欢迎视图 -->
       <div v-if="!messages.length" class="empty-state">
         <div class="empty-icon-wrap">
           <div class="empty-icon-glow"></div>
