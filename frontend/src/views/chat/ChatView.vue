@@ -1134,7 +1134,7 @@ async function refreshMessagesQuiet(sessionId: string) {
   padding: 16px;
   overflow: hidden;
   box-sizing: border-box;
-  background: #111111;
+  background: var(--app-primary);
 }
 
 .chat-main {
@@ -1172,7 +1172,7 @@ async function refreshMessagesQuiet(sessionId: string) {
   max-width: 260px;
   padding: 3px 8px 3px 10px;
   color: #78350f;
-  background: #111111;
+  background: var(--app-primary);
   border: 1px solid rgb(247 247 244 / 28%);
   border-radius: 999px;
 }
@@ -1223,8 +1223,8 @@ async function refreshMessagesQuiet(sessionId: string) {
   justify-content: center;
   width: 36px;
   height: 36px;
-  color: #fff;
-  background: #111111;
+  color: var(--app-primary-text);
+  background: var(--app-primary);
   border-radius: 10px;
   box-shadow: 0 4px 12px rgb(17 17 17 / 25%);
 
@@ -1298,18 +1298,18 @@ async function refreshMessagesQuiet(sessionId: string) {
   transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
 
   &:hover {
-    color: #111111;
+    color: #18191b;
     background: #fff;
     box-shadow: 0 0 0 1px rgb(148 163 184 / 22%) inset;
   }
 
   &.bound {
-    color: #111111;
+    color: #18191b;
     background: rgb(17 17 17 / 8%);
   }
 
   .ws-icon {
-    color: #111111;
+    color: #18191b;
   }
 }
 
@@ -1361,13 +1361,13 @@ async function refreshMessagesQuiet(sessionId: string) {
   width: 24px;
   height: 24px;
   font-size: 13px;
-  color: #111111;
+  color: #18191b;
   background: rgb(17 17 17 / 10%);
   border-radius: 50%;
 }
 
 .model-select .header-select-icon {
-  color: #111111;
+  color: #18191b;
   background: rgb(2 132 199 / 10%);
 }
 
@@ -1382,7 +1382,7 @@ async function refreshMessagesQuiet(sessionId: string) {
   font-size: 12px;
   font-weight: 500;
   line-height: 18px;
-  color: #111111;
+  color: #18191b;
   white-space: nowrap;
   background: rgb(17 17 17 / 10%);
   border: 1px solid rgb(17 17 17 / 22%);
@@ -1428,7 +1428,7 @@ async function refreshMessagesQuiet(sessionId: string) {
 
   .el-select-dropdown__item.is-selected {
     font-weight: 600;
-    color: #111111;
+    color: #18191b;
     background: rgb(17 17 17 / 9%);
   }
 
@@ -1476,7 +1476,7 @@ async function refreshMessagesQuiet(sessionId: string) {
 
     &--fast    { background: #22c55e; }  // 绿 = 快
     &--strong  { background: #f97316; }  // 橙 = 强推理
-    &--visual  { background: #a855f7; }  // 紫 = 视觉
+    &--visual  { background: #e11d48; }  // 玫红 = 视觉
     &--default { background: #64748b; }  // 灰 = 默认
   }
 
@@ -1488,7 +1488,7 @@ async function refreshMessagesQuiet(sessionId: string) {
   }
 
   .el-select-dropdown__item.is-selected .header-opt-name {
-    color: #111111;
+    color: #18191b;
   }
 }
 </style>

@@ -140,11 +140,11 @@ import { getRunTrajectory, listSessionRuns } from '@/api/traces'
 import type { ChatSession, RunSummary, RunTrajectory, TrajectoryStep } from '@/types'
 
 const KIND_META: Record<string, { label: string; color: string }> = {
-  input: { label: '输入', color: '#111111' },
+  input: { label: '输入', color: '#18191b' },
   start: { label: '开始', color: '#909399' },
   llm: { label: '模型', color: '#7C6CF0' },
   tool_call: { label: '工具', color: '#B48DF3' },
-  tool_result: { label: '结果', color: '#111111' },
+  tool_result: { label: '结果', color: '#18191b' },
   reasoning: { label: '思考', color: '#8FD3B6' },
   answer: { label: '输出', color: '#60C041' },
   turn_end: { label: '结束', color: '#909399' },
@@ -474,7 +474,7 @@ function fmtTime(t: string) {
 
   &.active {
     background: rgba(17, 17, 17, 0.12);
-    box-shadow: inset 2px 0 0 #111111;
+    box-shadow: inset 2px 0 0 #18191b;
   }
 
   &.error .step-title {

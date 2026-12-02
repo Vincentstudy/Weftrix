@@ -455,15 +455,16 @@ async function onSubmit() {
 
 <style scoped lang="scss">
 /* =========================================================
-   LiAgent 登录页：Frontend Craft 编辑杂志风
-   纸白底、墨色唯一强调色、衬线标题、1px 发丝线、零渐变、零玻璃拟态
+   LiAgent 登录页：石墨 + 安全橙（Taste graphite-safety-orange）
+   深石墨底、单一安全橙强调色、Grotesk 标题 + 等宽数据、零渐变、零玻璃拟态
    ========================================================= */
 .login-page {
-  --text: #111111;
-  --text-soft: #555555;
-  --muted: #8a8a86;
-  --line: #e5e2db;
-  --surface: #f7f7f4;
+  --text: #eff0f1;
+  --text-soft: #b6b8bc;
+  --muted: #8a8f98;
+  --line: rgba(255, 255, 255, 0.10);
+  --surface: #222427;
+  --accent: #ff4a1f;
 
   position: relative;
   display: flex;
@@ -476,10 +477,9 @@ async function onSubmit() {
   min-height: 100dvh;
   padding: clamp(76px, 11vh, 104px) 40px clamp(40px, 7vh, 72px);
   overflow-x: hidden;
-  font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Source Han Sans SC',
-    'Microsoft YaHei', sans-serif;
+  font-family: 'Host Grotesk', 'Geist', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
   color: var(--text);
-  background: #ffffff;
+  background: #18191b;
 }
 
 /* =========================================================
@@ -509,7 +509,7 @@ async function onSubmit() {
   width: 42px;
   height: 42px;
   border: 1px solid var(--line);
-  border-radius: 2px;
+  border-radius: 6px;
 
   svg,
   img {
@@ -519,7 +519,7 @@ async function onSubmit() {
   }
 
   img {
-    border-radius: 2px;
+    border-radius: 6px;
   }
 }
 
@@ -529,7 +529,7 @@ async function onSubmit() {
 }
 
 .brand-word {
-  font-family: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+  font-family: 'Space Grotesk', 'Host Grotesk', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
   font-size: 20px;
   font-weight: 600;
   letter-spacing: 0.04em;
@@ -557,7 +557,7 @@ async function onSubmit() {
 .status-dot {
   width: 6px;
   height: 6px;
-  background: #111111;
+  background: var(--accent);
   border-radius: 50%;
 }
 
@@ -602,12 +602,12 @@ async function onSubmit() {
   flex: none;
   width: 30px;
   height: 1px;
-  background: #111111;
+  background: var(--accent);
 }
 
 .intro h1 {
   margin: 0 0 24px;
-  font-family: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+  font-family: 'Space Grotesk', 'Host Grotesk', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
   font-size: clamp(40px, 4.4vw, 56px);
   font-weight: 600;
   line-height: 1.3;
@@ -616,7 +616,7 @@ async function onSubmit() {
 }
 
 .title-accent {
-  color: var(--text);
+  color: var(--accent);
 }
 
 .lead {
@@ -644,7 +644,7 @@ async function onSubmit() {
 }
 
 .fact-num {
-  font-family: 'Noto Serif SC', 'Songti SC', serif;
+  font-family: 'Space Grotesk', 'Host Grotesk', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
   font-size: 13px;
   color: var(--muted);
 }
@@ -689,9 +689,9 @@ async function onSubmit() {
 .panel {
   position: relative;
   padding: 36px 32px 26px;
-  background: #ffffff;
+  background: #222427;
   border: 1px solid var(--line);
-  border-radius: 2px;
+  border-radius: 6px;
 }
 
 .panel-head {
@@ -708,7 +708,7 @@ async function onSubmit() {
 
 .panel-head h2 {
   margin: 0 0 6px;
-  font-family: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+  font-family: 'Space Grotesk', 'Host Grotesk', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
   font-size: 24px;
   font-weight: 600;
   color: var(--text);
@@ -759,7 +759,7 @@ async function onSubmit() {
     bottom: -1px;
     left: 0;
     height: 2px;
-    background: #111111;
+    background: var(--accent);
   }
 }
 
@@ -774,9 +774,9 @@ async function onSubmit() {
   :deep(.el-input__wrapper) {
     height: 46px;
     padding: 0 12px;
-    background: #ffffff;
+    background: #18191b;
     border: 1px solid var(--line);
-    border-radius: 2px;
+    border-radius: 6px;
     box-shadow: none;
 
     &:hover {
@@ -784,8 +784,8 @@ async function onSubmit() {
     }
 
     &.is-focus {
-      border-color: #111111;
-      outline: 1px solid #111111;
+      border-color: var(--accent);
+      outline: 1px solid var(--accent);
       box-shadow: none;
     }
   }
@@ -819,7 +819,7 @@ async function onSubmit() {
   font-family: inherit;
   font-size: 12.5px;
   font-weight: 600;
-  color: #111111;
+  color: var(--accent);
   white-space: nowrap;
   cursor: pointer;
   background: none;
@@ -843,7 +843,7 @@ async function onSubmit() {
   cursor: pointer;
   background: var(--surface);
   border: 1px dashed var(--muted);
-  border-radius: 2px;
+  border-radius: 6px;
 
   b {
     letter-spacing: 1.5px;
@@ -874,16 +874,16 @@ async function onSubmit() {
   :deep(.el-checkbox__inner) {
     background: #ffffff;
     border: 1px solid var(--muted);
-    border-radius: 2px;
+    border-radius: 6px;
   }
 
   :deep(.el-checkbox__input.is-checked .el-checkbox__inner) {
-    background: #111111;
-    border-color: #111111;
+    background: var(--accent);
+    border-color: var(--accent);
   }
 
   :deep(.el-checkbox__input.is-checked .el-checkbox__inner::after) {
-    border-color: #ffffff;
+    border-color: #18191b;
   }
 }
 
@@ -911,18 +911,18 @@ async function onSubmit() {
   font-size: 13.5px;
   font-weight: 600;
   letter-spacing: 0.14em;
-  color: #ffffff;
-  background: #111111;
-  border: 1px solid #111111;
-  border-radius: 2px;
+  color: #18191b;
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 6px;
 
   .btn-arrow {
     transition: transform 0.18s ease;
   }
 
   &:hover {
-    background: #333333;
-    border-color: #333333;
+    background: #ff6a3d;
+    border-color: #ff6a3d;
 
     .btn-arrow {
       transform: translateX(3px);
@@ -930,8 +930,8 @@ async function onSubmit() {
   }
 
   &:active {
-    background: #000000;
-    border-color: #000000;
+    background: #e83e10;
+    border-color: #e83e10;
   }
 }
 
@@ -966,9 +966,9 @@ async function onSubmit() {
   font-size: 13px;
   font-weight: 500;
   color: var(--text);
-  background: #ffffff;
-  border: 1px solid #111111;
-  border-radius: 2px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 6px;
 
   &:hover {
     background: var(--surface);
@@ -977,8 +977,8 @@ async function onSubmit() {
 
 .sso-btn {
   color: var(--text);
-  background: #ffffff;
-  border-color: #111111;
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.24);
 
   &:hover {
     background: var(--surface);

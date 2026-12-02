@@ -462,6 +462,6 @@ function fmtDate(iso?: string | null) {
   border-left: 3px solid var(--app-primary);
   font-size: 12px;
   color: var(--app-text-2);
-  border-radius: 2px;
+  border-radius: 6px;
 }
 </style>

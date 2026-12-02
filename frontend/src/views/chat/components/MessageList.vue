@@ -1310,7 +1310,7 @@ function hasText(msg: DisplayMessage) {
     .empty-icon-glow {
       position: absolute;
       inset: -20px;
-      background: #111111;
+      background: var(--app-primary);
       border-radius: 50%;
       animation: empty-glow 3s ease-in-out infinite;
     }
@@ -1319,7 +1319,7 @@ function hasText(msg: DisplayMessage) {
       position: relative;
       width: 76px;
       height: 76px;
-      color: #111111;
+      color: #18191b;
     }
   }
 
@@ -1339,7 +1339,7 @@ function hasText(msg: DisplayMessage) {
     text-align: center;
 
     strong {
-      color: #111111;
+      color: #18191b;
       font-weight: 500;
     }
   }
@@ -1382,9 +1382,9 @@ function hasText(msg: DisplayMessage) {
     }
 
     .message-avatar {
-      background: #111111;
+      background: var(--app-primary);
       box-shadow:
-        0 0 0 2px #fff,
+        0 0 0 2px var(--app-surface),
         0 4px 12px rgb(51 65 85 / 25%);
     }
   }
@@ -1407,9 +1407,9 @@ function hasText(msg: DisplayMessage) {
     }
 
     .message-avatar {
-      background: #111111;
+      background: var(--app-primary);
       box-shadow:
-        0 0 0 2px #fff,
+        0 0 0 2px var(--app-surface),
         0 4px 14px rgb(17 17 17 / 30%);
     }
   }
@@ -1435,7 +1435,7 @@ function hasText(msg: DisplayMessage) {
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  color: #fff;
+  color: var(--app-primary-text);
 
   svg {
     width: 20px;
@@ -1487,8 +1487,8 @@ function hasText(msg: DisplayMessage) {
     font-size: 11px;
     font-weight: 600;
     line-height: 1.5;
-    color: #111111;
-    background: #111111;
+    color: #18191b;
+    background: var(--app-primary);
     border: 1px solid rgb(17 17 17 / 22%);
     border-radius: 999px;
     white-space: nowrap;
@@ -1496,7 +1496,7 @@ function hasText(msg: DisplayMessage) {
     font-variant-numeric: tabular-nums;
 
     &.live {
-      color: #111111;
+      color: #18191b;
       border-color: rgb(17 17 17 / 40%);
       box-shadow: 0 0 0 3px rgb(17 17 17 / 8%);
     }
@@ -1509,7 +1509,7 @@ function hasText(msg: DisplayMessage) {
       width: 5px;
       height: 5px;
       border-radius: 50%;
-      background: #111111;
+      background: var(--app-primary);
       animation: duration-pulse 1.1s ease-in-out infinite;
     }
   }
@@ -1576,7 +1576,7 @@ function hasText(msg: DisplayMessage) {
     }
 
     &:hover .block-file-hint {
-      color: #111111;
+      color: #18191b;
     }
   }
 }
@@ -1588,7 +1588,7 @@ function hasText(msg: DisplayMessage) {
   margin-bottom: 6px;
   border: 1px solid rgb(17 17 17 / 16%);
   border-radius: 9px;
-  background: #111111;
+  background: var(--app-primary);
   overflow: hidden;
   transition: border-color 0.2s, max-height 0.25s ease, box-shadow 0.2s;
   max-height: 38px; /* 折叠态：仅 header 高度 */
@@ -1629,7 +1629,7 @@ function hasText(msg: DisplayMessage) {
     font-size: 11px;
 
     &.running {
-      color: #111111;
+      color: #18191b;
       background: rgb(17 17 17 / 12%);
     }
 
@@ -1675,7 +1675,7 @@ function hasText(msg: DisplayMessage) {
     border-radius: 999px;
 
     &.running {
-      color: #111111;
+      color: #18191b;
       background: rgb(17 17 17 / 12%);
 
       &::before {
@@ -1744,7 +1744,7 @@ function hasText(msg: DisplayMessage) {
   padding: 12px 14px;
   border: 1px solid rgb(17 17 17 / 28%);
   border-radius: 12px;
-  background: #111111;
+  background: var(--app-primary);
 
   &.answered,
   &.skipped,
@@ -1767,8 +1767,8 @@ function hasText(msg: DisplayMessage) {
     width: 20px;
     height: 20px;
     font-size: 11px;
-    color: #fff;
-    background: #111111;
+    color: var(--app-primary-text);
+    background: var(--app-primary);
     border-radius: 6px;
   }
 
@@ -1788,7 +1788,7 @@ function hasText(msg: DisplayMessage) {
     border-radius: 999px;
 
     &.pending {
-      color: #111111;
+      color: #18191b;
       background: rgb(17 17 17 / 14%);
     }
 
@@ -1854,8 +1854,8 @@ function hasText(msg: DisplayMessage) {
     width: 20px;
     height: 20px;
     font-size: 11px;
-    color: #fff;
-    background: #111111;
+    color: var(--app-primary-text);
+    background: var(--app-primary);
     border-radius: 6px;
   }
 
@@ -1971,8 +1971,8 @@ function hasText(msg: DisplayMessage) {
     width: 22px;
     height: 22px;
     font-size: 12px;
-    color: #fff;
-    background: #111111;
+    color: var(--app-primary-text);
+    background: var(--app-primary);
     border-radius: 7px;
     flex-shrink: 0;
   }
@@ -1993,7 +1993,7 @@ function hasText(msg: DisplayMessage) {
     border-radius: 999px;
 
     &.running {
-      color: #111111;
+      color: #18191b;
       background: rgb(17 17 17 / 12%);
     }
 
@@ -2042,7 +2042,7 @@ function hasText(msg: DisplayMessage) {
   svg {
     width: 13px;
     height: 13px;
-    color: #111111;
+    color: #18191b;
   }
 }
 
@@ -2069,7 +2069,7 @@ function hasText(msg: DisplayMessage) {
   }
 
   &:hover {
-    color: #111111;
+    color: #18191b;
     background: rgb(17 17 17 / 8%);
     border-color: rgb(17 17 17 / 18%);
   }
@@ -2091,7 +2091,7 @@ function hasText(msg: DisplayMessage) {
   span {
     width: 6px;
     height: 6px;
-    background: #111111;
+    background: var(--app-primary);
     border-radius: 50%;
     animation: typing-bounce 1.2s infinite ease-in-out;
 
@@ -2141,7 +2141,7 @@ function hasText(msg: DisplayMessage) {
     line-height: 18px;
     vertical-align: baseline;
     cursor: pointer;
-    background: #111111;
+    background: var(--app-primary);
     border: 1px solid rgb(17 17 17 / 24%);
     border-radius: 999px;
     transition: all 0.16s ease;
@@ -2149,7 +2149,7 @@ function hasText(msg: DisplayMessage) {
     svg {
       width: 11px;
       height: 11px;
-      color: #111111;
+      color: #18191b;
       fill: none;
       stroke: currentcolor;
       stroke-width: 1.8;
@@ -2159,7 +2159,7 @@ function hasText(msg: DisplayMessage) {
 
     .kb-cite-name {
       font-weight: 600;
-      color: #111111;
+      color: #18191b;
     }
 
     .kb-cite-doc {
@@ -2172,15 +2172,15 @@ function hasText(msg: DisplayMessage) {
     }
 
     &:hover {
-      color: #fff;
-      background: #111111;
+      color: var(--app-primary-text);
+      background: var(--app-primary);
       border-color: transparent;
       box-shadow: 0 3px 10px rgb(17 17 17 / 26%);
 
       svg,
       .kb-cite-name,
       .kb-cite-doc {
-        color: #fff;
+        color: var(--app-primary-text);
       }
     }
   }
@@ -2219,17 +2219,17 @@ function hasText(msg: DisplayMessage) {
     height: 26px;
     font-size: 12px;
     font-weight: 700;
-    color: #fff;
-    background: #111111;
+    color: var(--app-primary-text);
+    background: var(--app-primary);
     border-radius: 7px;
   }
 
   .doc-file-card.excel .doc-file-icon {
-    background: #111111;
+    background: var(--app-primary);
   }
 
   .doc-file-card.ppt .doc-file-icon {
-    background: #111111;
+    background: var(--app-primary);
   }
 
   .doc-file-card.pdf .doc-file-icon {
@@ -2239,7 +2239,7 @@ function hasText(msg: DisplayMessage) {
   }
 
   .doc-file-card.file .doc-file-icon {
-    background: #111111;
+    background: var(--app-primary);
   }
 
   .doc-file-main {
@@ -2274,7 +2274,7 @@ function hasText(msg: DisplayMessage) {
   }
 
   .doc-file-main:hover .doc-file-name {
-    color: #111111;
+    color: #18191b;
   }
 
   button.doc-preview-btn {
@@ -2282,7 +2282,7 @@ function hasText(msg: DisplayMessage) {
     padding: 5px 11px;
     font-size: 11.5px;
     font-weight: 600;
-    color: #111111;
+    color: #18191b;
     cursor: pointer;
     background: rgb(17 17 17 / 10%);
     border: 1px solid rgb(17 17 17 / 22%);
@@ -2290,8 +2290,8 @@ function hasText(msg: DisplayMessage) {
     transition: all 0.18s ease;
 
     &:hover {
-      color: #fff;
-      background: #111111;
+      color: var(--app-primary-text);
+      background: var(--app-primary);
       border-color: transparent;
       box-shadow: 0 3px 10px rgb(17 17 17 / 28%);
     }
@@ -2333,8 +2333,8 @@ function hasText(msg: DisplayMessage) {
       width: 4px;
       height: 15px;
       content: '';
-      background: #111111;
-      border-radius: 2px;
+      background: var(--app-primary);
+      border-radius: 6px;
     }
   }
 
@@ -2369,7 +2369,7 @@ function hasText(msg: DisplayMessage) {
   }
 
   li::marker {
-    color: #111111;
+    color: #18191b;
     font-weight: 600;
   }
 
@@ -2378,14 +2378,14 @@ function hasText(msg: DisplayMessage) {
   }
 
   a {
-    color: #111111;
+    color: #18191b;
     text-decoration: none;
     border-bottom: 1px solid rgb(2 132 199 / 25%);
     transition: all 0.15s;
 
     &:hover {
-      color: #111111;
-      border-bottom-color: #111111;
+      color: #18191b;
+      border-bottom-color: #18191b;
     }
   }
 
@@ -2402,7 +2402,7 @@ function hasText(msg: DisplayMessage) {
     padding: 2px 6px;
     font-size: 13px;
     font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace;
-    color: #111111;
+    color: #18191b;
     background: rgb(17 17 17 / 8%);
     border: 1px solid rgb(17 17 17 / 14%);
     border-radius: 5px;
@@ -2413,7 +2413,7 @@ function hasText(msg: DisplayMessage) {
     margin: 12px 0;
     padding: 38px 16px 14px;
     overflow-x: auto;
-    background: #111111;
+    background: var(--app-primary);
     border-radius: 12px;
     box-shadow: 0 6px 18px rgb(15 23 42 / 16%);
 
@@ -2480,8 +2480,8 @@ function hasText(msg: DisplayMessage) {
       }
 
       &:hover {
-        color: #fff;
-        background: #111111;
+        color: var(--app-primary-text);
+        background: var(--app-primary);
         border-color: transparent;
       }
 
@@ -2498,7 +2498,7 @@ function hasText(msg: DisplayMessage) {
     padding: 10px 16px;
     color: #475569;
     background: #ffffff;
-    border-left: 3px solid #111111;
+    border-left: 3px solid #18191b;
     border-radius: 8px;
 
     p {
@@ -2597,7 +2597,7 @@ function hasText(msg: DisplayMessage) {
     }
 
     &:hover .block-file-hint {
-      color: #111111;
+      color: #18191b;
     }
   }
 }
@@ -2609,7 +2609,7 @@ function hasText(msg: DisplayMessage) {
   justify-content: space-between;
   padding: 18px 22px;
   color: #f8fafc;
-  background: #111111;
+  background: var(--app-primary);
 
   .head-main {
     display: flex;
@@ -2924,9 +2924,9 @@ function hasText(msg: DisplayMessage) {
   padding: 9px 20px;
   font-size: 12.5px;
   font-weight: 600;
-  color: #fff;
+  color: var(--app-primary-text);
   cursor: pointer;
-  background: #111111;
+  background: var(--app-primary);
   border: none;
   border-radius: 9px;
   box-shadow: 0 6px 16px rgb(16 185 129 / 28%);
@@ -2956,7 +2956,7 @@ function hasText(msg: DisplayMessage) {
   padding: 8px 10px;
   border: 1px solid rgb(17 17 17 / 18%);
   border-radius: 9px;
-  background: #111111;
+  background: var(--app-primary);
 }
 
 .web-sources-head {
@@ -2966,7 +2966,7 @@ function hasText(msg: DisplayMessage) {
   margin-bottom: 6px;
   font-size: 12px;
   font-weight: 600;
-  color: #111111;
+  color: #18191b;
 
   .el-icon {
     font-size: 13px;
@@ -2979,7 +2979,7 @@ function hasText(msg: DisplayMessage) {
   background: rgb(17 17 17 / 12%);
   font-size: 11px;
   font-weight: 500;
-  color: #111111;
+  color: #18191b;
 }
 
 .web-sources-count {
@@ -3016,7 +3016,7 @@ function hasText(msg: DisplayMessage) {
   height: 16px;
   border-radius: 5px;
   background: rgb(17 17 17 / 12%);
-  color: #111111;
+  color: #18191b;
   font-size: 10px;
   line-height: 16px;
   text-align: center;
@@ -3137,7 +3137,7 @@ function hasText(msg: DisplayMessage) {
     width: 36px;
     height: 36px;
     color: #0891b2;
-    background: #111111;
+    background: var(--app-primary);
     border: 1px solid rgb(17 17 17 / 18%);
     border-radius: 10px;
 
@@ -3174,7 +3174,7 @@ function hasText(msg: DisplayMessage) {
     em {
       font-style: normal;
       font-weight: 600;
-      color: #111111;
+      color: #18191b;
     }
   }
 }
@@ -3214,7 +3214,7 @@ function hasText(msg: DisplayMessage) {
     padding: 1px 8px;
     font-size: 10.5px;
     font-weight: 600;
-    color: #111111;
+    color: #18191b;
     background: rgb(17 17 17 / 10%);
     border-radius: 999px;
   }

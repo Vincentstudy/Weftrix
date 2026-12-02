@@ -236,7 +236,7 @@ watch(() => [route.params.teamId, route.params.memberName], load)
   transition: all 0.16s ease;
 
   &:hover {
-    color: #111111;
+    color: #18191b;
     border-color: rgb(17 17 17 / 40%);
   }
 }
@@ -305,8 +305,8 @@ watch(() => [route.params.teamId, route.params.memberName], load)
   height: 46px;
   font-size: 18px;
   font-weight: 700;
-  color: #111111;
-  background: #111111;
+  color: #18191b;
+  background: var(--app-primary);
   border-radius: 12px;
 }
 
@@ -339,7 +339,7 @@ watch(() => [route.params.teamId, route.params.memberName], load)
   }
 
   &.working {
-    color: #111111;
+    color: #18191b;
     background: rgb(17 17 17 / 12%);
   }
 
@@ -520,7 +520,7 @@ watch(() => [route.params.teamId, route.params.memberName], load)
     padding: 1px 5px;
     font-family: ui-monospace, sfmono-regular, menlo, consolas, monospace;
     font-size: 12px;
-    color: #111111;
+    color: #18191b;
     background: var(--app-surface-hover);
     border-radius: 4px;
   }
@@ -623,7 +623,7 @@ watch(() => [route.params.teamId, route.params.memberName], load)
 }
 
 .tl-item.content .tl-dot {
-  background: #111111;
+  background: var(--app-primary);
 }
 
 .tl-item.tool .tl-dot {

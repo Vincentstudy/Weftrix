@@ -271,8 +271,8 @@ async function download() {
   justify-content: center;
   width: 40px;
   height: 40px;
-  color: #fff;
-  background: #111111;
+  color: var(--app-primary-text);
+  background: var(--app-primary);
   border-radius: 12px;
   box-shadow: 0 6px 16px rgb(17 17 17 / 25%);
 
@@ -282,7 +282,7 @@ async function download() {
   }
 
   &.excel {
-    background: #111111;
+    background: var(--app-primary);
     box-shadow: 0 6px 16px rgb(16 185 129 / 25%);
   }
 
@@ -292,7 +292,7 @@ async function download() {
   }
 
   &.ppt {
-    background: #111111;
+    background: var(--app-primary);
     box-shadow: 0 6px 16px rgb(234 88 12 / 25%);
   }
 }

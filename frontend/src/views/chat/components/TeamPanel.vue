@@ -781,7 +781,7 @@ function toggleTask(taskId: string) {
   justify-content: center;
   width: 26px;
   height: 26px;
-  color: #111111;
+  color: #18191b;
   background: rgb(17 17 17 / 10%);
   border-radius: 7px;
 }
@@ -817,7 +817,7 @@ function toggleTask(taskId: string) {
 .phase-executing .phase-dot,
 .phase-planning .phase-dot,
 .phase-synthesizing .phase-dot {
-  background: #111111;
+  background: var(--app-primary);
   animation: pulse 1.4s ease-in-out infinite;
 }
 
@@ -876,7 +876,7 @@ function toggleTask(taskId: string) {
   height: 22px;
   padding: 0;
   font-size: 12px;
-  color: #111111;
+  color: #18191b;
   cursor: pointer;
   background: rgb(17 17 17 / 8%);
   border: 0;
@@ -884,8 +884,8 @@ function toggleTask(taskId: string) {
   transition: background 0.16s ease, color 0.16s ease;
 
   &:hover {
-    color: #fff;
-    background: #111111;
+    color: var(--app-primary-text);
+    background: var(--app-primary);
   }
 }
 
@@ -914,7 +914,7 @@ function toggleTask(taskId: string) {
 
 .progress-fill {
   height: 100%;
-  background: #111111;
+  background: var(--app-primary);
   border-radius: inherit;
   transition: width 0.35s ease;
 }
@@ -975,15 +975,15 @@ function toggleTask(taskId: string) {
   text-align: center;
 
   &.done .tl-node {
-    color: #fff;
+    color: var(--app-primary-text);
     background: #16a34a;
     border-color: #16a34a;
   }
 
   &.active .tl-node {
-    color: #fff;
-    background: #111111;
-    border-color: #111111;
+    color: var(--app-primary-text);
+    background: var(--app-primary);
+    border-color: var(--app-border-strong);
     box-shadow: 0 0 0 3px rgb(17 17 17 / 20%);
   }
 
@@ -1054,7 +1054,7 @@ function toggleTask(taskId: string) {
   .el-icon {
     flex: 0 0 auto;
     margin-top: 2px;
-    color: #111111;
+    color: #18191b;
   }
 }
 
@@ -1081,7 +1081,7 @@ function toggleTask(taskId: string) {
   border-radius: 999px;
 
   &.model {
-    color: #111111;
+    color: #18191b;
     background: rgb(17 17 17 / 10%);
   }
 
@@ -1108,7 +1108,7 @@ function toggleTask(taskId: string) {
 
   .el-icon {
     font-size: 13px;
-    color: #111111;
+    color: #18191b;
   }
 }
 
@@ -1183,8 +1183,8 @@ function toggleTask(taskId: string) {
   height: 34px;
   font-size: 14px;
   font-weight: 700;
-  color: #111111;
-  background: #111111;
+  color: #18191b;
+  background: var(--app-primary);
   border-radius: 10px;
 }
 
@@ -1268,9 +1268,9 @@ function toggleTask(taskId: string) {
   padding: 7px 14px;
   font-size: 12px;
   font-weight: 600;
-  color: #fff;
+  color: var(--app-primary-text);
   cursor: pointer;
-  background: #111111;
+  background: var(--app-primary);
   border: none;
   border-radius: 8px;
   box-shadow: 0 6px 16px rgb(17 17 17 / 28%);
@@ -1308,7 +1308,7 @@ function toggleTask(taskId: string) {
   height: 28px;
   font-size: 12px;
   font-weight: 700;
-  color: #111111;
+  color: #18191b;
   background: rgb(17 17 17 / 12%);
   border-radius: 8px;
 }
@@ -1346,7 +1346,7 @@ function toggleTask(taskId: string) {
     border-radius: 50%;
 
     &.working {
-      background: #111111;
+      background: var(--app-primary);
       animation: pulse 1.4s ease-in-out infinite;
     }
 
@@ -1373,7 +1373,7 @@ function toggleTask(taskId: string) {
   overflow: hidden;
   font-size: 10px;
   line-height: 1.4;
-  color: #111111;
+  color: #18191b;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -1413,7 +1413,7 @@ function toggleTask(taskId: string) {
   transition: stroke 0.16s ease, opacity 0.16s ease, stroke-width 0.16s ease;
 
   &.active {
-    stroke: #111111;
+    stroke: #18191b;
     stroke-width: 2;
     opacity: 1;
   }
@@ -1428,7 +1428,7 @@ function toggleTask(taskId: string) {
 }
 
 .arrow-head-active {
-  fill: #111111;
+  fill: #18191b;
 }
 
 .dag-level {
@@ -1495,7 +1495,7 @@ function toggleTask(taskId: string) {
     box-shadow: 0 0 0 3px rgb(17 17 17 / 7%);
 
     &::before {
-      background: #111111;
+      background: var(--app-primary);
     }
   }
 
@@ -1560,7 +1560,7 @@ function toggleTask(taskId: string) {
   font-size: 10px;
   font-weight: 700;
   line-height: 16px;
-  color: #111111;
+  color: #18191b;
   background: rgb(17 17 17 / 9%);
   border-radius: 5px;
 }
@@ -1575,12 +1575,12 @@ function toggleTask(taskId: string) {
   border-radius: 999px;
 
   &.analysis {
-    color: #111111;
+    color: #18191b;
     background: rgb(2 132 199 / 12%);
   }
 
   &.implementation {
-    color: #111111;
+    color: #18191b;
     background: rgb(17 17 17 / 10%);
   }
 
@@ -1595,7 +1595,7 @@ function toggleTask(taskId: string) {
   }
 
   &.integration {
-    color: #111111;
+    color: #18191b;
     background: rgb(17 17 17 / 12%);
   }
 
@@ -1605,7 +1605,7 @@ function toggleTask(taskId: string) {
   }
 
   &.summary {
-    color: #111111;
+    color: #18191b;
     background: rgb(17 17 17 / 12%);
   }
 }
@@ -1624,7 +1624,7 @@ function toggleTask(taskId: string) {
   border-radius: 999px;
 
   &.in_progress {
-    color: #111111;
+    color: #18191b;
     background: rgb(17 17 17 / 10%);
   }
 
@@ -1675,7 +1675,7 @@ function toggleTask(taskId: string) {
 .deps {
   padding: 0 5px;
   line-height: 15px;
-  color: #111111;
+  color: #18191b;
   white-space: nowrap;
   background: rgb(17 17 17 / 8%);
   border-radius: 999px;
@@ -1794,7 +1794,7 @@ function toggleTask(taskId: string) {
   padding: 4px 10px;
   font-size: 11px;
   font-weight: 600;
-  color: #111111;
+  color: #18191b;
   cursor: pointer;
   background: rgb(17 17 17 / 8%);
   border: 1px solid rgb(17 17 17 / 20%);
@@ -1806,9 +1806,9 @@ function toggleTask(taskId: string) {
   }
 
   &:hover {
-    color: #fff;
-    background: #111111;
-    border-color: #111111;
+    color: var(--app-primary-text);
+    background: var(--app-primary);
+    border-color: var(--app-border-strong);
   }
 }
 

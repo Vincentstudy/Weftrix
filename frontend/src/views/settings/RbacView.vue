@@ -844,8 +844,8 @@ async function savePassword() {
   height: 26px;
   font-size: 11.5px;
   font-weight: 600;
-  color: #fff;
-  background: #111111;
+  color: var(--app-primary-text);
+  background: var(--app-primary);
   border-radius: 50%;
 }
 
@@ -1097,8 +1097,8 @@ async function savePassword() {
   justify-content: center;
   width: 34px;
   height: 34px;
-  color: #fff;
-  background: #111111;
+  color: var(--app-primary-text);
+  background: var(--app-primary);
   border-radius: 10px;
 }
 
@@ -1175,7 +1175,7 @@ async function savePassword() {
 .role-dialog .el-dialog__header {
   padding: 16px 24px;
   margin: 0;
-  background: #111111;
+  background: var(--app-primary);
   border-bottom: 1px solid var(--app-border);
 }
 

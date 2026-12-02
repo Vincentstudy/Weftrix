@@ -315,7 +315,7 @@ onMounted(async () => {
   min-height: 100%;
   padding: 20px;
   overflow: hidden;
-  background: #111111;
+  background: var(--app-primary);
   display: flex;
   flex-direction: column;
   gap: 16px;
@@ -334,7 +334,7 @@ onMounted(async () => {
     left: 8%;
     width: 420px;
     height: 420px;
-    background: #111111;
+    background: var(--app-primary);
   }
 
   &::after {
@@ -342,7 +342,7 @@ onMounted(async () => {
     bottom: -140px;
     width: 460px;
     height: 460px;
-    background: #111111;
+    background: var(--app-primary);
   }
 }
 
@@ -369,7 +369,7 @@ onMounted(async () => {
     width: 280px;
     height: 280px;
     content: '';
-    background: #111111;
+    background: var(--app-primary);
     pointer-events: none;
   }
 
@@ -390,11 +390,11 @@ onMounted(async () => {
     width: 46px;
     height: 46px;
     border-radius: 13px;
-    background: #111111;
+    background: var(--app-primary);
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #fff;
+    color: var(--app-primary-text);
     box-shadow: 0 6px 16px rgb(17 17 17 / 30%);
     flex-shrink: 0;
   }
@@ -441,7 +441,7 @@ onMounted(async () => {
   gap: 10px;
   margin-top: 18px;
   padding: 12px 14px;
-  background: #111111;
+  background: var(--app-primary);
   border: 1px solid rgb(17 17 17 / 14%);
   border-radius: 12px;
 
@@ -464,7 +464,7 @@ onMounted(async () => {
     }
 
     &.accent .fn-icon {
-      background: #111111;
+      background: var(--app-primary);
     }
   }
 
@@ -474,8 +474,8 @@ onMounted(async () => {
     justify-content: center;
     width: 30px;
     height: 30px;
-    color: #fff;
-    background: #111111;
+    color: var(--app-primary-text);
+    background: var(--app-primary);
     border-radius: 8px;
     flex-shrink: 0;
   }
@@ -548,7 +548,7 @@ onMounted(async () => {
   }
 
   &.checking {
-    color: #111111;
+    color: #18191b;
     background: rgb(17 17 17 / 10%);
   }
 }
@@ -566,14 +566,14 @@ onMounted(async () => {
 
 .test-btn {
   border: none;
-  background: #111111;
+  background: var(--app-primary);
   box-shadow: 0 4px 12px rgb(17 17 17 / 30%);
   transition: all 0.2s;
   flex-shrink: 0;
 
   &:hover,
   &:focus {
-    background: #111111;
+    background: var(--app-primary);
     transform: translateY(-1px);
     box-shadow: 0 6px 16px rgb(17 17 17 / 40%);
   }
@@ -651,8 +651,8 @@ onMounted(async () => {
       width: 4px;
       height: 15px;
       content: '';
-      background: #111111;
-      border-radius: 2px;
+      background: var(--app-primary);
+      border-radius: 6px;
     }
   }
 
@@ -664,7 +664,7 @@ onMounted(async () => {
   .count-badge {
     padding: 2px 10px;
     font-size: 12px;
-    color: #111111;
+    color: #18191b;
     background: rgb(17 17 17 / 10%);
     border-radius: 999px;
   }
@@ -675,7 +675,7 @@ onMounted(async () => {
   align-items: center;
   gap: 10px;
   padding: 12px 14px;
-  background: #111111;
+  background: var(--app-primary);
   border: 1px solid rgb(17 17 17 / 18%);
   border-radius: 12px;
   transition: all 0.2s;
@@ -686,7 +686,7 @@ onMounted(async () => {
   }
 
   .url-icon {
-    color: #111111;
+    color: #18191b;
     flex-shrink: 0;
   }
 
@@ -701,11 +701,11 @@ onMounted(async () => {
   .copy-btn {
     flex-shrink: 0;
     border: none;
-    background: #111111;
+    background: var(--app-primary);
 
     &:hover,
     &:focus {
-      background: #111111;
+      background: var(--app-primary);
     }
   }
 }
@@ -757,7 +757,7 @@ onMounted(async () => {
     font-size: 12.5px;
     line-height: 1.7;
     color: #e2e8f0;
-    background: #111111;
+    background: var(--app-primary);
     overflow-x: auto;
   }
 }
@@ -799,13 +799,13 @@ onMounted(async () => {
     left: 0;
     height: 2px;
     content: '';
-    background: #111111;
+    background: var(--app-primary);
     opacity: 0;
     transition: opacity 0.2s;
   }
 
   &:hover {
-    border-color: #111111;
+    border-color: var(--app-border-strong);
     box-shadow: 0 4px 14px rgb(17 17 17 / 12%);
     transform: translateY(-2px);
 
@@ -826,8 +826,8 @@ onMounted(async () => {
     justify-content: center;
     width: 24px;
     height: 24px;
-    color: #fff;
-    background: #111111;
+    color: var(--app-primary-text);
+    background: var(--app-primary);
     border-radius: 7px;
     flex-shrink: 0;
   }
@@ -860,7 +860,7 @@ onMounted(async () => {
     border-radius: 6px;
 
     &.required {
-      color: #111111;
+      color: #18191b;
       background: rgb(59 130 246 / 10%);
     }
 

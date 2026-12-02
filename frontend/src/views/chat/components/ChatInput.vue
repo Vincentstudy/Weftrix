@@ -348,7 +348,7 @@ const ACCESS_MODES = [
     label: '工作区内修改',
     desc: '允许常规操作，删除 / 执行 / 重启等高危操作被拦截',
     icon: FolderOpened,
-    color: '#111111',
+    color: '#18191b',
     bg: 'rgb(17 17 17 / 12%)'
   },
   {
@@ -749,7 +749,7 @@ async function handleSend() {
   transition: all 0.2s;
 
   &:hover {
-    color: #111111;
+    color: #18191b;
     background: #f1f5f9;
   }
 }
@@ -792,8 +792,8 @@ async function handleSend() {
     }
 
     &.active {
-      color: #fff;
-      background: #111111;
+      color: var(--app-primary-text);
+      background: var(--app-primary);
       box-shadow: 0 1px 4px rgb(17 17 17 / 32%);
     }
   }
@@ -1011,7 +1011,7 @@ async function handleSend() {
   line-height: 1.5;
   color: #1665c0;
   background: rgb(64 158 255 / 8%);
-  border-left: 2px solid #111111;
+  border-left: 2px solid #18191b;
   border-radius: 4px;
 
   .el-icon {
@@ -1032,9 +1032,9 @@ async function handleSend() {
   gap: 5px;
   padding: 7px 16px;
   font-size: 13px;
-  color: #fff;
+  color: var(--app-primary-text);
   cursor: pointer;
-  background: #111111;
+  background: var(--app-primary);
   border: none;
   border-radius: 10px;
   box-shadow: 0 2px 8px rgb(17 17 17 / 25%);
@@ -1105,7 +1105,7 @@ async function handleSend() {
     height: 44px;
     font-size: 22px;
     color: #f56c6c;
-    background: #111111;
+    background: var(--app-primary);
     border-radius: 13px;
     box-shadow: inset 0 0 0 1px rgb(247 247 244 / 26%);
   }

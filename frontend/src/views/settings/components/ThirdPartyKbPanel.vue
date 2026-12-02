@@ -651,22 +651,22 @@ async function remove(item: ThirdPartyKnowledgeBase) {
   justify-content: center;
   width: 40px;
   height: 40px;
-  color: #fff;
-  background: #111111;
+  color: var(--app-primary-text);
+  background: var(--app-primary);
   border-radius: 12px;
   box-shadow: 0 6px 16px rgb(17 17 17 / 26%);
 }
 
 .tp-badge--ragflow {
-  background: #111111;
+  background: var(--app-primary);
 }
 
 .tp-badge--dify {
-  background: #111111;
+  background: var(--app-primary);
 }
 
 .tp-badge--weknora {
-  background: #111111;
+  background: var(--app-primary);
 }
 
 .tp-title {
@@ -781,8 +781,8 @@ async function remove(item: ThirdPartyKnowledgeBase) {
   justify-content: center;
   width: 60px;
   height: 60px;
-  color: #fff;
-  background: #111111;
+  color: var(--app-primary-text);
+  background: var(--app-primary);
   border-radius: 18px;
   box-shadow: 0 10px 24px rgb(17 17 17 / 28%);
 }
@@ -841,7 +841,7 @@ async function remove(item: ThirdPartyKnowledgeBase) {
 }
 
 .tp-key-toggle:hover {
-  color: var(--app-accent, #111111);
+  color: var(--app-accent, #18191b);
 }
 
 .tp-key-toggle.is-busy {

@@ -511,7 +511,7 @@ onMounted(() => {
     width: 90px;
     height: 90px;
     content: '';
-    background: #111111;
+    background: var(--app-primary);
     opacity: 0.1;
   }
 
@@ -563,18 +563,18 @@ onMounted(() => {
 }
 
 .stat-card--blue {
-  color: #111111;
+  color: #18191b;
 
   .stat-icon {
-    background: #111111;
+    background: var(--app-primary);
   }
 }
 
 .stat-card--violet {
-  color: #111111;
+  color: #18191b;
 
   .stat-icon {
-    background: #111111;
+    background: var(--app-primary);
   }
 }
 
@@ -590,7 +590,7 @@ onMounted(() => {
   color: #64748b;
 
   .stat-icon {
-    background: #111111;
+    background: var(--app-primary);
   }
 }
 
@@ -732,8 +732,8 @@ onMounted(() => {
   height: 24px;
   font-size: 11px;
   font-weight: 600;
-  color: #fff;
-  background: #111111;
+  color: var(--app-primary-text);
+  background: var(--app-primary);
   border-radius: 50%;
 }
 
@@ -757,19 +757,19 @@ onMounted(() => {
 }
 
 .tone-violet {
-  color: #111111;
+  color: #18191b;
   background: rgb(17 17 17 / 12%);
   border-color: rgb(17 17 17 / 25%);
 }
 
 .tone-blue {
-  color: #111111;
+  color: #18191b;
   background: rgb(59 130 246 / 12%);
   border-color: rgb(59 130 246 / 25%);
 }
 
 .tone-indigo {
-  color: #111111;
+  color: #18191b;
   background: rgb(17 17 17 / 12%);
   border-color: rgb(17 17 17 / 25%);
 }
@@ -840,7 +840,7 @@ onMounted(() => {
 }
 
 .method-get {
-  color: #111111;
+  color: #18191b;
   background: rgb(59 130 246 / 14%);
 }
 

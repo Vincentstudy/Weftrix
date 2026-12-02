@@ -815,7 +815,7 @@ async function installMarket(p: MarketPlugin) {
           `<div style="line-height:1.75;font-size:13px;color:#334155">
             <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px">
               <div style="width:34px;height:34px;border-radius:9px;background:rgb(17 17 17 / 12%);display:flex;align-items:center;justify-content:center;flex-shrink:0">
-                <svg width="18" height="18" viewBox="0 0 1024 1024" fill="#111111"><path d="M512 64a448 448 0 1 0 0 896 448 448 0 0 0 0-896zm0 64a384 384 0 1 1 0 768 384 384 0 0 1 0-768zm-32 192v64h64v-64h-64zm0 128v320h64V448h-64z"/></svg>
+                <svg width="18" height="18" viewBox="0 0 1024 1024" fill="#18191b"><path d="M512 64a448 448 0 1 0 0 896 448 448 0 0 0 0-896zm0 64a384 384 0 1 1 0 768 384 384 0 0 1 0-768zm-32 192v64h64v-64h-64zm0 128v320h64V448h-64z"/></svg>
               </div>
               <div>
                 <div style="font-weight:600;color:#0f172a;font-size:13.5px">插件已安装，仅在官方 Web GUI 生效</div>
@@ -1072,7 +1072,7 @@ onMounted(async () => {
   padding: 20px;
   overflow-y: auto;
   overflow-x: hidden;
-  background: #111111;
+  background: var(--app-primary);
   display: flex;
   flex-direction: column;
   gap: 16px;
@@ -1090,7 +1090,7 @@ onMounted(async () => {
     left: 6%;
     width: 420px;
     height: 420px;
-    background: #111111;
+    background: var(--app-primary);
   }
 
   &::after {
@@ -1098,7 +1098,7 @@ onMounted(async () => {
     bottom: -160px;
     width: 480px;
     height: 480px;
-    background: #111111;
+    background: var(--app-primary);
   }
 }
 
@@ -1123,7 +1123,7 @@ onMounted(async () => {
     width: 280px;
     height: 280px;
     content: '';
-    background: #111111;
+    background: var(--app-primary);
     pointer-events: none;
   }
 
@@ -1146,11 +1146,11 @@ onMounted(async () => {
     width: 46px;
     height: 46px;
     border-radius: 13px;
-    background: #111111;
+    background: var(--app-primary);
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #fff;
+    color: var(--app-primary-text);
     box-shadow: 0 6px 16px rgb(17 17 17 / 30%);
     flex-shrink: 0;
   }
@@ -1200,7 +1200,7 @@ onMounted(async () => {
   gap: 10px;
   margin-top: 18px;
   padding: 12px 14px;
-  background: #111111;
+  background: var(--app-primary);
   border: 1px solid rgb(17 17 17 / 14%);
   border-radius: 12px;
 
@@ -1223,7 +1223,7 @@ onMounted(async () => {
     }
 
     &.accent .fn-icon {
-      background: #111111;
+      background: var(--app-primary);
     }
   }
 
@@ -1233,8 +1233,8 @@ onMounted(async () => {
     justify-content: center;
     width: 30px;
     height: 30px;
-    color: #fff;
-    background: #111111;
+    color: var(--app-primary-text);
+    background: var(--app-primary);
     border-radius: 8px;
     flex-shrink: 0;
   }
@@ -1505,7 +1505,7 @@ onMounted(async () => {
   }
 
   &.builtin .origin-dot {
-    background: #111111;
+    background: var(--app-primary);
   }
 
   .origin-count {
@@ -1613,7 +1613,7 @@ onMounted(async () => {
   }
 
   &.on {
-    color: #fff;
+    color: var(--app-primary-text);
     border-color: transparent;
     box-shadow: 0 2px 10px rgb(15 23 42 / 12%);
 
@@ -1623,11 +1623,11 @@ onMounted(async () => {
     }
   }
 
-  &.all.on { background: #111111; }
-  &.ready.on { background: #111111; }
-  &.sdk.on { background: #111111; }
-  &.gui.on { background: #111111; }
-  &.duplicate.on { background: #111111; }
+  &.all.on { background: var(--app-primary); }
+  &.ready.on { background: var(--app-primary); }
+  &.sdk.on { background: var(--app-primary); }
+  &.gui.on { background: var(--app-primary); }
+  &.duplicate.on { background: var(--app-primary); }
 }
 
 /* ---------- 已安装市场插件：有效性徽章 ---------- */
@@ -1696,7 +1696,7 @@ onMounted(async () => {
     left: 0;
     height: 2px;
     content: '';
-    background: #111111;
+    background: var(--app-primary);
     opacity: 0;
     transition: opacity 0.2s;
   }
@@ -1735,14 +1735,14 @@ onMounted(async () => {
     justify-content: center;
     width: 34px;
     height: 34px;
-    color: #fff;
-    background: #111111;
+    color: var(--app-primary-text);
+    background: var(--app-primary);
     border-radius: 9px;
     flex-shrink: 0;
     box-shadow: 0 4px 10px rgb(17 17 17 / 22%);
 
     &.tool {
-      background: #111111;
+      background: var(--app-primary);
       box-shadow: 0 4px 10px rgb(17 17 17 / 22%);
     }
   }
@@ -1816,7 +1816,7 @@ onMounted(async () => {
     gap: 4px;
     padding: 3px 9px;
     font-size: 11.5px;
-    color: #111111;
+    color: #18191b;
     background: rgb(17 17 17 / 8%);
     border: 1px solid rgb(17 17 17 / 18%);
     border-radius: 999px;
@@ -1846,18 +1846,18 @@ onMounted(async () => {
     padding: 26px 16px;
     border-radius: 12px;
     border: 1.5px dashed rgb(17 17 17 / 35%);
-    background: #111111;
+    background: var(--app-primary);
     transition: all 0.2s;
 
     &:hover {
-      border-color: #111111;
+      border-color: var(--app-border-strong);
       background: rgb(17 17 17 / 8%);
     }
   }
 
   .upload-icon {
     font-size: 38px;
-    color: #111111;
+    color: #18191b;
   }
 
   .upload-text {
@@ -1866,7 +1866,7 @@ onMounted(async () => {
     color: #475569;
 
     em {
-      color: #111111;
+      color: #18191b;
       font-style: normal;
       font-weight: 600;
     }
@@ -1924,7 +1924,7 @@ onMounted(async () => {
 
   code {
     padding: 0 3px;
-    color: #111111;
+    color: #18191b;
     background: rgb(17 17 17 / 8%);
     border-radius: 3px;
   }
@@ -1970,8 +1970,8 @@ onMounted(async () => {
       height: 12px;
       margin-right: 6px;
       content: '';
-      background: #111111;
-      border-radius: 2px;
+      background: var(--app-primary);
+      border-radius: 6px;
       vertical-align: -1px;
     }
   }
@@ -1992,7 +1992,7 @@ onMounted(async () => {
 
   .dt-name {
     font-size: 12px;
-    color: #111111;
+    color: #18191b;
   }
 
   .dt-desc {

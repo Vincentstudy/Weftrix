@@ -398,7 +398,7 @@ onMounted(load)
   flex-direction: column;
   gap: 14px;
   padding-bottom: 4px;
-  --mem-accent: #4f6ef7;
+  --mem-accent: var(--app-primary);
 }
 
 /* ---------- 头部 ---------- */
@@ -429,8 +429,8 @@ onMounted(load)
   flex: none;
   border-radius: 13px;
   font-size: 22px;
-  color: #fff;
-  background: #111111;
+  color: var(--app-primary-text);
+  background: var(--app-primary);
   box-shadow: 0 8px 20px -10px rgba(79, 110, 247, 0.7);
 }
 
@@ -771,7 +771,7 @@ onMounted(load)
 }
 
 .filter-chip.active em {
-  color: #fff;
+  color: var(--app-primary-text);
   background: var(--mem-accent);
 }
 
@@ -824,7 +824,7 @@ onMounted(load)
 }
 
 .memory-item.cat-fact {
-  --cat-color: #111111;
+  --cat-color: #18191b;
 }
 
 .memory-item.cat-instruction {

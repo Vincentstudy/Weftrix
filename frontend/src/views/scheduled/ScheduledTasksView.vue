@@ -480,7 +480,7 @@ function toLocalInput(value: string): string {
 .task-expert {
   padding: 1px 8px;
   font-size: 11px;
-  color: #111111;
+  color: #18191b;
   background: #f3e8ff;
   border-radius: 999px;
 }

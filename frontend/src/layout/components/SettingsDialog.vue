@@ -178,8 +178,8 @@ watch(visibleGroups, (groups) => {
   justify-content: center;
   width: 36px;
   height: 36px;
-  color: #fff;
-  background: #111111;
+  color: var(--app-primary-text);
+  background: var(--app-primary);
   border-radius: 10px;
   box-shadow: 0 6px 16px var(--app-primary-shadow);
 }

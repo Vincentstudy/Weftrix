@@ -12,10 +12,13 @@ const MODE_KEY = 'aiops-theme-mode'
 const COLOR_KEY = 'aiops-theme-color'
 const COLLAPSE_KEY = 'aiops-sidebar-collapsed'
 
-/** 主题色：墨色为唯一强调色 */
+/** 主题色：安全橙为唯一强调色（深色 #ff4a1f；浅色下 applyTheme 自动换成 #d63a0c 保证对比度） */
 export const THEME_COLORS = [
-  { name: '墨色', value: '#111111' }
+  { name: '安全橙', value: '#ff4a1f' }
 ]
+
+/** 浅色模式下的主色：安全橙原色配白字对比度不足，加深一级 */
+export const LIGHT_PRIMARY = '#d63a0c'
 
 function hexToRgb(hex: string): [number, number, number] {
   const value = hex.replace('#', '')
@@ -40,7 +43,7 @@ function rgba(hex: string, alpha: number): string {
 }
 
 export const useAppStore = defineStore('app', () => {
-  const themeMode = ref<ThemeMode>((localStorage.getItem(MODE_KEY) as ThemeMode) || 'light')
+  const themeMode = ref<ThemeMode>((localStorage.getItem(MODE_KEY) as ThemeMode) || 'dark')
   const primaryColor = ref(localStorage.getItem(COLOR_KEY) || THEME_COLORS[0].value)
   const collapsed = ref(localStorage.getItem(COLLAPSE_KEY) === '1')
   const tabs = ref<AppTab[]>([])
@@ -54,20 +57,24 @@ export const useAppStore = defineStore('app', () => {
     root.classList.toggle('dark', dark)
 
     const base = primaryColor.value
+    // 深色用安全橙原色配深色字；浅色换成加深的安全橙配白字，保证对比度
+    const primary = dark ? base : LIGHT_PRIMARY
+    const primaryText = dark ? '#18191b' : '#ffffff'
     // 暗色下浅色阶向暗背景混合，避免出现刺眼的浅色块
     const blendTarget = dark ? '#141416' : '#ffffff'
-    root.style.setProperty('--el-color-primary', base)
-    root.style.setProperty('--el-color-primary-light-3', mix(base, blendTarget, 0.3))
-    root.style.setProperty('--el-color-primary-light-5', mix(base, blendTarget, 0.5))
-    root.style.setProperty('--el-color-primary-light-7', mix(base, blendTarget, 0.7))
-    root.style.setProperty('--el-color-primary-light-8', mix(base, blendTarget, 0.8))
-    root.style.setProperty('--el-color-primary-light-9', mix(base, blendTarget, 0.9))
-    root.style.setProperty('--el-color-primary-dark-2', mix(base, '#000000', 0.2))
+    root.style.setProperty('--el-color-primary', primary)
+    root.style.setProperty('--el-color-primary-light-3', mix(primary, blendTarget, 0.3))
+    root.style.setProperty('--el-color-primary-light-5', mix(primary, blendTarget, 0.5))
+    root.style.setProperty('--el-color-primary-light-7', mix(primary, blendTarget, 0.7))
+    root.style.setProperty('--el-color-primary-light-8', mix(primary, blendTarget, 0.8))
+    root.style.setProperty('--el-color-primary-light-9', mix(primary, blendTarget, 0.9))
+    root.style.setProperty('--el-color-primary-dark-2', mix(primary, '#000000', 0.2))
 
-    root.style.setProperty('--app-primary', base)
-    root.style.setProperty('--app-primary-soft', rgba(base, dark ? 0.18 : 0.1))
-    root.style.setProperty('--app-primary-softer', rgba(base, dark ? 0.12 : 0.06))
-    root.style.setProperty('--app-primary-shadow', rgba(base, dark ? 0.3 : 0.22))
+    root.style.setProperty('--app-primary', primary)
+    root.style.setProperty('--app-primary-text', primaryText)
+    root.style.setProperty('--app-primary-soft', rgba(primary, dark ? 0.18 : 0.1))
+    root.style.setProperty('--app-primary-softer', rgba(primary, dark ? 0.12 : 0.06))
+    root.style.setProperty('--app-primary-shadow', rgba(primary, dark ? 0.3 : 0.22))
   }
 
   function setMode(mode: ThemeMode) {
@@ -113,6 +120,12 @@ export const useAppStore = defineStore('app', () => {
   }
 
   function init() {
+    // 旧版存过的主题色（墨色 #111111 / 旧蓝 #5D87FF）已不在可选列表里，重置为安全橙，
+    // 避免用户浏览器还沿用被否决的配色
+    if (!THEME_COLORS.some((c) => c.value === primaryColor.value)) {
+      primaryColor.value = THEME_COLORS[0].value
+      localStorage.setItem(COLOR_KEY, primaryColor.value)
+    }
     applyTheme()
   }
 

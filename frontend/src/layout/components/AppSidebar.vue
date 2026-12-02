@@ -351,7 +351,7 @@ function fmtDate(iso?: string): string {
     height: 32px;
     overflow: hidden;
     background: #08111b;
-    border-radius: 2px;
+    border-radius: 6px;
     box-shadow: 0 4px 12px rgba(8, 17, 27, 0.22);
     flex-shrink: 0;
 
@@ -415,10 +415,10 @@ function fmtDate(iso?: string): string {
   font-family: inherit;
   font-size: 13px;
   font-weight: 600;
-  color: #fff;
+  color: var(--app-primary-text);
   letter-spacing: 0.3px;
   cursor: pointer;
-  background: #111111;
+  background: var(--app-primary);
   border: 0;
   border-radius: 9px;
   box-shadow: 0 6px 14px -8px rgb(17 17 17 / 70%);
@@ -539,7 +539,7 @@ function fmtDate(iso?: string): string {
     bottom: 10px;
     left: 4px;
     width: 1px;
-    background: #111111;
+    background: var(--app-primary);
   }
 }
 
@@ -712,19 +712,19 @@ function fmtDate(iso?: string): string {
     padding: 5px 12px;
     font-size: 11px;
     font-weight: 600;
-    color: #111111;
+    color: #18191b;
     letter-spacing: 0.4px;
     white-space: nowrap;
     cursor: default;
     user-select: none;
-    background: #f7f7f4;
+    background: #f4f3f1;
     border: 1px solid var(--app-border);
-    border-radius: 2px;
+    border-radius: 6px;
     box-shadow: none;
     transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
 
     &:hover {
-      border-color: #111111;
+      border-color: var(--app-border-strong);
       box-shadow: none;
       transform: translateY(-1px);
     }

@@ -526,7 +526,7 @@ async function onTest() {
   padding: 10px 12px;
   font-size: 11.5px;
   line-height: 1.6;
-  color: #111111;
+  color: #18191b;
   background: rgb(59 130 246 / 10%);
   border-radius: var(--app-radius-sm);
 }

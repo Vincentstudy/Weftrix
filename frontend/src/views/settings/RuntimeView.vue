@@ -203,7 +203,7 @@ onMounted(load)
     justify-content: center;
     width: 34px;
     height: 34px;
-    color: #111111;
+    color: #18191b;
     background: rgb(17 17 17 / 12%);
     border-radius: 10px;
   }

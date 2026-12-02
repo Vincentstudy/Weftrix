@@ -381,7 +381,7 @@ onMounted(() => {
   gap: 12px;
   padding: 14px 16px 16px;
   margin-bottom: 16px;
-  background: #111111;
+  background: var(--app-primary);
   border: 1px solid rgb(17 17 17 / 22%);
   border-radius: 12px;
 
@@ -397,8 +397,8 @@ onMounted(() => {
     justify-content: center;
     width: 34px;
     height: 34px;
-    color: #fff;
-    background: #111111;
+    color: var(--app-primary-text);
+    background: var(--app-primary);
     border-radius: 9px;
     box-shadow: 0 5px 14px rgb(17 17 17 / 28%);
   }

@@ -447,8 +447,8 @@ onMounted(loadAll)
     height: 56px;
     font-size: 22px;
     font-weight: 700;
-    color: #fff;
-    background: #111111;
+    color: var(--app-primary-text);
+    background: var(--app-primary);
     border-radius: 16px;
   }
 

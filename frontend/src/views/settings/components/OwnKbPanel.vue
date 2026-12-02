@@ -1376,10 +1376,10 @@ const FILE_GROUP_ACCENTS: Record<string, string> = {
   word: '#2f6feb',
   excel: '#2e9e5b',
   ppt: '#e07b39',
-  markdown: '#111111',
+  markdown: '#18191b',
   text: '#64748b',
   structured: '#d97706',
-  web: '#111111',
+  web: '#18191b',
   code: '#14b8a6'
 }
 
@@ -2634,7 +2634,7 @@ function formatTime(value?: string | null) {
   justify-content: space-between;
   gap: 16px;
   padding: 18px 22px;
-  background: #111111;
+  background: var(--app-primary);
   border-bottom: 1px solid var(--app-border);
 }
 
@@ -3223,7 +3223,7 @@ function formatTime(value?: string | null) {
   i {
     display: block;
     height: 100%;
-    background: #111111;
+    background: var(--app-primary);
     border-radius: 999px;
     transition: width 0.3s ease;
   }

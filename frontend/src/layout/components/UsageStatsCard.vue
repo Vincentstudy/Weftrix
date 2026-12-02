@@ -97,7 +97,7 @@ function compact(n: number) {
   padding: 9px 11px 8px;
   margin-bottom: 8px;
   cursor: pointer;
-  background: #111111;
+  background: var(--app-primary);
   border: 1px solid var(--app-border);
   border-radius: var(--app-radius-sm);
   transition: border-color 0.16s, box-shadow 0.16s, transform 0.16s;

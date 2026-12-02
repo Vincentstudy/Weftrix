@@ -405,7 +405,7 @@ const PRESETS = [
     name: '平衡模式',
     desc: '4 人上限，支持并行任务，适合分析 + 执行',
     icon: Timer,
-    color: '#111111',
+    color: '#18191b',
     bg: 'rgb(17 17 17 / 10%)',
     members: 4,
     parallel: 3,
@@ -889,7 +889,7 @@ async function onPreview() {
   justify-content: center;
   width: 30px;
   height: 30px;
-  color: #111111;
+  color: #18191b;
   background: rgb(17 17 17 / 10%);
   border-radius: 8px;
 }
@@ -965,7 +965,7 @@ async function onPreview() {
   }
 
   &.is-info {
-    color: #111111;
+    color: #18191b;
     background: rgb(59 130 246 / 9%);
   }
 }
@@ -998,7 +998,7 @@ async function onPreview() {
 .param-val {
   font-size: 11px;
   font-weight: 600;
-  color: #111111;
+  color: #18191b;
 }
 
 .param-tip {
@@ -1066,7 +1066,7 @@ async function onPreview() {
   padding: 4px 10px;
   font-size: 11px;
   cursor: pointer;
-  color: #111111;
+  color: #18191b;
   background: rgb(17 17 17 / 8%);
   border: 1px solid rgb(17 17 17 / 30%);
   border-radius: 999px;
@@ -1098,7 +1098,7 @@ async function onPreview() {
   height: 22px;
   font-size: 10.5px;
   font-weight: 700;
-  color: #111111;
+  color: #18191b;
   background: rgb(17 17 17 / 10%);
   border-radius: 50%;
 }
@@ -1168,7 +1168,7 @@ async function onPreview() {
   border-radius: 999px;
 
   &.model {
-    color: #111111;
+    color: #18191b;
     background: rgb(17 17 17 / 10%);
   }
 
@@ -1237,7 +1237,7 @@ async function onPreview() {
   padding-top: 1px;
   font-size: 11px;
   font-weight: 700;
-  color: #111111;
+  color: #18191b;
 }
 
 .task-main {

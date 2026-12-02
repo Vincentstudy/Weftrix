@@ -226,8 +226,8 @@ function chartTip(d: UsageBucket & { date: string }) {
     justify-content: center;
     width: 38px;
     height: 38px;
-    color: #fff;
-    background: #111111;
+    color: var(--app-primary-text);
+    background: var(--app-primary);
     border-radius: 11px;
     box-shadow: 0 6px 16px rgb(17 17 17 / 30%);
     flex-shrink: 0;
@@ -305,7 +305,7 @@ function chartTip(d: UsageBucket & { date: string }) {
   padding: 14px 16px;
   background: var(--app-surface-soft);
   border: 1px solid var(--app-border);
-  border-radius: 2px;
+  border-radius: 6px;
 
   .ud-card-label {
     font-size: 11.5px;
@@ -332,7 +332,7 @@ function chartTip(d: UsageBucket & { date: string }) {
   }
 
   &.ud-card-primary {
-    background: #111111;
+    background: var(--app-primary);
     border-color: transparent;
     box-shadow: 0 8px 20px rgb(17 17 17 / 24%);
 
@@ -342,7 +342,7 @@ function chartTip(d: UsageBucket & { date: string }) {
     }
 
     .ud-card-value {
-      color: #fff;
+      color: var(--app-primary-text);
     }
   }
 }
@@ -353,7 +353,7 @@ function chartTip(d: UsageBucket & { date: string }) {
   gap: 8px;
   padding: 12px 14px 14px;
   border: 1px solid var(--app-border);
-  border-radius: 2px;
+  border-radius: 6px;
 }
 
 .ud-section-head {
@@ -389,10 +389,10 @@ function chartTip(d: UsageBucket & { date: string }) {
   i {
     width: 8px;
     height: 8px;
-    border-radius: 2px;
+    border-radius: 6px;
 
     &.in {
-      background: #111111;
+      background: var(--app-text-3);
     }
 
     &.out {
@@ -441,11 +441,11 @@ function chartTip(d: UsageBucket & { date: string }) {
     border-radius: 3px 3px 0 0;
 
     &.out {
-      background: #111111;
+      background: var(--app-primary);
     }
 
     &.in {
-      background: #111111;
+      background: var(--app-text-3);
     }
   }
 }
@@ -516,11 +516,11 @@ function chartTip(d: UsageBucket & { date: string }) {
       display: block;
       height: 100%;
       border-radius: 999px;
-      background: #111111;
+      background: var(--app-primary);
     }
 
     &.soft i {
-      background: #111111;
+      background: var(--app-primary);
     }
   }
 

@@ -454,7 +454,7 @@ onMounted(loadServers)
 .mcp-page {
   min-height: 100%;
   padding: 20px;
-  background: #111111;
+  background: var(--app-primary);
 }
 
 .glass-card {
@@ -481,11 +481,11 @@ onMounted(loadServers)
     width: 42px;
     height: 42px;
     border-radius: 12px;
-    background: #111111;
+    background: var(--app-primary);
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #fff;
+    color: var(--app-primary-text);
     box-shadow: 0 4px 12px rgb(17 17 17 / 30%);
   }
 
@@ -505,13 +505,13 @@ onMounted(loadServers)
 
 .add-btn {
   border: none;
-  background: #111111;
+  background: var(--app-primary);
   box-shadow: 0 4px 12px rgb(17 17 17 / 30%);
   transition: all 0.2s;
 
   &:hover,
   &:focus {
-    background: #111111;
+    background: var(--app-primary);
     transform: translateY(-1px);
     box-shadow: 0 6px 16px rgb(17 17 17 / 40%);
   }
@@ -561,8 +561,8 @@ onMounted(loadServers)
     width: 30px;
     height: 30px;
     border-radius: 8px;
-    background: #111111;
-    color: #111111;
+    background: var(--app-primary);
+    color: #18191b;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -633,7 +633,7 @@ onMounted(loadServers)
 
   &.loading {
     background: rgb(17 17 17 / 8%);
-    color: #111111;
+    color: #18191b;
   }
 
   &.error {
@@ -649,7 +649,7 @@ onMounted(loadServers)
 
   &.ready {
     background: rgb(17 17 17 / 10%);
-    color: #111111;
+    color: #18191b;
     cursor: pointer;
     transition: all 0.2s;
 
@@ -687,11 +687,11 @@ onMounted(loadServers)
       width: 38px;
       height: 38px;
       border-radius: 10px;
-      background: #111111;
+      background: var(--app-primary);
       display: flex;
       align-items: center;
       justify-content: center;
-      color: #fff;
+      color: var(--app-primary-text);
       flex-shrink: 0;
     }
 
@@ -736,7 +736,7 @@ onMounted(loadServers)
     transition: all 0.2s;
 
     &:hover {
-      border-color: #111111;
+      border-color: var(--app-border-strong);
       box-shadow: 0 4px 12px rgb(17 17 17 / 12%);
       transform: translateY(-1px);
     }
@@ -757,7 +757,7 @@ onMounted(loadServers)
 
   .tool-full {
     font-size: 11px;
-    color: #111111;
+    color: #18191b;
     background: rgb(17 17 17 / 8%);
     padding: 2px 8px;
     border-radius: 10px;

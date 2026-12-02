@@ -507,11 +507,11 @@ onMounted(load)
     inset: 0 0 auto;
     height: 3px;
     content: '';
-    background: #111111;
+    background: var(--app-primary);
   }
 
   &.zip::before {
-    background: #111111;
+    background: var(--app-primary);
   }
 
   &:hover {
@@ -546,14 +546,14 @@ onMounted(load)
   width: 40px;
   height: 40px;
   font-size: 19px;
-  color: #fff;
-  background: #111111;
+  color: var(--app-primary-text);
+  background: var(--app-primary);
   border-radius: 12px;
   box-shadow: 0 6px 14px rgba(79, 140, 255, 0.25);
 }
 
 .skill-card.zip .skill-avatar {
-  background: #111111;
+  background: var(--app-primary);
   box-shadow: 0 6px 14px rgba(249, 115, 22, 0.24);
 }
 
@@ -616,8 +616,8 @@ onMounted(load)
   height: 28px;
   font-size: 12px;
   font-weight: 600;
-  color: #fff;
-  background: #111111;
+  color: var(--app-primary-text);
+  background: var(--app-primary);
   border-radius: 9px;
 }
 
@@ -626,7 +626,7 @@ onMounted(load)
 }
 
 .skill-card.zip .owner-avatar {
-  background: #111111;
+  background: var(--app-primary);
 }
 
 .skill-card.disabled .owner-avatar {
@@ -797,7 +797,7 @@ onMounted(load)
   gap: 12px;
   padding: 14px 16px;
   margin-bottom: 14px;
-  background: #111111;
+  background: var(--app-primary);
   border: 1px solid rgba(79, 140, 255, 0.18);
   border-radius: 12px;
 }
@@ -809,8 +809,8 @@ onMounted(load)
   width: 40px;
   height: 40px;
   font-size: 20px;
-  color: #fff;
-  background: #111111;
+  color: var(--app-primary-text);
+  background: var(--app-primary);
   border-radius: 12px;
   box-shadow: 0 6px 16px rgba(79, 140, 255, 0.28);
 }
@@ -839,13 +839,13 @@ onMounted(load)
 
 .skill-uploader :deep(.el-upload-dragger:hover) {
   background: rgba(79, 140, 255, 0.06);
-  border-color: #111111;
+  border-color: var(--app-border-strong);
 }
 
 .skill-uploader :deep(.el-icon--upload) {
   margin-bottom: 6px;
   font-size: 40px;
-  color: #111111;
+  color: #18191b;
 }
 
 .skill-uploader :deep(.el-upload__text) {
@@ -856,7 +856,7 @@ onMounted(load)
 .skill-uploader :deep(.el-upload__text em) {
   font-style: normal;
   font-weight: 600;
-  color: #111111;
+  color: #18191b;
 }
 
 .skill-uploader :deep(.el-upload__tip) {

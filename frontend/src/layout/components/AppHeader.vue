@@ -187,8 +187,8 @@ function onCommand(command: string) {
     height: 26px;
     font-size: 12px;
     font-weight: 600;
-    color: #fff;
-    background: #111111;
+    color: var(--app-primary-text);
+    background: var(--app-primary);
     border-radius: 50%;
   }
 

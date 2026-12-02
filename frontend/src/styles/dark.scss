@@ -2,21 +2,33 @@
 html.dark {
   color-scheme: dark;
 
-  --app-bg: #111111;
-  --app-surface: #1a1a1a;
-  --app-surface-soft: #222222;
-  --app-surface-hover: #2a2a2a;
-  --app-border: #3a3a36;
-  --app-border-strong: #f5f3ee;
-  --app-text-1: #f5f3ee;
-  --app-text-2: #b8b8b0;
-  --app-text-3: #8a8a86;
+  --app-bg: #18191b;
+  --app-surface: #222427;
+  --app-surface-soft: #2b2e33;
+  --app-surface-hover: #32363b;
+  --app-border: rgba(255, 255, 255, 0.08);
+  --app-border-strong: rgba(255, 255, 255, 0.28);
+  --app-text-1: #eff0f1;
+  --app-text-2: #b6b8bc;
+  --app-text-3: #8a8f98;
+
+  // 深色主调：安全橙原色 + 深色字（浅色下由 store 换成 #d63a0c + 白字）
+  --app-primary: #ff4a1f;
+  --app-primary-text: #18191b;
+  --app-primary-soft: rgb(255 74 31 / 14%);
+  --app-primary-softer: rgb(255 74 31 / 8%);
+  --app-primary-shadow: rgb(255 74 31 / 30%);
+
+  // 语义色（深色下提亮一级）
+  --app-success: #34c77b;
+  --app-warning: #f5a524;
+  --app-error: #f04438;
   --app-shadow-sm: 0 1px 2px rgb(0 0 0 / 30%);
   --app-shadow: 0 6px 22px rgb(0 0 0 / 35%);
 
-  --app-sidebar-bg: #111111;
-  --app-header-bg: #111111;
-  --app-tabbar-bg: #111111;
+  --app-sidebar-bg: #18191b;
+  --app-header-bg: #18191b;
+  --app-tabbar-bg: #18191b;
 
   body {
     background-color: var(--app-bg);
@@ -174,7 +186,7 @@ html.dark {
   }
 
   .message-bubble pre {
-    background: #11141a !important;
+    background: #101214 !important;
     border-color: var(--app-border) !important;
   }
 
@@ -298,7 +310,7 @@ html.dark {
   }
 
   .task-expert {
-    color: #f5f3ee !important;
+    color: #eff0f1 !important;
     background: rgb(245 243 238 / 14%) !important;
   }
 
@@ -399,8 +411,8 @@ html.dark {
   }
 
   .chat-header-icon {
-    color: #f5f3ee !important;
-    background: rgb(17 17 17 / 18%) !important;
+    color: #eff0f1 !important;
+    background: rgb(255 255 255 / 18%) !important;
   }
 
   .chat-title {
@@ -421,13 +433,13 @@ html.dark {
     color: var(--app-text-2) !important;
 
     &:hover {
-      color: #f5f3ee !important;
+      color: #eff0f1 !important;
       background: var(--app-surface-hover) !important;
       box-shadow: 0 0 0 1px var(--app-border) inset !important;
     }
 
     &.bound {
-      color: #f5f3ee !important;
+      color: #eff0f1 !important;
       background: var(--app-primary-softer) !important;
     }
   }
@@ -460,9 +472,9 @@ html.dark {
   }
 
   .team-hint {
-    color: #f5f3ee !important;
-    background: rgb(17 17 17 / 18%) !important;
-    border-color: rgb(17 17 17 / 35%) !important;
+    color: #eff0f1 !important;
+    background: rgb(255 255 255 / 18%) !important;
+    border-color: rgb(255 255 255 / 35%) !important;
   }
 
   // 顶部下拉弹层挂在 body 上
@@ -501,13 +513,13 @@ html.dark {
     color: var(--app-text-3) !important;
 
     strong {
-      color: #f5f3ee !important;
+      color: #eff0f1 !important;
     }
   }
 
   .thinking-card {
-    background: #111111 !important;
-    border-color: rgb(17 17 17 / 25%) !important;
+    background: #18191b !important;
+    border-color: rgb(255 255 255 / 25%) !important;
 
     .thinking-title {
       color: var(--app-text-1) !important;
@@ -520,7 +532,7 @@ html.dark {
 
     .reasoning-text {
       color: var(--app-text-2) !important;
-      border-left-color: rgb(17 17 17 / 35%) !important;
+      border-left-color: rgb(255 255 255 / 35%) !important;
     }
   }
 
@@ -557,8 +569,8 @@ html.dark {
     color: var(--app-text-2) !important;
 
     &:hover {
-      color: #f5f3ee !important;
-      background: rgb(17 17 17 / 16%) !important;
+      color: #eff0f1 !important;
+      background: rgb(255 255 255 / 16%) !important;
     }
   }
 
@@ -620,17 +632,17 @@ html.dark {
   }
 
   .web-sources {
-    background: rgb(17 17 17 / 10%) !important;
-    border-color: rgb(17 17 17 / 28%) !important;
+    background: rgb(255 255 255 / 10%) !important;
+    border-color: rgb(255 255 255 / 28%) !important;
   }
 
   .web-sources-head {
-    color: #f5f3ee !important;
+    color: #eff0f1 !important;
   }
 
   .web-sources-engine {
-    color: #f5f3ee !important;
-    background: rgb(17 17 17 / 22%) !important;
+    color: #eff0f1 !important;
+    background: rgb(255 255 255 / 22%) !important;
   }
 
   .web-sources-count {
@@ -646,8 +658,8 @@ html.dark {
   }
 
   .web-source-index {
-    color: #f5f3ee !important;
-    background: rgb(17 17 17 / 22%) !important;
+    color: #eff0f1 !important;
+    background: rgb(255 255 255 / 22%) !important;
   }
 
   .web-source-title {

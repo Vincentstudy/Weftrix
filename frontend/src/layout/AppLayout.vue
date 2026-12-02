@@ -203,8 +203,8 @@ watch(
   gap: 14px;
   align-items: flex-start;
   padding: 24px 26px 22px;
-  color: #fff;
-  background: #111111;
+  color: var(--app-primary-text);
+  background: var(--app-primary);
 
   &__icon {
     display: flex;
@@ -213,9 +213,9 @@ watch(
     justify-content: center;
     width: 46px;
     height: 46px;
-    color: #fff;
-    background: #111111;
-    border-radius: 2px;
+    color: var(--app-primary-text);
+    background: var(--app-primary);
+    border-radius: 6px;
     box-shadow: 0 10px 24px rgb(17 17 17 / 35%);
 
     svg {
@@ -238,7 +238,8 @@ watch(
     margin-top: 6px;
     font-size: 12.5px;
     line-height: 1.6;
-    color: #f5f3ee;
+    color: var(--app-primary-text);
+    opacity: 0.85;
   }
 
   .mo-badge {
@@ -247,7 +248,7 @@ watch(
     margin-left: auto;
     font-size: 11.5px;
     font-weight: 600;
-    color: #ffffff;
+    color: var(--app-primary-text);
     letter-spacing: 0.4px;
     background: transparent;
     border: 1px solid rgb(255 255 255 / 35%);
@@ -272,7 +273,7 @@ watch(
   color: #92400e;
   background: #fffbeb;
   border: 1px solid #fde68a;
-  border-radius: 2px;
+  border-radius: 6px;
 
   .el-icon {
     flex: none;
@@ -285,9 +286,9 @@ watch(
   gap: 14px;
   align-items: center;
   padding: 14px 16px;
-  background: #111111;
+  background: var(--app-primary);
   border: 1px solid rgb(17 17 17 / 35%);
-  border-radius: 2px;
+  border-radius: 6px;
 
   &__logo {
     display: flex;
@@ -298,10 +299,10 @@ watch(
     height: 44px;
     font-size: 15px;
     font-weight: 800;
-    color: #111111;
+    color: #18191b;
     letter-spacing: 0.5px;
-    background: #f7f7f4;
-    border-radius: 2px;
+    background: #f4f3f1;
+    border-radius: 6px;
   }
 
   &__info {
@@ -326,8 +327,8 @@ watch(
     margin-left: auto;
     font-size: 11.5px;
     font-weight: 600;
-    color: #111111;
-    background: #f7f7f4;
+    color: #18191b;
+    background: #f4f3f1;
     border-radius: 999px;
   }
 }
@@ -359,7 +360,7 @@ watch(
 
   a {
     flex: none;
-    color: #111111;
+    color: #18191b;
     text-decoration: none;
 
     &:hover {
@@ -408,9 +409,9 @@ watch(
   padding: 9px 22px;
   font-size: 12.5px;
   font-weight: 600;
-  color: #fff;
+  color: var(--app-primary-text);
   cursor: pointer;
-  background: #111111;
+  background: var(--app-primary);
   border: none;
   border-radius: 9px;
   box-shadow: 0 8px 20px rgb(17 17 17 / 32%);
@@ -457,10 +458,10 @@ watch(
     right: 14px;
 
     .el-dialog__close {
-      color: rgb(199 210 254 / 70%);
+      color: var(--app-text-2);
 
       &:hover {
-        color: #fff;
+        color: var(--app-primary-text);
       }
     }
   }
@@ -474,16 +475,16 @@ watch(
     }
 
     .mo-provider {
-      background: #f7f7f4;
+      background: #f4f3f1;
     }
 
     .mo-provider__logo {
-      color: #111111;
+      color: #18191b;
       background: rgb(17 17 17 / 22%);
     }
 
     .mo-provider__state {
-      color: #111111;
+      color: #18191b;
       background: rgb(17 17 17 / 22%);
     }
 

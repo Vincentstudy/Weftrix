@@ -133,7 +133,7 @@ function reset() {
   justify-content: center;
   width: 26px;
   height: 26px;
-  color: #fff;
+  color: var(--app-primary-text);
   cursor: pointer;
   border-radius: 50%;
   transition: transform 0.15s, box-shadow 0.15s;
@@ -183,13 +183,13 @@ function reset() {
   .bar-side {
     width: 10px;
     background: var(--app-border-strong);
-    border-radius: 2px;
+    border-radius: 6px;
   }
 
   .bar-main {
     flex: 1;
     background: var(--app-primary-soft);
-    border-radius: 2px;
+    border-radius: 6px;
   }
 }
 

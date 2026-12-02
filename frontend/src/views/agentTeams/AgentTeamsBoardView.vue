@@ -1056,7 +1056,7 @@ function formatDuration(ms: number | null | undefined): string {
   border-radius: 999px;
 
   &.model {
-    color: #111111;
+    color: #18191b;
     background: rgb(17 17 17 / 10%);
   }
 
@@ -1116,13 +1116,13 @@ function formatDuration(ms: number | null | undefined): string {
   width: 100px;
 
   &.done .tl-node {
-    color: #fff;
+    color: var(--app-primary-text);
     background: #16a34a;
     border-color: #16a34a;
   }
 
   &.active .tl-node {
-    color: #fff;
+    color: var(--app-primary-text);
     background: var(--app-primary);
     border-color: var(--app-primary);
     box-shadow: 0 0 0 3px var(--app-primary-softer);
