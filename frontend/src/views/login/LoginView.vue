@@ -172,7 +172,7 @@
             fill="url(#vizCore)"
           />
           <g text-anchor="middle">
-            <text class="viz-core-title" x="150" y="168">WEFTRIX</text>
+            <text class="viz-core-title" x="150" y="168">LIAGENT</text>
             <text class="viz-core-sub" x="150" y="186">AGENT RUNTIME</text>
           </g>
         </svg>
@@ -357,7 +357,7 @@
     </main>
 
     <footer class="page-foot">
-      <span>© {{ year }} WEFTRIX</span>
+      <span>© {{ year }} LIAGENT</span>
       <span>PRIVATE CLOUD · v0.1.0</span>
     </footer>
   </div>
