@@ -236,8 +236,8 @@ watch(() => [route.params.teamId, route.params.memberName], load)
   transition: all 0.16s ease;
 
   &:hover {
-    color: #5b4cf0;
-    border-color: rgb(91 76 240 / 40%);
+    color: #111111;
+    border-color: rgb(17 17 17 / 40%);
   }
 }
 
@@ -305,8 +305,8 @@ watch(() => [route.params.teamId, route.params.memberName], load)
   height: 46px;
   font-size: 18px;
   font-weight: 700;
-  color: #5b4cf0;
-  background: linear-gradient(135deg, rgb(91 76 240 / 18%), rgb(91 76 240 / 8%));
+  color: #111111;
+  background: #111111;
   border-radius: 12px;
 }
 
@@ -339,8 +339,8 @@ watch(() => [route.params.teamId, route.params.memberName], load)
   }
 
   &.working {
-    color: #4f46e5;
-    background: rgb(91 76 240 / 12%);
+    color: #111111;
+    background: rgb(17 17 17 / 12%);
   }
 
   &.error {
@@ -431,7 +431,7 @@ watch(() => [route.params.teamId, route.params.memberName], load)
   word-break: break-word;
   background: var(--app-surface-soft);
   border: 1px solid var(--app-border);
-  border-left: 3px solid rgb(91 76 240 / 55%);
+  border-left: 3px solid rgb(17 17 17 / 55%);
   border-radius: 10px;
 }
 
@@ -520,7 +520,7 @@ watch(() => [route.params.teamId, route.params.memberName], load)
     padding: 1px 5px;
     font-family: ui-monospace, sfmono-regular, menlo, consolas, monospace;
     font-size: 12px;
-    color: #c7d2fe;
+    color: #111111;
     background: var(--app-surface-hover);
     border-radius: 4px;
   }
@@ -623,7 +623,7 @@ watch(() => [route.params.teamId, route.params.memberName], load)
 }
 
 .tl-item.content .tl-dot {
-  background: #5b4cf0;
+  background: #111111;
 }
 
 .tl-item.tool .tl-dot {

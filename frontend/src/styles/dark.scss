@@ -2,22 +2,21 @@
 html.dark {
   color-scheme: dark;
 
-  --app-bg: #0f1115;
-  --app-bg-gradient: linear-gradient(180deg, #0f1115 0%, #12151b 100%);
-  --app-surface: #181b21;
-  --app-surface-soft: #1e2229;
-  --app-surface-hover: #232830;
-  --app-border: #2a2f38;
-  --app-border-strong: #3a4150;
-  --app-text-1: #e6eaf2;
-  --app-text-2: #aab4c3;
-  --app-text-3: #7d8798;
+  --app-bg: #111111;
+  --app-surface: #1a1a1a;
+  --app-surface-soft: #222222;
+  --app-surface-hover: #2a2a2a;
+  --app-border: #3a3a36;
+  --app-border-strong: #f5f3ee;
+  --app-text-1: #f5f3ee;
+  --app-text-2: #b8b8b0;
+  --app-text-3: #8a8a86;
   --app-shadow-sm: 0 1px 2px rgb(0 0 0 / 30%);
   --app-shadow: 0 6px 22px rgb(0 0 0 / 35%);
 
-  --app-sidebar-bg: #161a20;
-  --app-header-bg: #161a20;
-  --app-tabbar-bg: #161a20;
+  --app-sidebar-bg: #111111;
+  --app-header-bg: #111111;
+  --app-tabbar-bg: #111111;
 
   body {
     background-color: var(--app-bg);
@@ -50,7 +49,7 @@ html.dark {
   .srv-page,
   .plugin-page,
   .chat-view {
-    background: var(--app-bg-gradient) !important;
+    background: var(--app-bg) !important;
   }
 
   .srv-page::before,
@@ -199,7 +198,7 @@ html.dark {
 
   // ---------------- MCP 客户端页
   .mcp-page {
-    background: var(--app-bg-gradient) !important;
+    background: var(--app-bg) !important;
   }
 
   .mcp-page .page-title,
@@ -299,8 +298,8 @@ html.dark {
   }
 
   .task-expert {
-    color: #c4b5fd !important;
-    background: rgb(124 58 237 / 22%) !important;
+    color: #f5f3ee !important;
+    background: rgb(245 243 238 / 14%) !important;
   }
 
   // ---------------- Preset / 轨迹
@@ -400,8 +399,8 @@ html.dark {
   }
 
   .chat-header-icon {
-    color: #a5b4fc !important;
-    background: rgb(99 102 241 / 18%) !important;
+    color: #f5f3ee !important;
+    background: rgb(17 17 17 / 18%) !important;
   }
 
   .chat-title {
@@ -422,13 +421,13 @@ html.dark {
     color: var(--app-text-2) !important;
 
     &:hover {
-      color: #c7d2fe !important;
+      color: #f5f3ee !important;
       background: var(--app-surface-hover) !important;
       box-shadow: 0 0 0 1px var(--app-border) inset !important;
     }
 
     &.bound {
-      color: #c7d2fe !important;
+      color: #f5f3ee !important;
       background: var(--app-primary-softer) !important;
     }
   }
@@ -461,9 +460,9 @@ html.dark {
   }
 
   .team-hint {
-    color: #c7d2fe !important;
-    background: rgb(99 102 241 / 18%) !important;
-    border-color: rgb(129 140 248 / 35%) !important;
+    color: #f5f3ee !important;
+    background: rgb(17 17 17 / 18%) !important;
+    border-color: rgb(17 17 17 / 35%) !important;
   }
 
   // 顶部下拉弹层挂在 body 上
@@ -502,13 +501,13 @@ html.dark {
     color: var(--app-text-3) !important;
 
     strong {
-      color: #7dd3fc !important;
+      color: #f5f3ee !important;
     }
   }
 
   .thinking-card {
-    background: linear-gradient(135deg, rgb(14 165 233 / 10%) 0%, rgb(99 102 241 / 10%) 100%) !important;
-    border-color: rgb(56 189 248 / 25%) !important;
+    background: #111111 !important;
+    border-color: rgb(17 17 17 / 25%) !important;
 
     .thinking-title {
       color: var(--app-text-1) !important;
@@ -521,7 +520,7 @@ html.dark {
 
     .reasoning-text {
       color: var(--app-text-2) !important;
-      border-left-color: rgb(56 189 248 / 35%) !important;
+      border-left-color: rgb(17 17 17 / 35%) !important;
     }
   }
 
@@ -558,8 +557,8 @@ html.dark {
     color: var(--app-text-2) !important;
 
     &:hover {
-      color: #a5b4fc !important;
-      background: rgb(99 102 241 / 16%) !important;
+      color: #f5f3ee !important;
+      background: rgb(17 17 17 / 16%) !important;
     }
   }
 
@@ -605,8 +604,8 @@ html.dark {
     }
 
     &.timeout {
-      background: rgb(245 158 11 / 10%) !important;
-      border-color: rgb(245 158 11 / 28%) !important;
+      background: rgb(247 247 244 / 10%) !important;
+      border-color: rgb(247 247 244 / 28%) !important;
 
       .status-text {
         color: #fcd34d !important;
@@ -621,17 +620,17 @@ html.dark {
   }
 
   .web-sources {
-    background: rgb(99 102 241 / 10%) !important;
-    border-color: rgb(129 140 248 / 28%) !important;
+    background: rgb(17 17 17 / 10%) !important;
+    border-color: rgb(17 17 17 / 28%) !important;
   }
 
   .web-sources-head {
-    color: #c7d2fe !important;
+    color: #f5f3ee !important;
   }
 
   .web-sources-engine {
-    color: #c7d2fe !important;
-    background: rgb(99 102 241 / 22%) !important;
+    color: #f5f3ee !important;
+    background: rgb(17 17 17 / 22%) !important;
   }
 
   .web-sources-count {
@@ -647,8 +646,8 @@ html.dark {
   }
 
   .web-source-index {
-    color: #c7d2fe !important;
-    background: rgb(99 102 241 / 22%) !important;
+    color: #f5f3ee !important;
+    background: rgb(17 17 17 / 22%) !important;
   }
 
   .web-source-title {

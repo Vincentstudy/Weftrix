@@ -194,7 +194,7 @@ watch(
   flex: 1;
   min-height: 0;
   overflow: hidden;
-  background: var(--app-bg-gradient);
+  background: var(--app-bg);
 }
 
 /* ---- 无模型引导对话框 ---- */
@@ -204,9 +204,7 @@ watch(
   align-items: flex-start;
   padding: 24px 26px 22px;
   color: #fff;
-  background:
-    radial-gradient(circle at 88% 12%, rgb(129 140 248 / 35%), transparent 55%),
-    linear-gradient(135deg, #0b1220 0%, #1e1b4b 58%, #312e81 100%);
+  background: #111111;
 
   &__icon {
     display: flex;
@@ -216,9 +214,9 @@ watch(
     width: 46px;
     height: 46px;
     color: #fff;
-    background: linear-gradient(135deg, #6366f1, #8b5cf6);
-    border-radius: 14px;
-    box-shadow: 0 10px 24px rgb(99 102 241 / 35%);
+    background: #111111;
+    border-radius: 2px;
+    box-shadow: 0 10px 24px rgb(17 17 17 / 35%);
 
     svg {
       width: 24px;
@@ -240,7 +238,7 @@ watch(
     margin-top: 6px;
     font-size: 12.5px;
     line-height: 1.6;
-    color: #c7d2fe;
+    color: #f5f3ee;
   }
 
   .mo-badge {
@@ -249,10 +247,10 @@ watch(
     margin-left: auto;
     font-size: 11.5px;
     font-weight: 600;
-    color: #c7d2fe;
+    color: #ffffff;
     letter-spacing: 0.4px;
-    background: rgb(129 140 248 / 18%);
-    border: 1px solid rgb(165 180 252 / 35%);
+    background: transparent;
+    border: 1px solid rgb(255 255 255 / 35%);
     border-radius: 999px;
   }
 }
@@ -274,7 +272,7 @@ watch(
   color: #92400e;
   background: #fffbeb;
   border: 1px solid #fde68a;
-  border-radius: 10px;
+  border-radius: 2px;
 
   .el-icon {
     flex: none;
@@ -287,9 +285,9 @@ watch(
   gap: 14px;
   align-items: center;
   padding: 14px 16px;
-  background: linear-gradient(135deg, rgb(99 102 241 / 8%), rgb(139 92 246 / 4%));
-  border: 1px solid rgb(99 102 241 / 35%);
-  border-radius: 14px;
+  background: #111111;
+  border: 1px solid rgb(17 17 17 / 35%);
+  border-radius: 2px;
 
   &__logo {
     display: flex;
@@ -300,10 +298,10 @@ watch(
     height: 44px;
     font-size: 15px;
     font-weight: 800;
-    color: #4f46e5;
+    color: #111111;
     letter-spacing: 0.5px;
-    background: #eef2ff;
-    border-radius: 12px;
+    background: #f7f7f4;
+    border-radius: 2px;
   }
 
   &__info {
@@ -328,8 +326,8 @@ watch(
     margin-left: auto;
     font-size: 11.5px;
     font-weight: 600;
-    color: #4f46e5;
-    background: #eef2ff;
+    color: #111111;
+    background: #f7f7f4;
     border-radius: 999px;
   }
 }
@@ -361,7 +359,7 @@ watch(
 
   a {
     flex: none;
-    color: #6366f1;
+    color: #111111;
     text-decoration: none;
 
     &:hover {
@@ -412,10 +410,10 @@ watch(
   font-weight: 600;
   color: #fff;
   cursor: pointer;
-  background: linear-gradient(135deg, #6366f1, #7c3aed);
+  background: #111111;
   border: none;
   border-radius: 9px;
-  box-shadow: 0 8px 20px rgb(99 102 241 / 32%);
+  box-shadow: 0 8px 20px rgb(17 17 17 / 32%);
   transition: all 0.16s ease;
 
   &:hover:not(:disabled) {
@@ -472,21 +470,21 @@ watch(
     .mo-alert {
       color: #fcd34d;
       background: rgb(120 53 15 / 35%);
-      border-color: rgb(245 158 11 / 35%);
+      border-color: rgb(247 247 244 / 35%);
     }
 
     .mo-provider {
-      background: linear-gradient(135deg, rgb(99 102 241 / 14%), rgb(139 92 246 / 8%));
+      background: #f7f7f4;
     }
 
     .mo-provider__logo {
-      color: #c7d2fe;
-      background: rgb(99 102 241 / 22%);
+      color: #111111;
+      background: rgb(17 17 17 / 22%);
     }
 
     .mo-provider__state {
-      color: #c7d2fe;
-      background: rgb(99 102 241 / 22%);
+      color: #111111;
+      background: rgb(17 17 17 / 22%);
     }
 
     .mo-error {

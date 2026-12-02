@@ -227,9 +227,9 @@ function chartTip(d: UsageBucket & { date: string }) {
     width: 38px;
     height: 38px;
     color: #fff;
-    background: linear-gradient(135deg, #5d87ff 0%, #7c5cfc 100%);
+    background: #111111;
     border-radius: 11px;
-    box-shadow: 0 6px 16px rgb(93 135 255 / 30%);
+    box-shadow: 0 6px 16px rgb(17 17 17 / 30%);
     flex-shrink: 0;
   }
 
@@ -278,7 +278,7 @@ function chartTip(d: UsageBucket & { date: string }) {
     &:hover {
       color: var(--app-primary);
       background: var(--app-primary-softer);
-      border-color: rgb(93 135 255 / 40%);
+      border-color: rgb(17 17 17 / 40%);
     }
   }
 }
@@ -305,7 +305,7 @@ function chartTip(d: UsageBucket & { date: string }) {
   padding: 14px 16px;
   background: var(--app-surface-soft);
   border: 1px solid var(--app-border);
-  border-radius: 12px;
+  border-radius: 2px;
 
   .ud-card-label {
     font-size: 11.5px;
@@ -332,9 +332,9 @@ function chartTip(d: UsageBucket & { date: string }) {
   }
 
   &.ud-card-primary {
-    background: linear-gradient(135deg, #5d87ff 0%, #7c5cfc 100%);
+    background: #111111;
     border-color: transparent;
-    box-shadow: 0 8px 20px rgb(93 135 255 / 24%);
+    box-shadow: 0 8px 20px rgb(17 17 17 / 24%);
 
     .ud-card-label,
     .ud-card-sub {
@@ -353,7 +353,7 @@ function chartTip(d: UsageBucket & { date: string }) {
   gap: 8px;
   padding: 12px 14px 14px;
   border: 1px solid var(--app-border);
-  border-radius: 12px;
+  border-radius: 2px;
 }
 
 .ud-section-head {
@@ -392,7 +392,7 @@ function chartTip(d: UsageBucket & { date: string }) {
     border-radius: 2px;
 
     &.in {
-      background: #5d87ff;
+      background: #111111;
     }
 
     &.out {
@@ -420,7 +420,7 @@ function chartTip(d: UsageBucket & { date: string }) {
   min-width: 0;
 
   &:hover .ud-chart-bar {
-    background: rgb(93 135 255 / 12%);
+    background: rgb(17 17 17 / 12%);
   }
 }
 
@@ -441,11 +441,11 @@ function chartTip(d: UsageBucket & { date: string }) {
     border-radius: 3px 3px 0 0;
 
     &.out {
-      background: linear-gradient(180deg, #b09bff 0%, #8b6cf5 100%);
+      background: #111111;
     }
 
     &.in {
-      background: linear-gradient(180deg, #7ea6ff 0%, #4f7bf0 100%);
+      background: #111111;
     }
   }
 }
@@ -516,11 +516,11 @@ function chartTip(d: UsageBucket & { date: string }) {
       display: block;
       height: 100%;
       border-radius: 999px;
-      background: linear-gradient(90deg, #5d87ff, #9b7bff);
+      background: #111111;
     }
 
     &.soft i {
-      background: linear-gradient(90deg, #38c0fc, #5d87ff);
+      background: #111111;
     }
   }
 

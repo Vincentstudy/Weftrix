@@ -448,7 +448,7 @@ onMounted(loadAll)
     font-size: 22px;
     font-weight: 700;
     color: #fff;
-    background: linear-gradient(135deg, var(--app-primary), #7c5cfc);
+    background: #111111;
     border-radius: 16px;
   }
 
@@ -592,7 +592,7 @@ onMounted(loadAll)
     font-family: 'SFMono-Regular', Consolas, monospace;
     font-size: 11px;
     color: var(--app-primary);
-    background: var(--app-primary-softer, rgb(99 102 241 / 10%));
+    background: var(--app-primary-softer, rgb(17 17 17 / 10%));
     border-radius: 6px;
   }
 

@@ -1134,7 +1134,7 @@ async function refreshMessagesQuiet(sessionId: string) {
   padding: 16px;
   overflow: hidden;
   box-sizing: border-box;
-  background: linear-gradient(135deg, #f8fafc 0%, #f0f9ff 50%, #faf5ff 100%);
+  background: #111111;
 }
 
 .chat-main {
@@ -1144,7 +1144,6 @@ async function refreshMessagesQuiet(sessionId: string) {
   min-width: 0;
   overflow: hidden;
   background: rgb(255 255 255 / 88%);
-  backdrop-filter: blur(12px);
   border: 1px solid rgb(148 163 184 / 15%);
   border-radius: 16px;
   box-shadow: 0 4px 24px rgb(15 23 42 / 5%);
@@ -1173,8 +1172,8 @@ async function refreshMessagesQuiet(sessionId: string) {
   max-width: 260px;
   padding: 3px 8px 3px 10px;
   color: #78350f;
-  background: linear-gradient(135deg, rgb(251 191 36 / 16%), rgb(245 158 11 / 12%));
-  border: 1px solid rgb(245 158 11 / 28%);
+  background: #111111;
+  border: 1px solid rgb(247 247 244 / 28%);
   border-radius: 999px;
 }
 
@@ -1225,9 +1224,9 @@ async function refreshMessagesQuiet(sessionId: string) {
   width: 36px;
   height: 36px;
   color: #fff;
-  background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%);
+  background: #111111;
   border-radius: 10px;
-  box-shadow: 0 4px 12px rgb(14 165 233 / 25%);
+  box-shadow: 0 4px 12px rgb(17 17 17 / 25%);
 
   svg {
     width: 20px;
@@ -1272,7 +1271,7 @@ async function refreshMessagesQuiet(sessionId: string) {
   // 与右侧边缘留出一点呼吸空间，整体略微左移
   margin-right: 16px;
   padding: 3px 5px;
-  background: linear-gradient(180deg, #fff 0%, #f8fafc 100%);
+  background: #ffffff;
   border: 1px solid rgb(148 163 184 / 18%);
   border-radius: 12px;
   box-shadow: 0 1px 2px rgb(15 23 42 / 4%), 0 8px 20px -16px rgb(15 23 42 / 24%);
@@ -1299,18 +1298,18 @@ async function refreshMessagesQuiet(sessionId: string) {
   transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
 
   &:hover {
-    color: #4f46e5;
+    color: #111111;
     background: #fff;
     box-shadow: 0 0 0 1px rgb(148 163 184 / 22%) inset;
   }
 
   &.bound {
-    color: #4f46e5;
-    background: rgb(91 76 240 / 8%);
+    color: #111111;
+    background: rgb(17 17 17 / 8%);
   }
 
   .ws-icon {
-    color: #6366f1;
+    color: #111111;
   }
 }
 
@@ -1326,12 +1325,12 @@ async function refreshMessagesQuiet(sessionId: string) {
 
 :deep(.header-select .el-select__wrapper:hover) {
   background: #fff;
-  box-shadow: 0 0 0 1px rgb(91 76 240 / 30%) inset, 0 2px 6px rgb(15 23 42 / 6%);
+  box-shadow: 0 0 0 1px rgb(17 17 17 / 30%) inset, 0 2px 6px rgb(15 23 42 / 6%);
 }
 
 :deep(.header-select .el-select__wrapper.is-focused) {
   background: #fff;
-  box-shadow: 0 0 0 1.5px rgb(91 76 240 / 55%) inset, 0 0 0 3px rgb(91 76 240 / 10%);
+  box-shadow: 0 0 0 1.5px rgb(17 17 17 / 55%) inset, 0 0 0 3px rgb(17 17 17 / 10%);
 }
 
 :deep(.header-select .el-select__prefix) {
@@ -1362,13 +1361,13 @@ async function refreshMessagesQuiet(sessionId: string) {
   width: 24px;
   height: 24px;
   font-size: 13px;
-  color: #7c3aed;
-  background: rgb(124 58 237 / 10%);
+  color: #111111;
+  background: rgb(17 17 17 / 10%);
   border-radius: 50%;
 }
 
 .model-select .header-select-icon {
-  color: #0284c7;
+  color: #111111;
   background: rgb(2 132 199 / 10%);
 }
 
@@ -1383,10 +1382,10 @@ async function refreshMessagesQuiet(sessionId: string) {
   font-size: 12px;
   font-weight: 500;
   line-height: 18px;
-  color: #4338ca;
+  color: #111111;
   white-space: nowrap;
-  background: rgb(91 76 240 / 10%);
-  border: 1px solid rgb(91 76 240 / 22%);
+  background: rgb(17 17 17 / 10%);
+  border: 1px solid rgb(17 17 17 / 22%);
   border-radius: 999px;
 
   .el-icon {
@@ -1424,13 +1423,13 @@ async function refreshMessagesQuiet(sessionId: string) {
   }
 
   .el-select-dropdown__item:hover {
-    background: rgb(91 76 240 / 6%);
+    background: rgb(17 17 17 / 6%);
   }
 
   .el-select-dropdown__item.is-selected {
     font-weight: 600;
-    color: #5b4cf0;
-    background: rgb(91 76 240 / 9%);
+    color: #111111;
+    background: rgb(17 17 17 / 9%);
   }
 
   // 模型选项：名称 + provider/model 副标题
@@ -1489,7 +1488,7 @@ async function refreshMessagesQuiet(sessionId: string) {
   }
 
   .el-select-dropdown__item.is-selected .header-opt-name {
-    color: #5b4cf0;
+    color: #111111;
   }
 }
 </style>

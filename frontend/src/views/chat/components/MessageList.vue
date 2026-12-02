@@ -1310,7 +1310,7 @@ function hasText(msg: DisplayMessage) {
     .empty-icon-glow {
       position: absolute;
       inset: -20px;
-      background: radial-gradient(circle, rgb(14 165 233 / 22%) 0%, transparent 70%);
+      background: #111111;
       border-radius: 50%;
       animation: empty-glow 3s ease-in-out infinite;
     }
@@ -1319,7 +1319,7 @@ function hasText(msg: DisplayMessage) {
       position: relative;
       width: 76px;
       height: 76px;
-      color: #0284c7;
+      color: #111111;
     }
   }
 
@@ -1339,7 +1339,7 @@ function hasText(msg: DisplayMessage) {
     text-align: center;
 
     strong {
-      color: #0284c7;
+      color: #111111;
       font-weight: 500;
     }
   }
@@ -1382,7 +1382,7 @@ function hasText(msg: DisplayMessage) {
     }
 
     .message-avatar {
-      background: linear-gradient(135deg, #64748b 0%, #334155 100%);
+      background: #111111;
       box-shadow:
         0 0 0 2px #fff,
         0 4px 12px rgb(51 65 85 / 25%);
@@ -1407,10 +1407,10 @@ function hasText(msg: DisplayMessage) {
     }
 
     .message-avatar {
-      background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%);
+      background: #111111;
       box-shadow:
         0 0 0 2px #fff,
-        0 4px 14px rgb(14 165 233 / 30%);
+        0 4px 14px rgb(17 17 17 / 30%);
     }
   }
 }
@@ -1487,18 +1487,18 @@ function hasText(msg: DisplayMessage) {
     font-size: 11px;
     font-weight: 600;
     line-height: 1.5;
-    color: #0369a1;
-    background: linear-gradient(135deg, rgb(14 165 233 / 12%) 0%, rgb(79 70 229 / 10%) 100%);
-    border: 1px solid rgb(14 165 233 / 22%);
+    color: #111111;
+    background: #111111;
+    border: 1px solid rgb(17 17 17 / 22%);
     border-radius: 999px;
     white-space: nowrap;
     transition: color 0.2s ease, border-color 0.2s ease;
     font-variant-numeric: tabular-nums;
 
     &.live {
-      color: #0284c7;
-      border-color: rgb(14 165 233 / 40%);
-      box-shadow: 0 0 0 3px rgb(14 165 233 / 8%);
+      color: #111111;
+      border-color: rgb(17 17 17 / 40%);
+      box-shadow: 0 0 0 3px rgb(17 17 17 / 8%);
     }
 
     .duration-icon {
@@ -1509,7 +1509,7 @@ function hasText(msg: DisplayMessage) {
       width: 5px;
       height: 5px;
       border-radius: 50%;
-      background: #0ea5e9;
+      background: #111111;
       animation: duration-pulse 1.1s ease-in-out infinite;
     }
   }
@@ -1565,7 +1565,7 @@ function hasText(msg: DisplayMessage) {
 
     &:hover {
       background: #e8eef7;
-      border-color: rgb(99 102 241 / 45%);
+      border-color: rgb(17 17 17 / 45%);
       transform: translateY(-1px);
     }
 
@@ -1576,7 +1576,7 @@ function hasText(msg: DisplayMessage) {
     }
 
     &:hover .block-file-hint {
-      color: #6366f1;
+      color: #111111;
     }
   }
 }
@@ -1586,9 +1586,9 @@ function hasText(msg: DisplayMessage) {
   display: flex;
   flex-direction: column;
   margin-bottom: 6px;
-  border: 1px solid rgb(14 165 233 / 16%);
+  border: 1px solid rgb(17 17 17 / 16%);
   border-radius: 9px;
-  background: linear-gradient(135deg, rgb(240 249 255 / 90%) 0%, rgb(245 243 255 / 80%) 100%);
+  background: #111111;
   overflow: hidden;
   transition: border-color 0.2s, max-height 0.25s ease, box-shadow 0.2s;
   max-height: 38px; /* 折叠态：仅 header 高度 */
@@ -1598,7 +1598,7 @@ function hasText(msg: DisplayMessage) {
   }
 
   &.active {
-    border-color: rgb(14 165 233 / 34%);
+    border-color: rgb(17 17 17 / 34%);
   }
 
   .thinking-header {
@@ -1629,8 +1629,8 @@ function hasText(msg: DisplayMessage) {
     font-size: 11px;
 
     &.running {
-      color: #0284c7;
-      background: rgb(14 165 233 / 12%);
+      color: #111111;
+      background: rgb(17 17 17 / 12%);
     }
 
     &.completed {
@@ -1675,8 +1675,8 @@ function hasText(msg: DisplayMessage) {
     border-radius: 999px;
 
     &.running {
-      color: #0369a1;
-      background: rgb(14 165 233 / 12%);
+      color: #111111;
+      background: rgb(17 17 17 / 12%);
 
       &::before {
         width: 4px;
@@ -1716,7 +1716,7 @@ function hasText(msg: DisplayMessage) {
     line-height: 1.65;
     color: #64748b;
     white-space: pre-wrap;
-    border-left: 2px solid rgb(14 165 233 / 22%);
+    border-left: 2px solid rgb(17 17 17 / 22%);
     scrollbar-width: thin;
   }
 }
@@ -1742,15 +1742,15 @@ function hasText(msg: DisplayMessage) {
 .ask-card {
   margin-bottom: 10px;
   padding: 12px 14px;
-  border: 1px solid rgb(93 135 255 / 28%);
+  border: 1px solid rgb(17 17 17 / 28%);
   border-radius: 12px;
-  background: linear-gradient(180deg, #f8faff 0%, #f2f6ff 100%);
+  background: #111111;
 
   &.answered,
   &.skipped,
   &.timeout {
     border-color: rgb(148 163 184 / 26%);
-    background: linear-gradient(180deg, #fbfdff 0%, #f8fafc 100%);
+    background: #ffffff;
   }
 
   .ask-head {
@@ -1768,7 +1768,7 @@ function hasText(msg: DisplayMessage) {
     height: 20px;
     font-size: 11px;
     color: #fff;
-    background: linear-gradient(135deg, #5d87ff 0%, #7c5cff 100%);
+    background: #111111;
     border-radius: 6px;
   }
 
@@ -1788,8 +1788,8 @@ function hasText(msg: DisplayMessage) {
     border-radius: 999px;
 
     &.pending {
-      color: #1d4ed8;
-      background: rgb(93 135 255 / 14%);
+      color: #111111;
+      background: rgb(17 17 17 / 14%);
     }
 
     &.answered {
@@ -1836,9 +1836,9 @@ function hasText(msg: DisplayMessage) {
 .mode-suggest-card {
   padding: 12px 14px;
   margin-bottom: 10px;
-  border: 1px solid rgb(245 158 11 / 32%);
+  border: 1px solid rgb(247 247 244 / 32%);
   border-radius: 12px;
-  background: linear-gradient(180deg, #fffbeb 0%, #fefce8 100%);
+  background: #ffffff;
 
   .mode-suggest-head {
     display: flex;
@@ -1855,7 +1855,7 @@ function hasText(msg: DisplayMessage) {
     height: 20px;
     font-size: 11px;
     color: #fff;
-    background: linear-gradient(135deg, #f59e0b 0%, #f97316 100%);
+    background: #111111;
     border-radius: 6px;
   }
 
@@ -1869,7 +1869,7 @@ function hasText(msg: DisplayMessage) {
     padding: 1px 8px;
     font-size: 11px;
     color: #b45309;
-    background: rgb(245 158 11 / 14%);
+    background: rgb(247 247 244 / 14%);
     border-radius: 999px;
   }
 
@@ -1878,7 +1878,7 @@ function hasText(msg: DisplayMessage) {
     padding: 1px 8px;
     font-size: 11px;
     color: #b45309;
-    background: rgb(245 158 11 / 14%);
+    background: rgb(247 247 244 / 14%);
     border-radius: 999px;
 
     &.switched {
@@ -1911,7 +1911,7 @@ function hasText(msg: DisplayMessage) {
   margin-bottom: 10px;
   border: 1px solid rgb(248 113 113 / 32%);
   border-radius: 12px;
-  background: linear-gradient(180deg, #fef2f2 0%, #fff7f7 100%);
+  background: #ffffff;
 
   .block-error-head {
     display: flex;
@@ -1955,7 +1955,7 @@ function hasText(msg: DisplayMessage) {
   overflow: hidden;
   border: 1px solid rgb(148 163 184 / 20%);
   border-radius: 12px;
-  background: linear-gradient(180deg, #fbfdff 0%, #f8fafc 100%);
+  background: #ffffff;
 
   .tool-call-head {
     display: flex;
@@ -1972,7 +1972,7 @@ function hasText(msg: DisplayMessage) {
     height: 22px;
     font-size: 12px;
     color: #fff;
-    background: linear-gradient(135deg, #38bdf8 0%, #6366f1 100%);
+    background: #111111;
     border-radius: 7px;
     flex-shrink: 0;
   }
@@ -1993,8 +1993,8 @@ function hasText(msg: DisplayMessage) {
     border-radius: 999px;
 
     &.running {
-      color: #0369a1;
-      background: rgb(14 165 233 / 12%);
+      color: #111111;
+      background: rgb(17 17 17 / 12%);
     }
 
     &.success {
@@ -2042,7 +2042,7 @@ function hasText(msg: DisplayMessage) {
   svg {
     width: 13px;
     height: 13px;
-    color: #a5b4fc;
+    color: #111111;
   }
 }
 
@@ -2069,9 +2069,9 @@ function hasText(msg: DisplayMessage) {
   }
 
   &:hover {
-    color: #4f46e5;
-    background: rgb(99 102 241 / 8%);
-    border-color: rgb(99 102 241 / 18%);
+    color: #111111;
+    background: rgb(17 17 17 / 8%);
+    border-color: rgb(17 17 17 / 18%);
   }
 
   &.copied {
@@ -2091,7 +2091,7 @@ function hasText(msg: DisplayMessage) {
   span {
     width: 6px;
     height: 6px;
-    background: #0ea5e9;
+    background: #111111;
     border-radius: 50%;
     animation: typing-bounce 1.2s infinite ease-in-out;
 
@@ -2141,15 +2141,15 @@ function hasText(msg: DisplayMessage) {
     line-height: 18px;
     vertical-align: baseline;
     cursor: pointer;
-    background: linear-gradient(135deg, rgb(14 116 144 / 9%), rgb(8 145 178 / 14%));
-    border: 1px solid rgb(14 116 144 / 24%);
+    background: #111111;
+    border: 1px solid rgb(17 17 17 / 24%);
     border-radius: 999px;
     transition: all 0.16s ease;
 
     svg {
       width: 11px;
       height: 11px;
-      color: #0e7490;
+      color: #111111;
       fill: none;
       stroke: currentcolor;
       stroke-width: 1.8;
@@ -2159,7 +2159,7 @@ function hasText(msg: DisplayMessage) {
 
     .kb-cite-name {
       font-weight: 600;
-      color: #0e7490;
+      color: #111111;
     }
 
     .kb-cite-doc {
@@ -2173,9 +2173,9 @@ function hasText(msg: DisplayMessage) {
 
     &:hover {
       color: #fff;
-      background: linear-gradient(135deg, #0891b2, #0e7490);
+      background: #111111;
       border-color: transparent;
-      box-shadow: 0 3px 10px rgb(8 145 178 / 26%);
+      box-shadow: 0 3px 10px rgb(17 17 17 / 26%);
 
       svg,
       .kb-cite-name,
@@ -2198,15 +2198,15 @@ function hasText(msg: DisplayMessage) {
     padding: 5px 6px 5px 10px;
     margin: 4px 6px 4px 0;
     vertical-align: middle;
-    background: linear-gradient(135deg, #fff, #f8faff);
+    background: #ffffff;
     border: 1px solid rgb(148 163 184 / 22%);
     border-radius: 12px;
     box-shadow: 0 1px 3px rgb(15 23 42 / 5%);
     transition: border-color 0.18s ease, box-shadow 0.18s ease;
 
     &:hover {
-      border-color: rgb(99 102 241 / 35%);
-      box-shadow: 0 4px 14px rgb(99 102 241 / 10%);
+      border-color: rgb(17 17 17 / 35%);
+      box-shadow: 0 4px 14px rgb(17 17 17 / 10%);
     }
   }
 
@@ -2220,26 +2220,26 @@ function hasText(msg: DisplayMessage) {
     font-size: 12px;
     font-weight: 700;
     color: #fff;
-    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    background: #111111;
     border-radius: 7px;
   }
 
   .doc-file-card.excel .doc-file-icon {
-    background: linear-gradient(135deg, #10b981, #059669);
+    background: #111111;
   }
 
   .doc-file-card.ppt .doc-file-icon {
-    background: linear-gradient(135deg, #f97316, #ea580c);
+    background: #111111;
   }
 
   .doc-file-card.pdf .doc-file-icon {
     font-size: 9px;
     letter-spacing: 0.02em;
-    background: linear-gradient(135deg, #f87171, #dc2626);
+    background: #dc2626;
   }
 
   .doc-file-card.file .doc-file-icon {
-    background: linear-gradient(135deg, #94a3b8, #64748b);
+    background: #111111;
   }
 
   .doc-file-main {
@@ -2274,7 +2274,7 @@ function hasText(msg: DisplayMessage) {
   }
 
   .doc-file-main:hover .doc-file-name {
-    color: #4f46e5;
+    color: #111111;
   }
 
   button.doc-preview-btn {
@@ -2282,18 +2282,18 @@ function hasText(msg: DisplayMessage) {
     padding: 5px 11px;
     font-size: 11.5px;
     font-weight: 600;
-    color: #4f46e5;
+    color: #111111;
     cursor: pointer;
-    background: rgb(99 102 241 / 10%);
-    border: 1px solid rgb(99 102 241 / 22%);
+    background: rgb(17 17 17 / 10%);
+    border: 1px solid rgb(17 17 17 / 22%);
     border-radius: 8px;
     transition: all 0.18s ease;
 
     &:hover {
       color: #fff;
-      background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      background: #111111;
       border-color: transparent;
-      box-shadow: 0 3px 10px rgb(99 102 241 / 28%);
+      box-shadow: 0 3px 10px rgb(17 17 17 / 28%);
     }
 
     &:active {
@@ -2333,7 +2333,7 @@ function hasText(msg: DisplayMessage) {
       width: 4px;
       height: 15px;
       content: '';
-      background: linear-gradient(180deg, #38bdf8 0%, #6366f1 100%);
+      background: #111111;
       border-radius: 2px;
     }
   }
@@ -2369,7 +2369,7 @@ function hasText(msg: DisplayMessage) {
   }
 
   li::marker {
-    color: #0ea5e9;
+    color: #111111;
     font-weight: 600;
   }
 
@@ -2378,14 +2378,14 @@ function hasText(msg: DisplayMessage) {
   }
 
   a {
-    color: #0284c7;
+    color: #111111;
     text-decoration: none;
     border-bottom: 1px solid rgb(2 132 199 / 25%);
     transition: all 0.15s;
 
     &:hover {
-      color: #0369a1;
-      border-bottom-color: #0369a1;
+      color: #111111;
+      border-bottom-color: #111111;
     }
   }
 
@@ -2402,9 +2402,9 @@ function hasText(msg: DisplayMessage) {
     padding: 2px 6px;
     font-size: 13px;
     font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace;
-    color: #0369a1;
-    background: rgb(14 165 233 / 8%);
-    border: 1px solid rgb(14 165 233 / 14%);
+    color: #111111;
+    background: rgb(17 17 17 / 8%);
+    border: 1px solid rgb(17 17 17 / 14%);
     border-radius: 5px;
   }
 
@@ -2413,7 +2413,7 @@ function hasText(msg: DisplayMessage) {
     margin: 12px 0;
     padding: 38px 16px 14px;
     overflow-x: auto;
-    background: linear-gradient(180deg, #111827 0%, #0f172a 100%);
+    background: #111111;
     border-radius: 12px;
     box-shadow: 0 6px 18px rgb(15 23 42 / 16%);
 
@@ -2481,7 +2481,7 @@ function hasText(msg: DisplayMessage) {
 
       &:hover {
         color: #fff;
-        background: linear-gradient(135deg, #10b981, #059669);
+        background: #111111;
         border-color: transparent;
       }
 
@@ -2497,8 +2497,8 @@ function hasText(msg: DisplayMessage) {
     margin: 12px 0;
     padding: 10px 16px;
     color: #475569;
-    background: linear-gradient(135deg, #f0f9ff 0%, #f5f3ff 100%);
-    border-left: 3px solid #38bdf8;
+    background: #ffffff;
+    border-left: 3px solid #111111;
     border-radius: 8px;
 
     p {
@@ -2538,7 +2538,7 @@ function hasText(msg: DisplayMessage) {
       white-space: nowrap;
       letter-spacing: 0.3px;
       background-color: #eef4ff;
-      background-image: linear-gradient(135deg, #eef6ff 0%, #eef1ff 100%);
+      background-image: none;
       border-bottom: 1px solid #dbe6f7;
     }
 
@@ -2589,7 +2589,7 @@ function hasText(msg: DisplayMessage) {
 
     &:hover {
       background: #f8fafc;
-      border-color: rgb(99 102 241 / 45%);
+      border-color: rgb(17 17 17 / 45%);
     }
 
     .block-file-hint {
@@ -2597,7 +2597,7 @@ function hasText(msg: DisplayMessage) {
     }
 
     &:hover .block-file-hint {
-      color: #6366f1;
+      color: #111111;
     }
   }
 }
@@ -2609,7 +2609,7 @@ function hasText(msg: DisplayMessage) {
   justify-content: space-between;
   padding: 18px 22px;
   color: #f8fafc;
-  background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #065f46 100%);
+  background: #111111;
 
   .head-main {
     display: flex;
@@ -2926,7 +2926,7 @@ function hasText(msg: DisplayMessage) {
   font-weight: 600;
   color: #fff;
   cursor: pointer;
-  background: linear-gradient(135deg, #10b981, #059669);
+  background: #111111;
   border: none;
   border-radius: 9px;
   box-shadow: 0 6px 16px rgb(16 185 129 / 28%);
@@ -2954,9 +2954,9 @@ function hasText(msg: DisplayMessage) {
 .web-sources {
   margin-bottom: 8px;
   padding: 8px 10px;
-  border: 1px solid rgb(99 102 241 / 18%);
+  border: 1px solid rgb(17 17 17 / 18%);
   border-radius: 9px;
-  background: linear-gradient(135deg, rgb(238 242 255 / 75%) 0%, rgb(245 243 255 / 60%) 100%);
+  background: #111111;
 }
 
 .web-sources-head {
@@ -2966,7 +2966,7 @@ function hasText(msg: DisplayMessage) {
   margin-bottom: 6px;
   font-size: 12px;
   font-weight: 600;
-  color: #4338ca;
+  color: #111111;
 
   .el-icon {
     font-size: 13px;
@@ -2976,10 +2976,10 @@ function hasText(msg: DisplayMessage) {
 .web-sources-engine {
   padding: 0 6px;
   border-radius: 999px;
-  background: rgb(99 102 241 / 12%);
+  background: rgb(17 17 17 / 12%);
   font-size: 11px;
   font-weight: 500;
-  color: #4f46e5;
+  color: #111111;
 }
 
 .web-sources-count {
@@ -3015,8 +3015,8 @@ function hasText(msg: DisplayMessage) {
   width: 16px;
   height: 16px;
   border-radius: 5px;
-  background: rgb(99 102 241 / 12%);
-  color: #4f46e5;
+  background: rgb(17 17 17 / 12%);
+  color: #111111;
   font-size: 10px;
   line-height: 16px;
   text-align: center;
@@ -3137,8 +3137,8 @@ function hasText(msg: DisplayMessage) {
     width: 36px;
     height: 36px;
     color: #0891b2;
-    background: linear-gradient(135deg, rgb(8 145 178 / 12%), rgb(14 116 144 / 8%));
-    border: 1px solid rgb(8 145 178 / 18%);
+    background: #111111;
+    border: 1px solid rgb(17 17 17 / 18%);
     border-radius: 10px;
 
     svg {
@@ -3174,7 +3174,7 @@ function hasText(msg: DisplayMessage) {
     em {
       font-style: normal;
       font-weight: 600;
-      color: #0e7490;
+      color: #111111;
     }
   }
 }
@@ -3214,8 +3214,8 @@ function hasText(msg: DisplayMessage) {
     padding: 1px 8px;
     font-size: 10.5px;
     font-weight: 600;
-    color: #0e7490;
-    background: rgb(8 145 178 / 10%);
+    color: #111111;
+    background: rgb(17 17 17 / 10%);
     border-radius: 999px;
   }
 

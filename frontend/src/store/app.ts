@@ -12,15 +12,9 @@ const MODE_KEY = 'aiops-theme-mode'
 const COLOR_KEY = 'aiops-theme-color'
 const COLLAPSE_KEY = 'aiops-sidebar-collapsed'
 
-/** Teek 风格可选主题色 */
+/** 主题色：墨色为唯一强调色 */
 export const THEME_COLORS = [
-  { name: '拂晓蓝', value: '#5D87FF' },
-  { name: '极客蓝', value: '#409EFF' },
-  { name: '酱紫', value: '#7C5CFC' },
-  { name: '极光绿', value: '#00B96B' },
-  { name: '日暮橙', value: '#FF7D00' },
-  { name: '薄暮红', value: '#F5222D' },
-  { name: '明青', value: '#13C2C2' }
+  { name: '墨色', value: '#111111' }
 ]
 
 function hexToRgb(hex: string): [number, number, number] {

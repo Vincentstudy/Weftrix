@@ -578,9 +578,7 @@ async function remove(item: ThirdPartyKnowledgeBase) {
   align-items: flex-start;
   justify-content: space-between;
   padding: 20px 22px;
-  background:
-    radial-gradient(120% 180% at 100% 0%, rgb(93 135 255 / 10%) 0%, transparent 62%),
-    var(--app-surface);
+  background: var(--app-surface);
   border: 1px solid var(--app-border);
   border-radius: var(--app-radius-lg);
   box-shadow: var(--app-shadow-sm);
@@ -632,7 +630,7 @@ async function remove(item: ThirdPartyKnowledgeBase) {
 
 .tp-card:hover {
   border-color: var(--app-primary);
-  box-shadow: 0 10px 24px rgb(93 135 255 / 12%);
+  box-shadow: 0 10px 24px rgb(17 17 17 / 12%);
   transform: translateY(-1px);
 }
 
@@ -654,21 +652,21 @@ async function remove(item: ThirdPartyKnowledgeBase) {
   width: 40px;
   height: 40px;
   color: #fff;
-  background: linear-gradient(135deg, #5d87ff 0%, #7f9dff 100%);
+  background: #111111;
   border-radius: 12px;
-  box-shadow: 0 6px 16px rgb(93 135 255 / 26%);
+  box-shadow: 0 6px 16px rgb(17 17 17 / 26%);
 }
 
 .tp-badge--ragflow {
-  background: linear-gradient(135deg, #6f5bff 0%, #9b8bff 100%);
+  background: #111111;
 }
 
 .tp-badge--dify {
-  background: linear-gradient(135deg, #16b8a6 0%, #4ad7c3 100%);
+  background: #111111;
 }
 
 .tp-badge--weknora {
-  background: linear-gradient(135deg, #3d7eff 0%, #62b0ff 100%);
+  background: #111111;
 }
 
 .tp-title {
@@ -772,9 +770,7 @@ async function remove(item: ThirdPartyKnowledgeBase) {
   align-items: center;
   padding: 48px 24px;
   text-align: center;
-  background:
-    radial-gradient(90% 140% at 50% 0%, rgb(93 135 255 / 10%) 0%, transparent 60%),
-    var(--app-surface);
+  background: var(--app-surface);
   border: 1px dashed var(--app-border-strong);
   border-radius: var(--app-radius-lg);
 }
@@ -786,9 +782,9 @@ async function remove(item: ThirdPartyKnowledgeBase) {
   width: 60px;
   height: 60px;
   color: #fff;
-  background: linear-gradient(135deg, #5d87ff 0%, #7f9dff 100%);
+  background: #111111;
   border-radius: 18px;
-  box-shadow: 0 10px 24px rgb(93 135 255 / 28%);
+  box-shadow: 0 10px 24px rgb(17 17 17 / 28%);
 }
 
 .tp-empty strong {
@@ -845,7 +841,7 @@ async function remove(item: ThirdPartyKnowledgeBase) {
 }
 
 .tp-key-toggle:hover {
-  color: var(--app-accent, #3b82f6);
+  color: var(--app-accent, #111111);
 }
 
 .tp-key-toggle.is-busy {

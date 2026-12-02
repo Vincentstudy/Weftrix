@@ -97,14 +97,14 @@ function compact(n: number) {
   padding: 9px 11px 8px;
   margin-bottom: 8px;
   cursor: pointer;
-  background: linear-gradient(135deg, rgb(93 135 255 / 9%), rgb(124 92 252 / 6%));
+  background: #111111;
   border: 1px solid var(--app-border);
   border-radius: var(--app-radius-sm);
   transition: border-color 0.16s, box-shadow 0.16s, transform 0.16s;
 
   &:hover {
-    border-color: rgb(93 135 255 / 45%);
-    box-shadow: 0 4px 14px rgb(93 135 255 / 12%);
+    border-color: rgb(17 17 17 / 45%);
+    box-shadow: 0 4px 14px rgb(17 17 17 / 12%);
 
     .usage-chevron {
       color: var(--app-primary);

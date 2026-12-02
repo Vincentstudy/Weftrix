@@ -132,8 +132,8 @@ async function send(answer: string) {
   &:hover,
   &.active {
     color: var(--app-primary);
-    border-color: rgb(93 135 255 / 60%);
-    background: rgb(93 135 255 / 8%);
+    border-color: rgb(17 17 17 / 60%);
+    background: rgb(17 17 17 / 8%);
   }
 }
 

@@ -179,7 +179,7 @@ watch(visibleGroups, (groups) => {
   width: 36px;
   height: 36px;
   color: #fff;
-  background: linear-gradient(135deg, var(--app-primary) 0%, #7c5cfc 100%);
+  background: #111111;
   border-radius: 10px;
   box-shadow: 0 6px 16px var(--app-primary-shadow);
 }

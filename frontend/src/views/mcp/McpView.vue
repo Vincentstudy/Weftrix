@@ -454,12 +454,11 @@ onMounted(loadServers)
 .mcp-page {
   min-height: 100%;
   padding: 20px;
-  background: linear-gradient(135deg, #f8fafc 0%, #f0f9ff 50%, #faf5ff 100%);
+  background: #111111;
 }
 
 .glass-card {
   background: rgb(255 255 255 / 88%);
-  backdrop-filter: blur(12px);
   border: 1px solid rgb(148 163 184 / 15%);
   border-radius: 16px;
   box-shadow: 0 4px 24px rgb(15 23 42 / 5%);
@@ -482,12 +481,12 @@ onMounted(loadServers)
     width: 42px;
     height: 42px;
     border-radius: 12px;
-    background: linear-gradient(135deg, #5d87ff 0%, #7c5cfc 100%);
+    background: #111111;
     display: flex;
     align-items: center;
     justify-content: center;
     color: #fff;
-    box-shadow: 0 4px 12px rgb(93 135 255 / 30%);
+    box-shadow: 0 4px 12px rgb(17 17 17 / 30%);
   }
 
   .page-title {
@@ -506,15 +505,15 @@ onMounted(loadServers)
 
 .add-btn {
   border: none;
-  background: linear-gradient(135deg, #5d87ff 0%, #7c5cfc 100%);
-  box-shadow: 0 4px 12px rgb(93 135 255 / 30%);
+  background: #111111;
+  box-shadow: 0 4px 12px rgb(17 17 17 / 30%);
   transition: all 0.2s;
 
   &:hover,
   &:focus {
-    background: linear-gradient(135deg, #4f77f0 0%, #6d4df0 100%);
+    background: #111111;
     transform: translateY(-1px);
-    box-shadow: 0 6px 16px rgb(93 135 255 / 40%);
+    box-shadow: 0 6px 16px rgb(17 17 17 / 40%);
   }
 }
 
@@ -537,7 +536,7 @@ onMounted(loadServers)
   }
 
   :deep(.el-table__row:hover > td) {
-    background: rgb(93 135 255 / 5%) !important;
+    background: rgb(17 17 17 / 5%) !important;
   }
 
   :deep(.el-table__body .el-table__cell) {
@@ -562,8 +561,8 @@ onMounted(loadServers)
     width: 30px;
     height: 30px;
     border-radius: 8px;
-    background: linear-gradient(135deg, rgb(93 135 255 / 15%), rgb(124 92 252 / 15%));
-    color: #5d87ff;
+    background: #111111;
+    color: #111111;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -633,31 +632,31 @@ onMounted(loadServers)
   }
 
   &.loading {
-    background: rgb(93 135 255 / 8%);
-    color: #5d87ff;
+    background: rgb(17 17 17 / 8%);
+    color: #111111;
   }
 
   &.error {
-    background: rgb(245 108 108 / 10%);
+    background: rgb(247 247 244 / 10%);
     color: #f56c6c;
     cursor: pointer;
     transition: all 0.2s;
 
     &:hover {
-      background: rgb(245 108 108 / 18%);
+      background: rgb(247 247 244 / 18%);
     }
   }
 
   &.ready {
-    background: rgb(93 135 255 / 10%);
-    color: #4f46e5;
+    background: rgb(17 17 17 / 10%);
+    color: #111111;
     cursor: pointer;
     transition: all 0.2s;
 
     &:hover {
-      background: rgb(93 135 255 / 18%);
+      background: rgb(17 17 17 / 18%);
       transform: translateY(-1px);
-      box-shadow: 0 2px 8px rgb(93 135 255 / 20%);
+      box-shadow: 0 2px 8px rgb(17 17 17 / 20%);
     }
   }
 }
@@ -688,7 +687,7 @@ onMounted(loadServers)
       width: 38px;
       height: 38px;
       border-radius: 10px;
-      background: linear-gradient(135deg, #5d87ff 0%, #7c5cfc 100%);
+      background: #111111;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -737,8 +736,8 @@ onMounted(loadServers)
     transition: all 0.2s;
 
     &:hover {
-      border-color: #5d87ff;
-      box-shadow: 0 4px 12px rgb(93 135 255 / 12%);
+      border-color: #111111;
+      box-shadow: 0 4px 12px rgb(17 17 17 / 12%);
       transform: translateY(-1px);
     }
   }
@@ -758,8 +757,8 @@ onMounted(loadServers)
 
   .tool-full {
     font-size: 11px;
-    color: #5d87ff;
-    background: rgb(93 135 255 / 8%);
+    color: #111111;
+    background: rgb(17 17 17 / 8%);
     padding: 2px 8px;
     border-radius: 10px;
     font-family: ui-monospace, SFMono-Regular, Consolas, monospace;

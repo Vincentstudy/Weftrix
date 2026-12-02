@@ -410,9 +410,7 @@ onMounted(load)
   padding: 18px 20px;
   border: 1px solid var(--app-border);
   border-radius: 14px;
-  background:
-    radial-gradient(120% 150% at 0% 0%, color-mix(in srgb, var(--mem-accent) 12%, transparent) 0%, transparent 58%),
-    var(--app-surface);
+  background: var(--app-surface);
 }
 
 .hero-left {
@@ -432,7 +430,7 @@ onMounted(load)
   border-radius: 13px;
   font-size: 22px;
   color: #fff;
-  background: linear-gradient(135deg, #4f6ef7 0%, #22b8cf 100%);
+  background: #111111;
   box-shadow: 0 8px 20px -10px rgba(79, 110, 247, 0.7);
 }
 
@@ -826,7 +824,7 @@ onMounted(load)
 }
 
 .memory-item.cat-fact {
-  --cat-color: #2563eb;
+  --cat-color: #111111;
 }
 
 .memory-item.cat-instruction {

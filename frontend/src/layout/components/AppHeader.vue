@@ -188,7 +188,7 @@ function onCommand(command: string) {
     font-size: 12px;
     font-weight: 600;
     color: #fff;
-    background: linear-gradient(135deg, var(--app-primary), #7c5cfc);
+    background: #111111;
     border-radius: 50%;
   }
 

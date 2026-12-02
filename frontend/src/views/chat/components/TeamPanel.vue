@@ -781,8 +781,8 @@ function toggleTask(taskId: string) {
   justify-content: center;
   width: 26px;
   height: 26px;
-  color: #5b4cf0;
-  background: rgb(91 76 240 / 10%);
+  color: #111111;
+  background: rgb(17 17 17 / 10%);
   border-radius: 7px;
 }
 
@@ -817,7 +817,7 @@ function toggleTask(taskId: string) {
 .phase-executing .phase-dot,
 .phase-planning .phase-dot,
 .phase-synthesizing .phase-dot {
-  background: #5b4cf0;
+  background: #111111;
   animation: pulse 1.4s ease-in-out infinite;
 }
 
@@ -876,16 +876,16 @@ function toggleTask(taskId: string) {
   height: 22px;
   padding: 0;
   font-size: 12px;
-  color: #5b4cf0;
+  color: #111111;
   cursor: pointer;
-  background: rgb(91 76 240 / 8%);
+  background: rgb(17 17 17 / 8%);
   border: 0;
   border-radius: 6px;
   transition: background 0.16s ease, color 0.16s ease;
 
   &:hover {
     color: #fff;
-    background: #5b4cf0;
+    background: #111111;
   }
 }
 
@@ -914,7 +914,7 @@ function toggleTask(taskId: string) {
 
 .progress-fill {
   height: 100%;
-  background: linear-gradient(90deg, #5b4cf0, #8b7cf6);
+  background: #111111;
   border-radius: inherit;
   transition: width 0.35s ease;
 }
@@ -982,9 +982,9 @@ function toggleTask(taskId: string) {
 
   &.active .tl-node {
     color: #fff;
-    background: #5b4cf0;
-    border-color: #5b4cf0;
-    box-shadow: 0 0 0 3px rgb(91 76 240 / 20%);
+    background: #111111;
+    border-color: #111111;
+    box-shadow: 0 0 0 3px rgb(17 17 17 / 20%);
   }
 
   &.pending .tl-node {
@@ -1054,7 +1054,7 @@ function toggleTask(taskId: string) {
   .el-icon {
     flex: 0 0 auto;
     margin-top: 2px;
-    color: #5b4cf0;
+    color: #111111;
   }
 }
 
@@ -1070,7 +1070,7 @@ function toggleTask(taskId: string) {
   color: #b45309;
   text-overflow: ellipsis;
   white-space: nowrap;
-  background: rgb(245 158 11 / 10%);
+  background: rgb(247 247 244 / 10%);
   border-radius: 999px;
 }
 
@@ -1081,8 +1081,8 @@ function toggleTask(taskId: string) {
   border-radius: 999px;
 
   &.model {
-    color: #5b4cf0;
-    background: rgb(91 76 240 / 10%);
+    color: #111111;
+    background: rgb(17 17 17 / 10%);
   }
 
   &.template {
@@ -1092,7 +1092,7 @@ function toggleTask(taskId: string) {
 
   &.fast {
     color: #b45309;
-    background: rgb(245 158 11 / 12%);
+    background: rgb(247 247 244 / 12%);
   }
 }
 
@@ -1108,7 +1108,7 @@ function toggleTask(taskId: string) {
 
   .el-icon {
     font-size: 13px;
-    color: #5b4cf0;
+    color: #111111;
   }
 }
 
@@ -1136,8 +1136,8 @@ function toggleTask(taskId: string) {
   transition: border-color 0.16s ease;
 
   &.working {
-    background: rgb(91 76 240 / 5%);
-    border-color: rgb(91 76 240 / 22%);
+    background: rgb(17 17 17 / 5%);
+    border-color: rgb(17 17 17 / 22%);
   }
 
   &.completed {
@@ -1152,7 +1152,7 @@ function toggleTask(taskId: string) {
     cursor: pointer;
 
     &:hover {
-      border-color: rgb(91 76 240 / 35%);
+      border-color: rgb(17 17 17 / 35%);
       box-shadow: 0 1px 6px rgb(15 23 42 / 8%);
     }
   }
@@ -1183,8 +1183,8 @@ function toggleTask(taskId: string) {
   height: 34px;
   font-size: 14px;
   font-weight: 700;
-  color: #5b4cf0;
-  background: linear-gradient(135deg, rgb(91 76 240 / 18%), rgb(91 76 240 / 8%));
+  color: #111111;
+  background: #111111;
   border-radius: 10px;
 }
 
@@ -1270,10 +1270,10 @@ function toggleTask(taskId: string) {
   font-weight: 600;
   color: #fff;
   cursor: pointer;
-  background: linear-gradient(135deg, #5b4cf0, #7c5cff);
+  background: #111111;
   border: none;
   border-radius: 8px;
-  box-shadow: 0 6px 16px rgb(91 76 240 / 28%);
+  box-shadow: 0 6px 16px rgb(17 17 17 / 28%);
   transition: all 0.16s ease;
 
   &:hover {
@@ -1308,8 +1308,8 @@ function toggleTask(taskId: string) {
   height: 28px;
   font-size: 12px;
   font-weight: 700;
-  color: #5b4cf0;
-  background: rgb(91 76 240 / 12%);
+  color: #111111;
+  background: rgb(17 17 17 / 12%);
   border-radius: 8px;
 }
 
@@ -1346,7 +1346,7 @@ function toggleTask(taskId: string) {
     border-radius: 50%;
 
     &.working {
-      background: #5b4cf0;
+      background: #111111;
       animation: pulse 1.4s ease-in-out infinite;
     }
 
@@ -1373,7 +1373,7 @@ function toggleTask(taskId: string) {
   overflow: hidden;
   font-size: 10px;
   line-height: 1.4;
-  color: #5b4cf0;
+  color: #111111;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -1413,7 +1413,7 @@ function toggleTask(taskId: string) {
   transition: stroke 0.16s ease, opacity 0.16s ease, stroke-width 0.16s ease;
 
   &.active {
-    stroke: #5b4cf0;
+    stroke: #111111;
     stroke-width: 2;
     opacity: 1;
   }
@@ -1428,7 +1428,7 @@ function toggleTask(taskId: string) {
 }
 
 .arrow-head-active {
-  fill: #5b4cf0;
+  fill: #111111;
 }
 
 .dag-level {
@@ -1491,11 +1491,11 @@ function toggleTask(taskId: string) {
   }
 
   &.in_progress {
-    border-color: rgb(91 76 240 / 32%);
-    box-shadow: 0 0 0 3px rgb(91 76 240 / 7%);
+    border-color: rgb(17 17 17 / 32%);
+    box-shadow: 0 0 0 3px rgb(17 17 17 / 7%);
 
     &::before {
-      background: linear-gradient(180deg, #8b7cff, #5b4cf0);
+      background: #111111;
     }
   }
 
@@ -1521,12 +1521,12 @@ function toggleTask(taskId: string) {
   }
 
   &.stage-review {
-    border-top: 2px solid rgb(245 158 11 / 55%);
+    border-top: 2px solid rgb(247 247 244 / 55%);
   }
 
   /* 汇总节点：队长合成，用主色描边突出收尾环节 */
   &.stage-summary {
-    border-top: 2px solid rgb(91 76 240 / 55%);
+    border-top: 2px solid rgb(17 17 17 / 55%);
   }
 
   &:hover {
@@ -1560,8 +1560,8 @@ function toggleTask(taskId: string) {
   font-size: 10px;
   font-weight: 700;
   line-height: 16px;
-  color: #5b4cf0;
-  background: rgb(91 76 240 / 9%);
+  color: #111111;
+  background: rgb(17 17 17 / 9%);
   border-radius: 5px;
 }
 
@@ -1575,13 +1575,13 @@ function toggleTask(taskId: string) {
   border-radius: 999px;
 
   &.analysis {
-    color: #0369a1;
+    color: #111111;
     background: rgb(2 132 199 / 12%);
   }
 
   &.implementation {
-    color: #5b4cf0;
-    background: rgb(91 76 240 / 10%);
+    color: #111111;
+    background: rgb(17 17 17 / 10%);
   }
 
   &.verification {
@@ -1591,12 +1591,12 @@ function toggleTask(taskId: string) {
 
   &.review {
     color: #b45309;
-    background: rgb(245 158 11 / 14%);
+    background: rgb(247 247 244 / 14%);
   }
 
   &.integration {
-    color: #7c3aed;
-    background: rgb(124 58 237 / 12%);
+    color: #111111;
+    background: rgb(17 17 17 / 12%);
   }
 
   &.work {
@@ -1605,8 +1605,8 @@ function toggleTask(taskId: string) {
   }
 
   &.summary {
-    color: #5b4cf0;
-    background: rgb(91 76 240 / 12%);
+    color: #111111;
+    background: rgb(17 17 17 / 12%);
   }
 }
 
@@ -1624,8 +1624,8 @@ function toggleTask(taskId: string) {
   border-radius: 999px;
 
   &.in_progress {
-    color: #4f46e5;
-    background: rgb(91 76 240 / 10%);
+    color: #111111;
+    background: rgb(17 17 17 / 10%);
   }
 
   &.completed {
@@ -1640,7 +1640,7 @@ function toggleTask(taskId: string) {
 
   &.skipped {
     color: #b45309;
-    background: rgb(245 158 11 / 12%);
+    background: rgb(247 247 244 / 12%);
   }
 }
 
@@ -1675,9 +1675,9 @@ function toggleTask(taskId: string) {
 .deps {
   padding: 0 5px;
   line-height: 15px;
-  color: #4f46e5;
+  color: #111111;
   white-space: nowrap;
-  background: rgb(91 76 240 / 8%);
+  background: rgb(17 17 17 / 8%);
   border-radius: 999px;
 }
 
@@ -1770,7 +1770,7 @@ function toggleTask(taskId: string) {
   }
 
   &.warn {
-    background: rgb(245 158 11 / 15%);
+    background: rgb(247 247 244 / 15%);
   }
 
   &.total {
@@ -1794,10 +1794,10 @@ function toggleTask(taskId: string) {
   padding: 4px 10px;
   font-size: 11px;
   font-weight: 600;
-  color: #5b4cf0;
+  color: #111111;
   cursor: pointer;
-  background: rgb(91 76 240 / 8%);
-  border: 1px solid rgb(91 76 240 / 20%);
+  background: rgb(17 17 17 / 8%);
+  border: 1px solid rgb(17 17 17 / 20%);
   border-radius: 999px;
   transition: background 0.16s ease, color 0.16s ease;
 
@@ -1807,8 +1807,8 @@ function toggleTask(taskId: string) {
 
   &:hover {
     color: #fff;
-    background: #5b4cf0;
-    border-color: #5b4cf0;
+    background: #111111;
+    border-color: #111111;
   }
 }
 

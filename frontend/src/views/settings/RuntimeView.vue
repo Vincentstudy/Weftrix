@@ -203,8 +203,8 @@ onMounted(load)
     justify-content: center;
     width: 34px;
     height: 34px;
-    color: #6366f1;
-    background: rgb(99 102 241 / 12%);
+    color: #111111;
+    background: rgb(17 17 17 / 12%);
     border-radius: 10px;
   }
 
@@ -249,7 +249,7 @@ onMounted(load)
   }
 
   &.active {
-    background: rgb(99 102 241 / 8%);
+    background: rgb(17 17 17 / 8%);
     border-color: var(--app-primary);
     box-shadow: 0 0 0 1px var(--app-primary) inset;
   }
@@ -292,7 +292,7 @@ onMounted(load)
   &.checked {
     background: var(--app-primary);
     border-color: var(--app-primary);
-    box-shadow: 0 0 0 3px rgb(99 102 241 / 18%);
+    box-shadow: 0 0 0 3px rgb(17 17 17 / 18%);
   }
 }
 
@@ -315,8 +315,8 @@ onMounted(load)
 
 .mode-hint {
   color: #b45309;
-  background: rgb(245 158 11 / 10%);
-  border: 1px solid rgb(245 158 11 / 28%);
+  background: rgb(247 247 244 / 10%);
+  border: 1px solid rgb(247 247 244 / 28%);
 }
 
 .mode-note {

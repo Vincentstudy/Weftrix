@@ -526,7 +526,7 @@ async function onTest() {
   padding: 10px 12px;
   font-size: 11.5px;
   line-height: 1.6;
-  color: #1d4ed8;
+  color: #111111;
   background: rgb(59 130 246 / 10%);
   border-radius: var(--app-radius-sm);
 }
@@ -592,7 +592,7 @@ async function onTest() {
 
   &.failed {
     color: #b45309;
-    background: rgb(245 158 11 / 10%);
+    background: rgb(247 247 244 / 10%);
   }
 }
 

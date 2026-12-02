@@ -394,7 +394,7 @@ const PRESETS = [
     desc: '3 人上限，2–4 个线性任务，适合常规问答',
     icon: WindPower,
     color: '#0891b2',
-    bg: 'rgb(14 165 233 / 10%)',
+    bg: 'rgb(17 17 17 / 10%)',
     members: 3,
     parallel: 2,
     max_tasks: 4,
@@ -405,8 +405,8 @@ const PRESETS = [
     name: '平衡模式',
     desc: '4 人上限，支持并行任务，适合分析 + 执行',
     icon: Timer,
-    color: '#5b4cf0',
-    bg: 'rgb(91 76 240 / 10%)',
+    color: '#111111',
+    bg: 'rgb(17 17 17 / 10%)',
     members: 4,
     parallel: 3,
     max_tasks: 8,
@@ -418,7 +418,7 @@ const PRESETS = [
     desc: '6 人上限，最多 12 任务，适合调研 / 复杂问题',
     icon: Promotion,
     color: '#b45309',
-    bg: 'rgb(245 158 11 / 10%)',
+    bg: 'rgb(247 247 244 / 10%)',
     members: 6,
     parallel: 4,
     max_tasks: 12,
@@ -810,9 +810,9 @@ async function onPreview() {
   }
 
   &.active {
-    background: rgb(91 76 240 / 6%);
-    border-color: rgb(91 76 240 / 45%);
-    box-shadow: 0 0 0 2px rgb(91 76 240 / 8%);
+    background: rgb(17 17 17 / 6%);
+    border-color: rgb(17 17 17 / 45%);
+    box-shadow: 0 0 0 2px rgb(17 17 17 / 8%);
   }
 }
 
@@ -877,8 +877,8 @@ async function onPreview() {
   }
 
   &.active {
-    background: rgb(91 76 240 / 7%);
-    border-color: rgb(91 76 240 / 45%);
+    background: rgb(17 17 17 / 7%);
+    border-color: rgb(17 17 17 / 45%);
   }
 }
 
@@ -889,8 +889,8 @@ async function onPreview() {
   justify-content: center;
   width: 30px;
   height: 30px;
-  color: #5b4cf0;
-  background: rgb(91 76 240 / 10%);
+  color: #111111;
+  background: rgb(17 17 17 / 10%);
   border-radius: 8px;
 }
 
@@ -912,7 +912,7 @@ async function onPreview() {
     code {
       padding: 1px 4px;
       font-size: 10.5px;
-      background: rgb(91 76 240 / 10%);
+      background: rgb(17 17 17 / 10%);
       border-radius: 4px;
     }
   }
@@ -956,7 +956,7 @@ async function onPreview() {
   font-size: 11.5px;
   line-height: 1.5;
   color: #b45309;
-  background: rgb(245 158 11 / 10%);
+  background: rgb(247 247 244 / 10%);
   border-radius: 6px;
 
   .el-icon {
@@ -965,7 +965,7 @@ async function onPreview() {
   }
 
   &.is-info {
-    color: #1d4ed8;
+    color: #111111;
     background: rgb(59 130 246 / 9%);
   }
 }
@@ -998,7 +998,7 @@ async function onPreview() {
 .param-val {
   font-size: 11px;
   font-weight: 600;
-  color: #5b4cf0;
+  color: #111111;
 }
 
 .param-tip {
@@ -1066,14 +1066,14 @@ async function onPreview() {
   padding: 4px 10px;
   font-size: 11px;
   cursor: pointer;
-  color: #5b4cf0;
-  background: rgb(91 76 240 / 8%);
-  border: 1px solid rgb(91 76 240 / 30%);
+  color: #111111;
+  background: rgb(17 17 17 / 8%);
+  border: 1px solid rgb(17 17 17 / 30%);
   border-radius: 999px;
   transition: background 0.15s ease;
 
   &:hover {
-    background: rgb(91 76 240 / 15%);
+    background: rgb(17 17 17 / 15%);
   }
 }
 
@@ -1098,8 +1098,8 @@ async function onPreview() {
   height: 22px;
   font-size: 10.5px;
   font-weight: 700;
-  color: #5b4cf0;
-  background: rgb(91 76 240 / 10%);
+  color: #111111;
+  background: rgb(17 17 17 / 10%);
   border-radius: 50%;
 }
 
@@ -1168,8 +1168,8 @@ async function onPreview() {
   border-radius: 999px;
 
   &.model {
-    color: #5b4cf0;
-    background: rgb(91 76 240 / 10%);
+    color: #111111;
+    background: rgb(17 17 17 / 10%);
   }
 
   &.template {
@@ -1191,7 +1191,7 @@ async function onPreview() {
   margin-top: 10px;
   font-size: 11px;
   color: #b45309;
-  background: rgb(245 158 11 / 10%);
+  background: rgb(247 247 244 / 10%);
   border-radius: 6px;
 }
 
@@ -1237,7 +1237,7 @@ async function onPreview() {
   padding-top: 1px;
   font-size: 11px;
   font-weight: 700;
-  color: #5b4cf0;
+  color: #111111;
 }
 
 .task-main {
@@ -1265,7 +1265,7 @@ async function onPreview() {
   justify-content: space-between;
   gap: 12px;
   padding: 10px 0;
-  background: linear-gradient(180deg, transparent, var(--app-bg, #fff) 40%);
+  background: #ffffff;
 }
 
 .save-tip {

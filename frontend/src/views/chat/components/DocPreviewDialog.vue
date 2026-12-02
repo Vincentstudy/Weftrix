@@ -272,9 +272,9 @@ async function download() {
   width: 40px;
   height: 40px;
   color: #fff;
-  background: linear-gradient(135deg, #6366f1, #a855f7);
+  background: #111111;
   border-radius: 12px;
-  box-shadow: 0 6px 16px rgb(99 102 241 / 25%);
+  box-shadow: 0 6px 16px rgb(17 17 17 / 25%);
 
   svg {
     width: 21px;
@@ -282,17 +282,17 @@ async function download() {
   }
 
   &.excel {
-    background: linear-gradient(135deg, #10b981, #059669);
+    background: #111111;
     box-shadow: 0 6px 16px rgb(16 185 129 / 25%);
   }
 
   &.pdf {
-    background: linear-gradient(135deg, #f87171, #dc2626);
+    background: #dc2626;
     box-shadow: 0 6px 16px rgb(220 38 38 / 25%);
   }
 
   &.ppt {
-    background: linear-gradient(135deg, #f97316, #ea580c);
+    background: #111111;
     box-shadow: 0 6px 16px rgb(234 88 12 / 25%);
   }
 }
@@ -362,7 +362,7 @@ async function download() {
     margin-top: 0;
     font-size: 22px;
     text-align: center;
-    border-bottom: 2px solid rgb(99 102 241 / 25%);
+    border-bottom: 2px solid rgb(17 17 17 / 25%);
   }
 
   :deep(h2) {
@@ -414,7 +414,7 @@ async function download() {
     tr:first-child td {
       font-weight: 600;
       color: #1e293b;
-      background: rgb(99 102 241 / 7%);
+      background: rgb(17 17 17 / 7%);
     }
   }
 }
@@ -462,7 +462,7 @@ async function download() {
     z-index: 1;
     font-weight: 600;
     color: #1e293b;
-    background: rgb(99 102 241 / 9%);
+    background: rgb(17 17 17 / 9%);
   }
 }
 

@@ -1,15 +1,5 @@
 <template>
   <div class="login-page">
-    <!-- 背景层：深空网格 / 光晕 / 轨道 / 扫描线 -->
-    <div class="bg-grid" aria-hidden="true" />
-    <div class="glow glow--a" aria-hidden="true" />
-    <div class="glow glow--b" aria-hidden="true" />
-    <div class="scanline" aria-hidden="true" />
-    <div class="orbits" aria-hidden="true">
-      <span class="orbit orbit--1" />
-      <span class="orbit orbit--2" />
-      <span class="orbit orbit--3" />
-    </div>
 
     <!-- 左上角品牌标识 -->
     <header class="site-head">
@@ -80,113 +70,9 @@
         </div>
       </section>
 
-      <!-- 中：运行时编排示意（宽屏填充留白） -->
-      <figure class="viz" aria-hidden="true">
-        <figcaption class="viz-head">
-          <span class="viz-pulse" />
-          Runtime Topology
-        </figcaption>
-
-        <svg class="viz-map" viewBox="0 0 300 340" role="presentation">
-          <defs>
-            <linearGradient id="vizLine" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#5fe3d0" stop-opacity="0.55" />
-              <stop offset="100%" stop-color="#6bb8ff" stop-opacity="0.12" />
-            </linearGradient>
-            <linearGradient id="vizCore" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#0e2c33" stop-opacity="0.94" />
-              <stop offset="100%" stop-color="#0b1a2b" stop-opacity="0.94" />
-            </linearGradient>
-          </defs>
-
-          <!-- 连线 -->
-          <g stroke="url(#vizLine)" stroke-width="1.2" stroke-dasharray="3 5">
-            <path d="M94 82 C94 118 104 138 120 148" />
-            <path d="M206 82 C206 118 196 138 180 148" />
-            <path d="M94 258 C94 222 104 202 120 204" />
-            <path d="M206 258 C206 222 196 202 180 204" />
-          </g>
-
-          <!-- 数据脉冲 -->
-          <g fill="#5fe3d0">
-            <circle class="viz-dot" r="2.6">
-              <animateMotion
-                dur="3.6s"
-                begin="0s"
-                repeatCount="indefinite"
-                path="M94 82 C94 118 104 138 120 148"
-              />
-            </circle>
-            <circle class="viz-dot" r="2.6" fill="#6bb8ff">
-              <animateMotion
-                dur="3.6s"
-                begin="-1.2s"
-                repeatCount="indefinite"
-                path="M206 82 C206 118 196 138 180 148"
-              />
-            </circle>
-            <circle class="viz-dot" r="2.2">
-              <animateMotion
-                dur="4.2s"
-                begin="-2.1s"
-                repeatCount="indefinite"
-                path="M94 258 C94 222 104 202 120 204"
-              />
-            </circle>
-            <circle class="viz-dot" r="2.2" fill="#d8f6ff">
-              <animateMotion
-                dur="4.2s"
-                begin="-0.6s"
-                repeatCount="indefinite"
-                path="M206 258 C206 222 196 202 180 204"
-              />
-            </circle>
-          </g>
-
-          <!-- 四个能力节点 -->
-          <g>
-            <rect x="16" y="44" width="78" height="38" rx="10" />
-            <rect x="206" y="44" width="78" height="38" rx="10" />
-            <rect x="16" y="258" width="78" height="38" rx="10" />
-            <rect x="206" y="258" width="78" height="38" rx="10" />
-          </g>
-          <g class="viz-node-label" text-anchor="middle">
-            <text x="55" y="62">模型</text>
-            <text class="viz-node-sub" x="55" y="74">LLM</text>
-            <text x="245" y="62">工具</text>
-            <text class="viz-node-sub" x="245" y="74">MCP</text>
-            <text x="55" y="276">知识</text>
-            <text class="viz-node-sub" x="55" y="288">RAG</text>
-            <text x="245" y="276">工作区</text>
-            <text class="viz-node-sub" x="245" y="288">FS</text>
-          </g>
-
-          <!-- 中心运行时 -->
-          <rect
-            class="viz-core"
-            x="82"
-            y="145"
-            width="136"
-            height="62"
-            rx="14"
-            fill="url(#vizCore)"
-          />
-          <g text-anchor="middle">
-            <text class="viz-core-title" x="150" y="168">LIAGENT</text>
-            <text class="viz-core-sub" x="150" y="186">AGENT RUNTIME</text>
-          </g>
-        </svg>
-
-        <p class="viz-cap">
-          模型、工具、知识与工作区<br />
-          在同一运行时内编排与协同
-        </p>
-      </figure>
 
       <!-- 右：登录面板 -->
       <section class="panel">
-        <span class="corner corner--tl" aria-hidden="true" />
-        <span class="corner corner--br" aria-hidden="true" />
 
         <header class="panel-head">
           <p class="panel-kicker">Secure Access</p>
@@ -569,20 +455,15 @@ async function onSubmit() {
 
 <style scoped lang="scss">
 /* =========================================================
-   基础：深空底色 + 青蓝冷光，不走紫粉渐变
+   LiAgent 登录页：Frontend Craft 编辑杂志风
+   纸白底、墨色唯一强调色、衬线标题、1px 发丝线、零渐变、零玻璃拟态
    ========================================================= */
 .login-page {
-  --bg: #05080e;
-  --panel: rgba(26, 42, 62, 0.78);
-  --text: #f4fbff;
-  --text-soft: #c6d8e4;
-  --muted: #9bb1c1;
-  --faint: #8198a8;
-  --line: rgba(152, 206, 236, 0.26);
-  --line-strong: rgba(152, 206, 236, 0.46);
-  --accent: #5fe3d0;
-  --accent-2: #6bb8ff;
-  --mono: "JetBrains Mono", "SFMono-Regular", "Cascadia Mono", Consolas, monospace;
+  --text: #111111;
+  --text-soft: #555555;
+  --muted: #8a8a86;
+  --line: #e5e2db;
+  --surface: #f7f7f4;
 
   position: relative;
   display: flex;
@@ -593,157 +474,12 @@ async function onSubmit() {
   width: 100%;
   min-height: 100vh;
   min-height: 100dvh;
-  height: 100dvh;
   padding: clamp(76px, 11vh, 104px) 40px clamp(40px, 7vh, 72px);
   overflow-x: hidden;
-  overflow-y: hidden;
-  font-family: "Inter", "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Source Han Sans SC',
+    'Microsoft YaHei', sans-serif;
   color: var(--text);
-  background:
-    radial-gradient(72% 58% at 50% -8%, rgba(88, 178, 225, 0.38) 0%, transparent 62%),
-    radial-gradient(52% 48% at 92% 88%, rgba(50, 178, 162, 0.24) 0%, transparent 66%),
-    radial-gradient(42% 42% at 4% 34%, rgba(96, 168, 214, 0.12) 0%, transparent 72%),
-    linear-gradient(180deg, #16263b 0%, #101e30 48%, #0b1725 100%);
-}
-
-/* 深空网格 */
-.bg-grid {
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  background-image:
-    linear-gradient(rgba(140, 198, 232, 0.09) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(140, 198, 232, 0.09) 1px, transparent 1px);
-  background-size: 64px 64px;
-  mask-image: radial-gradient(ellipse 82% 70% at 50% 44%, #000 0%, transparent 86%);
-}
-
-/* 冷光晕 */
-.glow {
-  position: fixed;
-  z-index: 0;
-  border-radius: 50%;
-  pointer-events: none;
-}
-
-.glow--a {
-  top: -240px;
-  left: -180px;
-  width: 640px;
-  height: 640px;
-  background: radial-gradient(circle, rgba(66, 158, 212, 0.34) 0%, transparent 66%);
-}
-
-.glow--b {
-  right: -200px;
-  bottom: -280px;
-  width: 760px;
-  height: 760px;
-  background: radial-gradient(circle, rgba(46, 174, 160, 0.24) 0%, transparent 66%);
-}
-
-/* 扫描线 */
-.scanline {
-  position: fixed;
-  top: 0;
-  right: 0;
-  left: 0;
-  z-index: 2;
-  height: 1px;
-  pointer-events: none;
-  background: linear-gradient(90deg, transparent, rgba(110, 231, 255, 0.32), transparent);
-  animation: scan 11s linear infinite;
-  opacity: 0.55;
-}
-
-@keyframes scan {
-  0% {
-    top: 4%;
-    opacity: 0;
-  }
-
-  12% {
-    opacity: 0.55;
-  }
-
-  88% {
-    opacity: 0.55;
-  }
-
-  100% {
-    top: 96%;
-    opacity: 0;
-  }
-}
-
-/* 轨道环 */
-.orbits {
-  position: fixed;
-  top: 50%;
-  right: -220px;
-  z-index: 1;
-  width: 740px;
-  height: 740px;
-  margin-top: -370px;
-  pointer-events: none;
-}
-
-.orbit {
-  position: absolute;
-  border: 1px solid rgba(110, 200, 255, 0.12);
-  border-radius: 50%;
-}
-
-.orbit--1 {
-  inset: 0;
-  animation: spin 64s linear infinite;
-}
-
-.orbit--2 {
-  inset: 92px;
-  border-color: rgba(95, 227, 208, 0.16);
-  animation: spin 42s linear infinite reverse;
-}
-
-.orbit--3 {
-  inset: 192px;
-  border-color: rgba(110, 200, 255, 0.1);
-  animation: spin 30s linear infinite;
-}
-
-.orbit::after {
-  content: '';
-  position: absolute;
-  top: -3px;
-  left: 50%;
-  width: 5px;
-  height: 5px;
-  background: var(--accent);
-  border-radius: 50%;
-  box-shadow: 0 0 12px rgba(95, 227, 208, 0.9);
-}
-
-.orbit--2::after {
-  background: var(--accent-2);
-  box-shadow: 0 0 12px rgba(107, 184, 255, 0.9);
-}
-
-.orbit--3::after {
-  width: 4px;
-  height: 4px;
-  background: #d8f6ff;
-  box-shadow: 0 0 10px rgba(216, 246, 255, 0.8);
-}
-
-@keyframes spin {
-  from {
-    transform: rotate(0deg);
-  }
-
-  to {
-    transform: rotate(360deg);
-  }
+  background: #ffffff;
 }
 
 /* =========================================================
@@ -759,6 +495,7 @@ async function onSubmit() {
   align-items: center;
   justify-content: space-between;
   padding: 26px 40px;
+  border-bottom: 1px solid var(--line);
 }
 
 .brand {
@@ -771,10 +508,8 @@ async function onSubmit() {
   display: block;
   width: 42px;
   height: 42px;
-  border-radius: 10px;
-  box-shadow:
-    0 0 26px rgba(95, 227, 208, 0.2),
-    0 0 0 1px rgba(110, 231, 255, 0.08);
+  border: 1px solid var(--line);
+  border-radius: 2px;
 
   svg,
   img {
@@ -784,7 +519,7 @@ async function onSubmit() {
   }
 
   img {
-    border-radius: 9px;
+    border-radius: 2px;
   }
 }
 
@@ -794,27 +529,26 @@ async function onSubmit() {
 }
 
 .brand-word {
-  font-size: 18px;
-  font-weight: 650;
+  font-family: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+  font-size: 20px;
+  font-weight: 600;
   letter-spacing: 0.04em;
   color: var(--text);
 }
 
 .brand-sub {
   margin-top: 2px;
-  font-family: var(--mono);
-  font-size: 9.5px;
+  font-size: 10px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--faint);
+  color: var(--muted);
 }
 
 .head-meta {
   display: flex;
   align-items: center;
   gap: 10px;
-  font-family: var(--mono);
-  font-size: 9.5px;
+  font-size: 10px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--muted);
@@ -823,62 +557,32 @@ async function onSubmit() {
 .status-dot {
   width: 6px;
   height: 6px;
-  background: var(--accent);
+  background: #111111;
   border-radius: 50%;
-  box-shadow: 0 0 10px rgba(95, 227, 208, 0.9);
-  animation: pulse 2.4s ease-in-out infinite;
-}
-
-@keyframes pulse {
-  0%,
-  100% {
-    opacity: 1;
-    transform: scale(1);
-  }
-
-  50% {
-    opacity: 0.45;
-    transform: scale(0.82);
-  }
 }
 
 .head-divider {
   width: 1px;
   height: 10px;
-  background: var(--line-strong);
+  background: var(--line);
 }
 
 /* =========================================================
-   主体：左叙述 + 右控制台面板
+   主体：左叙述 + 右登录卡片
    ========================================================= */
 .login-main {
   position: relative;
   z-index: 10;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 280px 408px;
-  gap: clamp(36px, 3vw, 72px);
+  grid-template-columns: minmax(0, 1fr) 420px;
+  gap: clamp(48px, 6vw, 96px);
   align-items: center;
   width: 100%;
-  max-width: 1560px;
+  max-width: 1120px;
   margin: 0 auto;
-  animation: rise 0.65s cubic-bezier(0.22, 0.85, 0.3, 1) both;
-}
-
-@keyframes rise {
-  from {
-    opacity: 0;
-    transform: translateY(16px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
 }
 
 .intro {
-  justify-self: center;
-  max-width: 700px;
   min-width: 0;
 }
 
@@ -887,101 +591,75 @@ async function onSubmit() {
   align-items: center;
   gap: 10px;
   margin: 0 0 26px;
-  font-family: var(--mono);
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.24em;
   text-transform: uppercase;
-  color: var(--accent);
+  color: var(--text);
 }
 
 .kicker-rule {
   flex: none;
   width: 30px;
   height: 1px;
-  background: linear-gradient(90deg, var(--accent), transparent);
+  background: #111111;
 }
 
 .intro h1 {
   margin: 0 0 24px;
-  font-family: "Bahnschrift", "DIN Alternate", "HarmonyOS Sans SC", "Microsoft YaHei", sans-serif;
-  font-size: clamp(40px, 4.4vw, 58px);
+  font-family: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+  font-size: clamp(40px, 4.4vw, 56px);
   font-weight: 600;
-  line-height: 1.26;
+  line-height: 1.3;
   letter-spacing: 0.02em;
   color: var(--text);
 }
 
 .title-accent {
-  background: linear-gradient(100deg, #f2fbff 8%, #a9e8ff 58%, #7ff0dd 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--text);
 }
 
 .lead {
-  max-width: 540px;
+  max-width: 520px;
   margin: 0 0 28px;
-  font-size: 14px;
-  line-height: 1.95;
+  font-size: 15px;
+  line-height: 1.9;
   color: var(--text-soft);
 }
 
 .facts {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  grid-auto-rows: 1fr;
-  gap: 12px;
-  max-width: 600px;
   padding: 0;
   margin: 0;
   list-style: none;
+  border-top: 1px solid var(--line);
 }
 
 .facts li {
   display: grid;
-  grid-template-columns: 26px 1fr;
+  grid-template-columns: 32px 1fr;
   align-items: start;
   gap: 12px;
-  padding: 16px;
-  background: linear-gradient(180deg, rgba(18, 36, 54, 0.42), rgba(9, 20, 33, 0.26));
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  transition: border-color 0.2s ease, background 0.2s ease;
-}
-
-.facts li:hover {
-  background: linear-gradient(180deg, rgba(22, 44, 66, 0.55), rgba(11, 24, 38, 0.35));
-  border-color: var(--line-strong);
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
 }
 
 .fact-num {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 26px;
-  height: 26px;
-  font-family: var(--mono);
-  font-size: 10px;
-  letter-spacing: 0.04em;
-  color: var(--accent);
-  background: rgba(95, 227, 208, 0.08);
-  border: 1px solid rgba(95, 227, 208, 0.22);
-  border-radius: 7px;
+  font-family: 'Noto Serif SC', 'Songti SC', serif;
+  font-size: 13px;
+  color: var(--muted);
 }
 
 .fact-body b {
   display: block;
-  margin-bottom: 5px;
-  font-size: 13.5px;
+  margin-bottom: 4px;
+  font-size: 14px;
   font-weight: 600;
-  letter-spacing: 0.02em;
   color: var(--text);
 }
 
 .fact-body p {
   margin: 0;
-  font-size: 11.5px;
+  font-size: 12.5px;
   line-height: 1.6;
   color: var(--muted);
 }
@@ -992,171 +670,28 @@ async function onSubmit() {
   flex-wrap: wrap;
   gap: 10px;
   margin-top: 24px;
-  font-family: var(--mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--faint);
+  color: var(--muted);
 }
 
 .meta-dot {
   width: 3px;
   height: 3px;
-  background: var(--line-strong);
+  background: var(--muted);
   border-radius: 50%;
 }
 
 /* =========================================================
-   中部：运行时编排示意（宽屏填充左右留白）
-   ========================================================= */
-.viz {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-self: stretch;
-  justify-content: space-between;
-  justify-self: center;
-  width: 280px;
-  margin: 0;
-  padding: 20px 18px 18px;
-  background:
-    radial-gradient(120% 78% at 50% 0%, rgba(95, 227, 208, 0.08), transparent 60%),
-    linear-gradient(180deg, rgba(15, 30, 46, 0.5), rgba(8, 18, 30, 0.28));
-  border: 1px solid rgba(152, 206, 236, 0.18);
-  border-radius: 14px;
-  box-shadow: 0 34px 80px -56px rgba(0, 0, 0, 0.85);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-}
-
-.viz-head {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-family: var(--mono);
-  font-size: 8.5px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--faint);
-}
-
-.viz-pulse {
-  width: 5px;
-  height: 5px;
-  background: var(--accent);
-  border-radius: 50%;
-  box-shadow: 0 0 8px rgba(95, 227, 208, 0.9);
-  animation: pulse 2.4s ease-in-out infinite;
-}
-
-.viz-map {
-  display: block;
-  width: 100%;
-  height: auto;
-  margin: 12px 0 10px;
-}
-
-.viz-map rect:not(.viz-core) {
-  fill: rgba(14, 28, 43, 0.84);
-  stroke: rgba(152, 206, 236, 0.24);
-  stroke-width: 1;
-}
-
-.viz-node-label text {
-  font-family: "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
-  font-size: 11px;
-  fill: #d7e8f2;
-}
-
-.viz-node-label .viz-node-sub {
-  font-family: var(--mono);
-  font-size: 7.5px;
-  letter-spacing: 0.12em;
-  fill: #7ba7bd;
-}
-
-.viz-core {
-  stroke: rgba(95, 227, 208, 0.55);
-  stroke-width: 1;
-  filter: drop-shadow(0 0 14px rgba(95, 227, 208, 0.16));
-}
-
-.viz-core-title {
-  font-family: "Bahnschrift", "Microsoft YaHei", sans-serif;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  fill: #eafcff;
-}
-
-.viz-core-sub {
-  font-family: var(--mono);
-  font-size: 7px;
-  letter-spacing: 0.18em;
-  fill: #6fd8c9;
-}
-
-.viz-dot {
-  filter: drop-shadow(0 0 4px rgba(95, 227, 208, 0.85));
-}
-
-.viz-cap {
-  margin: 0;
-  font-size: 11px;
-  line-height: 1.75;
-  text-align: center;
-  color: var(--muted);
-}
-
-/* =========================================================
-   登录面板
+   登录卡片：扁平白卡，1px 边框
    ========================================================= */
 .panel {
   position: relative;
   padding: 36px 32px 26px;
-  background: var(--panel);
+  background: #ffffff;
   border: 1px solid var(--line);
-  border-radius: 12px;
-  box-shadow:
-    0 40px 90px -50px rgba(0, 0, 0, 0.6),
-    0 0 0 1px rgba(110, 231, 255, 0.06) inset,
-    0 1px 0 rgba(255, 255, 255, 0.09) inset;
-  backdrop-filter: blur(18px) saturate(140%);
-  -webkit-backdrop-filter: blur(18px) saturate(140%);
-}
-
-.panel::before {
-  content: '';
-  position: absolute;
-  top: -1px;
-  right: 24px;
-  left: 24px;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(95, 227, 208, 0.85), rgba(107, 184, 255, 0.6), transparent);
-}
-
-.corner {
-  position: absolute;
-  width: 14px;
-  height: 14px;
-  pointer-events: none;
-  opacity: 0.75;
-}
-
-.corner--tl {
-  top: -1px;
-  left: -1px;
-  border-top: 1px solid var(--accent);
-  border-left: 1px solid var(--accent);
-  border-top-left-radius: 12px;
-}
-
-.corner--br {
-  right: -1px;
-  bottom: -1px;
-  border-right: 1px solid var(--accent);
-  border-bottom: 1px solid var(--accent);
-  border-bottom-right-radius: 12px;
+  border-radius: 2px;
 }
 
 .panel-head {
@@ -1165,18 +700,17 @@ async function onSubmit() {
 
 .panel-kicker {
   margin: 0 0 10px;
-  font-family: var(--mono);
-  font-size: 9.5px;
+  font-size: 10px;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--accent);
+  color: var(--muted);
 }
 
 .panel-head h2 {
   margin: 0 0 6px;
-  font-size: 23px;
-  font-weight: 650;
-  letter-spacing: 0.01em;
+  font-family: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+  font-size: 24px;
+  font-weight: 600;
   color: var(--text);
 }
 
@@ -1186,7 +720,7 @@ async function onSubmit() {
   color: var(--muted);
 }
 
-/* 登录方式切换：发光线选项卡 */
+/* 登录方式切换 */
 .login-tabs {
   display: flex;
   gap: 26px;
@@ -1209,10 +743,6 @@ async function onSubmit() {
   border: 0;
   transition: color 0.18s ease;
 
-  .el-icon {
-    opacity: 0.8;
-  }
-
   &:hover {
     color: var(--text-soft);
   }
@@ -1222,10 +752,6 @@ async function onSubmit() {
     color: var(--text);
   }
 
-  &.active .el-icon {
-    color: var(--accent);
-  }
-
   &.active::after {
     content: '';
     position: absolute;
@@ -1233,61 +759,43 @@ async function onSubmit() {
     bottom: -1px;
     left: 0;
     height: 2px;
-    background: linear-gradient(90deg, var(--accent), var(--accent-2));
-    box-shadow: 0 0 12px rgba(95, 227, 208, 0.55);
+    background: #111111;
   }
 }
 
 .form-panel {
-  animation: panelIn 0.34s cubic-bezier(0.22, 0.9, 0.3, 1) both;
-
   :deep(.el-form-item) {
     margin-bottom: 20px;
-  }
-}
-
-@keyframes panelIn {
-  from {
-    opacity: 0;
-    transform: translateY(6px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
   }
 }
 
 /* 输入框 */
 .login-input {
   :deep(.el-input__wrapper) {
-    height: 45px;
+    height: 46px;
     padding: 0 12px;
-    background: rgba(255, 255, 255, 0.065);
-    border-radius: 6px;
-    box-shadow: 0 0 0 1px var(--line) inset;
-    transition: box-shadow 0.18s ease, background-color 0.18s ease;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    box-shadow: none;
 
     &:hover {
-      background: rgba(255, 255, 255, 0.085);
-      box-shadow: 0 0 0 1px var(--line-strong) inset;
+      border-color: var(--muted);
     }
 
     &.is-focus {
-      background: rgba(95, 227, 208, 0.08);
-      box-shadow:
-        0 0 0 1px rgba(95, 227, 208, 0.7) inset,
-        0 0 18px rgba(95, 227, 208, 0.1);
+      border-color: #111111;
+      outline: 1px solid #111111;
+      box-shadow: none;
     }
   }
 
   :deep(.el-input__inner) {
     font-size: 13.5px;
     color: var(--text);
-    caret-color: var(--accent);
 
     &::placeholder {
-      color: var(--faint);
+      color: var(--muted);
     }
   }
 
@@ -1311,19 +819,14 @@ async function onSubmit() {
   font-family: inherit;
   font-size: 12.5px;
   font-weight: 600;
-  color: var(--accent);
+  color: #111111;
   white-space: nowrap;
   cursor: pointer;
   background: none;
   border: 0;
-  transition: color 0.18s ease;
-
-  &:hover:not(:disabled) {
-    color: #93f4e5;
-  }
 
   &:disabled {
-    color: var(--faint);
+    color: var(--muted);
     cursor: not-allowed;
   }
 }
@@ -1336,21 +839,14 @@ async function onSubmit() {
   padding: 5px 10px;
   margin: 0 0 16px;
   font-size: 11.5px;
-  color: #e8cd92;
+  color: var(--text-soft);
   cursor: pointer;
-  background: rgba(232, 205, 146, 0.08);
-  border: 1px dashed rgba(232, 205, 146, 0.35);
-  border-radius: 6px;
-  transition: background-color 0.18s ease, border-color 0.18s ease;
+  background: var(--surface);
+  border: 1px dashed var(--muted);
+  border-radius: 2px;
 
   b {
-    font-family: var(--mono);
     letter-spacing: 1.5px;
-  }
-
-  &:hover {
-    background: rgba(232, 205, 146, 0.14);
-    border-color: rgba(232, 205, 146, 0.6);
   }
 }
 
@@ -1376,18 +872,18 @@ async function onSubmit() {
   }
 
   :deep(.el-checkbox__inner) {
-    background: rgba(255, 255, 255, 0.04);
-    border: 1px solid var(--line-strong);
-    border-radius: 4px;
+    background: #ffffff;
+    border: 1px solid var(--muted);
+    border-radius: 2px;
   }
 
   :deep(.el-checkbox__input.is-checked .el-checkbox__inner) {
-    background: var(--accent);
-    border-color: var(--accent);
+    background: #111111;
+    border-color: #111111;
   }
 
   :deep(.el-checkbox__input.is-checked .el-checkbox__inner::after) {
-    border-color: #04110e;
+    border-color: #ffffff;
   }
 }
 
@@ -1401,20 +897,11 @@ async function onSubmit() {
 .forgot-hint {
   flex: none;
   font-size: 11.5px;
-  color: var(--faint);
+  color: var(--muted);
 }
 
-/* 主按钮：青蓝冷光 */
+/* 主按钮：实心墨色 */
 .login-btn {
-  --el-button-bg-color: #5fe3d0;
-  --el-button-border-color: #5fe3d0;
-  --el-button-text-color: #041310;
-  --el-button-hover-bg-color: #7ff0dd;
-  --el-button-hover-border-color: #7ff0dd;
-  --el-button-hover-text-color: #041310;
-  --el-button-active-bg-color: #4fcdbb;
-  --el-button-active-border-color: #4fcdbb;
-
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1422,26 +909,20 @@ async function onSubmit() {
   width: 100%;
   height: 48px;
   font-size: 13.5px;
-  font-weight: 650;
+  font-weight: 600;
   letter-spacing: 0.14em;
-  color: #041310;
-  background: linear-gradient(135deg, #6ff0dc 0%, #4fb8ff 100%);
-  border: 0;
-  border-radius: 6px;
-  box-shadow:
-    0 12px 34px -16px rgba(95, 227, 208, 0.75),
-    0 0 0 1px rgba(255, 255, 255, 0.16) inset;
-  transition: filter 0.18s ease, box-shadow 0.18s ease;
+  color: #ffffff;
+  background: #111111;
+  border: 1px solid #111111;
+  border-radius: 2px;
 
   .btn-arrow {
     transition: transform 0.18s ease;
   }
 
   &:hover {
-    filter: brightness(1.06);
-    box-shadow:
-      0 14px 40px -14px rgba(95, 227, 208, 0.85),
-      0 0 0 1px rgba(255, 255, 255, 0.2) inset;
+    background: #333333;
+    border-color: #333333;
 
     .btn-arrow {
       transform: translateX(3px);
@@ -1449,7 +930,8 @@ async function onSubmit() {
   }
 
   &:active {
-    filter: brightness(0.97);
+    background: #000000;
+    border-color: #000000;
   }
 }
 
@@ -1459,11 +941,10 @@ async function onSubmit() {
   align-items: center;
   gap: 12px;
   margin: 20px 0 16px;
-  font-family: var(--mono);
-  font-size: 9.5px;
+  font-size: 10px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--faint);
+  color: var(--muted);
 
   &::before,
   &::after {
@@ -1484,28 +965,23 @@ async function onSubmit() {
   height: 42px;
   font-size: 13px;
   font-weight: 500;
-  color: var(--text-soft);
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  transition: all 0.18s ease;
+  color: var(--text);
+  background: #ffffff;
+  border: 1px solid #111111;
+  border-radius: 2px;
 
   &:hover {
-    color: var(--text);
-    background: rgba(110, 231, 255, 0.06);
-    border-color: var(--line-strong);
+    background: var(--surface);
   }
 }
 
 .sso-btn {
-  color: #b7ecff;
-  background: rgba(107, 184, 255, 0.08);
-  border-color: rgba(107, 184, 255, 0.3);
+  color: var(--text);
+  background: #ffffff;
+  border-color: #111111;
 
   &:hover {
-    color: #e7f8ff;
-    background: rgba(107, 184, 255, 0.14);
-    border-color: rgba(107, 184, 255, 0.55);
+    background: var(--surface);
   }
 }
 
@@ -1522,10 +998,6 @@ async function onSubmit() {
   .el-icon {
     flex-shrink: 0;
   }
-
-  &.ldap {
-    color: #9fe8dd;
-  }
 }
 
 /* 面板底栏 */
@@ -1536,10 +1008,9 @@ async function onSubmit() {
   gap: 6px;
   padding-top: 18px;
   margin-top: 26px;
-  font-family: var(--mono);
-  font-size: 9.5px;
+  font-size: 10px;
   letter-spacing: 0.14em;
-  color: var(--faint);
+  color: var(--muted);
   border-top: 1px solid var(--line);
 }
 
@@ -1555,46 +1026,16 @@ async function onSubmit() {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-family: var(--mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.16em;
-  color: var(--faint);
+  color: var(--muted);
 }
 
 /* =========================================================
    响应式
    ========================================================= */
-/* 宽度不足时收起中部示意，回到「叙述 + 面板」布局 */
-@media (width <= 1280px) {
-  .login-main {
-    grid-template-columns: minmax(0, 1fr) 408px;
-    gap: clamp(56px, 6vw, 120px);
-  }
-
-  .viz {
-    display: none;
-  }
-}
-
-@media (width <= 1080px) {
-  .login-main {
-    grid-template-columns: minmax(0, 1fr) 390px;
-    gap: 56px;
-  }
-
-  .intro h1 {
-    font-size: 40px;
-  }
-
-  .orbits {
-    right: -320px;
-    opacity: 0.6;
-  }
-}
-
 @media (width <= 900px) {
   .login-page {
-    align-items: center;
     justify-content: flex-start;
     height: auto;
     min-height: 100dvh;
@@ -1606,11 +1047,6 @@ async function onSubmit() {
     grid-template-columns: 1fr;
     gap: 36px;
     width: min(520px, 100%);
-  }
-
-  .intro {
-    max-width: none;
-    justify-self: stretch;
   }
 
   .intro h1 {
@@ -1628,21 +1064,8 @@ async function onSubmit() {
     line-height: 1.85;
   }
 
-  .facts,
-  .intro-meta {
-    display: none;
-  }
-
   .site-head {
     padding: 22px 28px;
-  }
-
-  .head-meta {
-    font-size: 8.5px;
-  }
-
-  .orbits {
-    display: none;
   }
 
   .page-foot {
@@ -1668,7 +1091,7 @@ async function onSubmit() {
   }
 
   .brand-word {
-    font-size: 16.5px;
+    font-size: 18px;
   }
 
   .head-divider,
@@ -1685,11 +1108,6 @@ async function onSubmit() {
     padding: 26px 20px 20px;
   }
 
-  .panel::before {
-    right: 20px;
-    left: 20px;
-  }
-
   .options-row {
     align-items: flex-start;
     flex-direction: column;
@@ -1702,125 +1120,6 @@ async function onSubmit() {
 
   .page-foot {
     margin-top: 24px;
-  }
-}
-
-/* 小屏高度：压缩留白，必要时允许滚动 */
-@media (height <= 780px) and (min-width: 901px) {
-  .login-page {
-    padding-top: 92px;
-    padding-bottom: 58px;
-  }
-
-  .intro h1 {
-    margin-bottom: 18px;
-    font-size: 40px;
-  }
-
-  .lead {
-    margin-bottom: 24px;
-    line-height: 1.8;
-  }
-
-  .facts li {
-    padding: 11px 12px;
-  }
-
-  .intro-meta {
-    margin-top: 16px;
-  }
-
-  .panel {
-    padding: 30px 30px 24px;
-  }
-
-  .panel-head {
-    margin-bottom: 22px;
-  }
-}
-
-@media (height <= 700px) {
-  .login-page {
-    padding-top: 72px;
-    padding-bottom: 30px;
-    overflow-y: hidden;
-  }
-
-  .kicker {
-    margin-bottom: 14px;
-  }
-
-  .intro h1 {
-    margin-bottom: 12px;
-    font-size: 32px;
-    line-height: 1.24;
-  }
-
-  .lead {
-    margin-bottom: 18px;
-    font-size: 12.5px;
-    line-height: 1.7;
-  }
-
-  .facts li {
-    padding: 9px 10px;
-  }
-
-  .fact-body b {
-    font-size: 12.5px;
-  }
-
-  .fact-body p {
-    font-size: 10.5px;
-    line-height: 1.5;
-  }
-
-  .intro-meta {
-    display: none;
-  }
-
-  .page-foot {
-    bottom: 12px;
-  }
-}
-
-/* 极矮桌面窗口：进一步压缩，保持不滚动 */
-@media (height <= 580px) {
-  .login-page {
-    padding-top: 66px;
-    padding-bottom: 20px;
-  }
-
-  .intro h1 {
-    font-size: 28px;
-  }
-
-  .lead {
-    display: none;
-  }
-
-  .facts li {
-    padding: 7px 9px;
-  }
-
-  .fact-body p {
-    display: none;
-  }
-}
-
-/* 尊重系统的减少动效设置 */
-@media (prefers-reduced-motion: reduce) {
-  .orbit,
-  .scanline,
-  .status-dot,
-  .login-main,
-  .form-panel,
-  .viz-pulse {
-    animation: none;
-  }
-
-  .viz-dot {
-    display: none;
   }
 }
 </style>

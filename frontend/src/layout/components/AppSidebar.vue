@@ -351,7 +351,7 @@ function fmtDate(iso?: string): string {
     height: 32px;
     overflow: hidden;
     background: #08111b;
-    border-radius: 9px;
+    border-radius: 2px;
     box-shadow: 0 4px 12px rgba(8, 17, 27, 0.22);
     flex-shrink: 0;
 
@@ -418,15 +418,15 @@ function fmtDate(iso?: string): string {
   color: #fff;
   letter-spacing: 0.3px;
   cursor: pointer;
-  background: linear-gradient(135deg, #7c6cff 0%, #5b4cf0 100%);
+  background: #111111;
   border: 0;
   border-radius: 9px;
-  box-shadow: 0 6px 14px -8px rgb(91 76 240 / 70%);
+  box-shadow: 0 6px 14px -8px rgb(17 17 17 / 70%);
   transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
 
   &:hover {
     filter: brightness(1.06);
-    box-shadow: 0 8px 18px -8px rgb(91 76 240 / 80%);
+    box-shadow: 0 8px 18px -8px rgb(17 17 17 / 80%);
     transform: translateY(-1px);
   }
 
@@ -539,7 +539,7 @@ function fmtDate(iso?: string): string {
     bottom: 10px;
     left: 4px;
     width: 1px;
-    background: linear-gradient(180deg, var(--app-border) 0%, transparent 100%);
+    background: #111111;
   }
 }
 
@@ -712,24 +712,20 @@ function fmtDate(iso?: string): string {
     padding: 5px 12px;
     font-size: 11px;
     font-weight: 600;
-    color: #4c6ef5;
+    color: #111111;
     letter-spacing: 0.4px;
     white-space: nowrap;
     cursor: default;
     user-select: none;
-    background: linear-gradient(135deg, rgb(93 135 255 / 14%) 0%, rgb(124 92 255 / 10%) 100%);
-    border: 1px solid rgb(93 135 255 / 20%);
-    border-radius: 10px;
-    box-shadow:
-      0 1px 2px rgb(93 135 255 / 10%),
-      inset 0 1px 0 rgb(255 255 255 / 60%);
+    background: #f7f7f4;
+    border: 1px solid var(--app-border);
+    border-radius: 2px;
+    box-shadow: none;
     transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
 
     &:hover {
-      border-color: rgb(93 135 255 / 42%);
-      box-shadow:
-        0 4px 12px rgb(93 135 255 / 16%),
-        inset 0 1px 0 rgb(255 255 255 / 70%);
+      border-color: #111111;
+      box-shadow: none;
       transform: translateY(-1px);
     }
 

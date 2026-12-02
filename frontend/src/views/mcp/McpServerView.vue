@@ -315,7 +315,7 @@ onMounted(async () => {
   min-height: 100%;
   padding: 20px;
   overflow: hidden;
-  background: linear-gradient(135deg, #f8fafc 0%, #f0f9ff 50%, #faf5ff 100%);
+  background: #111111;
   display: flex;
   flex-direction: column;
   gap: 16px;
@@ -334,7 +334,7 @@ onMounted(async () => {
     left: 8%;
     width: 420px;
     height: 420px;
-    background: radial-gradient(circle, rgb(56 189 248 / 12%), transparent 65%);
+    background: #111111;
   }
 
   &::after {
@@ -342,7 +342,7 @@ onMounted(async () => {
     bottom: -140px;
     width: 460px;
     height: 460px;
-    background: radial-gradient(circle, rgb(124 92 252 / 12%), transparent 65%);
+    background: #111111;
   }
 }
 
@@ -352,7 +352,6 @@ onMounted(async () => {
   // 页面为 flex 纵向布局：禁止卡片被压缩裁剪内容
   flex-shrink: 0;
   background: rgb(255 255 255 / 88%);
-  backdrop-filter: blur(12px);
   border: 1px solid rgb(148 163 184 / 15%);
   border-radius: 16px;
   box-shadow: 0 4px 24px rgb(15 23 42 / 5%);
@@ -370,7 +369,7 @@ onMounted(async () => {
     width: 280px;
     height: 280px;
     content: '';
-    background: radial-gradient(circle, rgb(99 102 241 / 14%), transparent 65%);
+    background: #111111;
     pointer-events: none;
   }
 
@@ -391,12 +390,12 @@ onMounted(async () => {
     width: 46px;
     height: 46px;
     border-radius: 13px;
-    background: linear-gradient(135deg, #0ea5e9 0%, #6366f1 100%);
+    background: #111111;
     display: flex;
     align-items: center;
     justify-content: center;
     color: #fff;
-    box-shadow: 0 6px 16px rgb(99 102 241 / 30%);
+    box-shadow: 0 6px 16px rgb(17 17 17 / 30%);
     flex-shrink: 0;
   }
 
@@ -442,8 +441,8 @@ onMounted(async () => {
   gap: 10px;
   margin-top: 18px;
   padding: 12px 14px;
-  background: linear-gradient(135deg, rgb(93 135 255 / 5%), rgb(124 92 252 / 5%));
-  border: 1px solid rgb(93 135 255 / 14%);
+  background: #111111;
+  border: 1px solid rgb(17 17 17 / 14%);
   border-radius: 12px;
 
   .flow-node {
@@ -460,12 +459,12 @@ onMounted(async () => {
     transition: all 0.2s;
 
     &:hover {
-      border-color: rgb(93 135 255 / 40%);
-      box-shadow: 0 4px 12px rgb(93 135 255 / 12%);
+      border-color: rgb(17 17 17 / 40%);
+      box-shadow: 0 4px 12px rgb(17 17 17 / 12%);
     }
 
     &.accent .fn-icon {
-      background: linear-gradient(135deg, #7c5cfc 0%, #5d87ff 100%);
+      background: #111111;
     }
   }
 
@@ -476,7 +475,7 @@ onMounted(async () => {
     width: 30px;
     height: 30px;
     color: #fff;
-    background: linear-gradient(135deg, #38bdf8 0%, #6366f1 100%);
+    background: #111111;
     border-radius: 8px;
     flex-shrink: 0;
   }
@@ -549,8 +548,8 @@ onMounted(async () => {
   }
 
   &.checking {
-    color: #0369a1;
-    background: rgb(14 165 233 / 10%);
+    color: #111111;
+    background: rgb(17 17 17 / 10%);
   }
 }
 
@@ -567,16 +566,16 @@ onMounted(async () => {
 
 .test-btn {
   border: none;
-  background: linear-gradient(135deg, #5d87ff 0%, #7c5cfc 100%);
-  box-shadow: 0 4px 12px rgb(93 135 255 / 30%);
+  background: #111111;
+  box-shadow: 0 4px 12px rgb(17 17 17 / 30%);
   transition: all 0.2s;
   flex-shrink: 0;
 
   &:hover,
   &:focus {
-    background: linear-gradient(135deg, #4f77f0 0%, #6d4df0 100%);
+    background: #111111;
     transform: translateY(-1px);
-    box-shadow: 0 6px 16px rgb(93 135 255 / 40%);
+    box-shadow: 0 6px 16px rgb(17 17 17 / 40%);
   }
 }
 
@@ -652,7 +651,7 @@ onMounted(async () => {
       width: 4px;
       height: 15px;
       content: '';
-      background: linear-gradient(180deg, #38bdf8 0%, #6366f1 100%);
+      background: #111111;
       border-radius: 2px;
     }
   }
@@ -665,8 +664,8 @@ onMounted(async () => {
   .count-badge {
     padding: 2px 10px;
     font-size: 12px;
-    color: #4f46e5;
-    background: rgb(93 135 255 / 10%);
+    color: #111111;
+    background: rgb(17 17 17 / 10%);
     border-radius: 999px;
   }
 }
@@ -676,18 +675,18 @@ onMounted(async () => {
   align-items: center;
   gap: 10px;
   padding: 12px 14px;
-  background: linear-gradient(135deg, rgb(93 135 255 / 6%), rgb(124 92 252 / 6%));
-  border: 1px solid rgb(93 135 255 / 18%);
+  background: #111111;
+  border: 1px solid rgb(17 17 17 / 18%);
   border-radius: 12px;
   transition: all 0.2s;
 
   &:hover {
-    border-color: rgb(93 135 255 / 40%);
-    box-shadow: 0 4px 14px rgb(93 135 255 / 10%);
+    border-color: rgb(17 17 17 / 40%);
+    box-shadow: 0 4px 14px rgb(17 17 17 / 10%);
   }
 
   .url-icon {
-    color: #5d87ff;
+    color: #111111;
     flex-shrink: 0;
   }
 
@@ -702,11 +701,11 @@ onMounted(async () => {
   .copy-btn {
     flex-shrink: 0;
     border: none;
-    background: linear-gradient(135deg, #5d87ff 0%, #7c5cfc 100%);
+    background: #111111;
 
     &:hover,
     &:focus {
-      background: linear-gradient(135deg, #4f77f0 0%, #6d4df0 100%);
+      background: #111111;
     }
   }
 }
@@ -758,7 +757,7 @@ onMounted(async () => {
     font-size: 12.5px;
     line-height: 1.7;
     color: #e2e8f0;
-    background: linear-gradient(180deg, #111827 0%, #0f172a 100%);
+    background: #111111;
     overflow-x: auto;
   }
 }
@@ -800,14 +799,14 @@ onMounted(async () => {
     left: 0;
     height: 2px;
     content: '';
-    background: linear-gradient(90deg, #38bdf8 0%, #6366f1 100%);
+    background: #111111;
     opacity: 0;
     transition: opacity 0.2s;
   }
 
   &:hover {
-    border-color: #5d87ff;
-    box-shadow: 0 4px 14px rgb(93 135 255 / 12%);
+    border-color: #111111;
+    box-shadow: 0 4px 14px rgb(17 17 17 / 12%);
     transform: translateY(-2px);
 
     &::before {
@@ -828,7 +827,7 @@ onMounted(async () => {
     width: 24px;
     height: 24px;
     color: #fff;
-    background: linear-gradient(135deg, #38bdf8 0%, #6366f1 100%);
+    background: #111111;
     border-radius: 7px;
     flex-shrink: 0;
   }
@@ -861,7 +860,7 @@ onMounted(async () => {
     border-radius: 6px;
 
     &.required {
-      color: #1d4ed8;
+      color: #111111;
       background: rgb(59 130 246 / 10%);
     }
 

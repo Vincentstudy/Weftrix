@@ -803,7 +803,7 @@ async function savePassword() {
   padding: 1px 7px;
   font-size: 10px;
   color: #a15c0a;
-  background: rgb(245 158 11 / 14%);
+  background: rgb(247 247 244 / 14%);
   border-radius: 999px;
 }
 
@@ -845,7 +845,7 @@ async function savePassword() {
   font-size: 11.5px;
   font-weight: 600;
   color: #fff;
-  background: linear-gradient(135deg, var(--app-primary), #7c5cfc);
+  background: #111111;
   border-radius: 50%;
 }
 
@@ -1098,7 +1098,7 @@ async function savePassword() {
   width: 34px;
   height: 34px;
   color: #fff;
-  background: linear-gradient(135deg, var(--app-primary), #7c5cfc);
+  background: #111111;
   border-radius: 10px;
 }
 
@@ -1175,7 +1175,7 @@ async function savePassword() {
 .role-dialog .el-dialog__header {
   padding: 16px 24px;
   margin: 0;
-  background: linear-gradient(180deg, var(--app-surface), var(--app-surface-soft));
+  background: #111111;
   border-bottom: 1px solid var(--app-border);
 }
 

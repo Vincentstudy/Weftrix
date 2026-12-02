@@ -381,8 +381,8 @@ onMounted(() => {
   gap: 12px;
   padding: 14px 16px 16px;
   margin-bottom: 16px;
-  background: linear-gradient(135deg, rgb(93 135 255 / 8%), rgb(124 92 252 / 5%));
-  border: 1px solid rgb(93 135 255 / 22%);
+  background: #111111;
+  border: 1px solid rgb(17 17 17 / 22%);
   border-radius: 12px;
 
   .hub-head {
@@ -398,9 +398,9 @@ onMounted(() => {
     width: 34px;
     height: 34px;
     color: #fff;
-    background: linear-gradient(135deg, #5d87ff, #7c5cfc);
+    background: #111111;
     border-radius: 9px;
-    box-shadow: 0 5px 14px rgb(93 135 255 / 28%);
+    box-shadow: 0 5px 14px rgb(17 17 17 / 28%);
   }
 
   .hub-head-text {
@@ -426,7 +426,7 @@ onMounted(() => {
     font-size: 11px;
     color: var(--app-primary);
     background: var(--app-primary-softer);
-    border: 1px solid rgb(93 135 255 / 28%);
+    border: 1px solid rgb(17 17 17 / 28%);
     border-radius: 999px;
   }
 

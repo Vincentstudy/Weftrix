@@ -1056,8 +1056,8 @@ function formatDuration(ms: number | null | undefined): string {
   border-radius: 999px;
 
   &.model {
-    color: #5b4cf0;
-    background: rgb(91 76 240 / 10%);
+    color: #111111;
+    background: rgb(17 17 17 / 10%);
   }
 
   &.template {
@@ -1067,7 +1067,7 @@ function formatDuration(ms: number | null | undefined): string {
 
   &.fast {
     color: #b45309;
-    background: rgb(245 158 11 / 12%);
+    background: rgb(247 247 244 / 12%);
   }
 }
 
@@ -1096,7 +1096,7 @@ function formatDuration(ms: number | null | undefined): string {
   color: #b45309;
   text-overflow: ellipsis;
   white-space: nowrap;
-  background: rgb(245 158 11 / 10%);
+  background: rgb(247 247 244 / 10%);
   border-radius: 999px;
 }
 
@@ -1198,7 +1198,7 @@ function formatDuration(ms: number | null | undefined): string {
 
   &.warn {
     color: #b45309;
-    background: rgb(245 158 11 / 12%);
+    background: rgb(247 247 244 / 12%);
   }
 
   &.gate {

@@ -511,7 +511,7 @@ onMounted(() => {
     width: 90px;
     height: 90px;
     content: '';
-    background: radial-gradient(circle, currentColor 0%, transparent 70%);
+    background: #111111;
     opacity: 0.1;
   }
 
@@ -563,18 +563,18 @@ onMounted(() => {
 }
 
 .stat-card--blue {
-  color: #3b82f6;
+  color: #111111;
 
   .stat-icon {
-    background: linear-gradient(135deg, #3b82f6, #6366f1);
+    background: #111111;
   }
 }
 
 .stat-card--violet {
-  color: #8b5cf6;
+  color: #111111;
 
   .stat-icon {
-    background: linear-gradient(135deg, #8b5cf6, #d946ef);
+    background: #111111;
   }
 }
 
@@ -582,7 +582,7 @@ onMounted(() => {
   color: #f43f5e;
 
   .stat-icon {
-    background: linear-gradient(135deg, #fb7185, #ef4444);
+    background: #dc2626;
   }
 }
 
@@ -590,7 +590,7 @@ onMounted(() => {
   color: #64748b;
 
   .stat-icon {
-    background: linear-gradient(135deg, #64748b, #94a3b8);
+    background: #111111;
   }
 }
 
@@ -733,7 +733,7 @@ onMounted(() => {
   font-size: 11px;
   font-weight: 600;
   color: #fff;
-  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  background: #111111;
   border-radius: 50%;
 }
 
@@ -757,21 +757,21 @@ onMounted(() => {
 }
 
 .tone-violet {
-  color: #7c3aed;
-  background: rgb(139 92 246 / 12%);
-  border-color: rgb(139 92 246 / 25%);
+  color: #111111;
+  background: rgb(17 17 17 / 12%);
+  border-color: rgb(17 17 17 / 25%);
 }
 
 .tone-blue {
-  color: #2563eb;
+  color: #111111;
   background: rgb(59 130 246 / 12%);
   border-color: rgb(59 130 246 / 25%);
 }
 
 .tone-indigo {
-  color: #4f46e5;
-  background: rgb(99 102 241 / 12%);
-  border-color: rgb(99 102 241 / 25%);
+  color: #111111;
+  background: rgb(17 17 17 / 12%);
+  border-color: rgb(17 17 17 / 25%);
 }
 
 .tone-purple {
@@ -794,8 +794,8 @@ onMounted(() => {
 
 .tone-amber {
   color: #b45309;
-  background: rgb(245 158 11 / 14%);
-  border-color: rgb(245 158 11 / 28%);
+  background: rgb(247 247 244 / 14%);
+  border-color: rgb(247 247 244 / 28%);
 }
 
 .tone-orange {
@@ -840,7 +840,7 @@ onMounted(() => {
 }
 
 .method-get {
-  color: #2563eb;
+  color: #111111;
   background: rgb(59 130 246 / 14%);
 }
 
@@ -851,7 +851,7 @@ onMounted(() => {
 
 .method-put {
   color: #b45309;
-  background: rgb(245 158 11 / 16%);
+  background: rgb(247 247 244 / 16%);
 }
 
 .method-patch {

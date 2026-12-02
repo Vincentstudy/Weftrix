@@ -348,8 +348,8 @@ const ACCESS_MODES = [
     label: '工作区内修改',
     desc: '允许常规操作，删除 / 执行 / 重启等高危操作被拦截',
     icon: FolderOpened,
-    color: '#5d87ff',
-    bg: 'rgb(93 135 255 / 12%)'
+    color: '#111111',
+    bg: 'rgb(17 17 17 / 12%)'
   },
   {
     value: 'full' as AccessMode,
@@ -357,7 +357,7 @@ const ACCESS_MODES = [
     desc: '不做限制，可调用全部已启用的 MCP 与插件工具',
     icon: Unlock,
     color: '#f56c6c',
-    bg: 'rgb(245 108 108 / 12%)'
+    bg: 'rgb(247 247 244 / 12%)'
   }
 ]
 
@@ -698,8 +698,8 @@ async function handleSend() {
   transition: border-color 0.2s, box-shadow 0.2s;
 
   &.focused {
-    border-color: rgb(14 165 233 / 55%);
-    box-shadow: 0 0 0 4px rgb(14 165 233 / 10%), 0 4px 16px rgb(15 23 42 / 6%);
+    border-color: rgb(17 17 17 / 55%);
+    box-shadow: 0 0 0 4px rgb(17 17 17 / 10%), 0 4px 16px rgb(15 23 42 / 6%);
   }
 }
 
@@ -749,7 +749,7 @@ async function handleSend() {
   transition: all 0.2s;
 
   &:hover {
-    color: #0284c7;
+    color: #111111;
     background: #f1f5f9;
   }
 }
@@ -793,8 +793,8 @@ async function handleSend() {
 
     &.active {
       color: #fff;
-      background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
-      box-shadow: 0 1px 4px rgb(99 102 241 / 32%);
+      background: #111111;
+      box-shadow: 0 1px 4px rgb(17 17 17 / 32%);
     }
   }
 }
@@ -883,14 +883,14 @@ async function handleSend() {
 
   &.mode-workspace {
     color: var(--app-primary);
-    border-color: rgb(93 135 255 / 40%);
+    border-color: rgb(17 17 17 / 40%);
     background: var(--app-primary-softer);
   }
 
   &.mode-full {
     color: #e04b4b;
-    border-color: rgb(245 108 108 / 42%);
-    background: rgb(245 108 108 / 10%);
+    border-color: rgb(247 247 244 / 42%);
+    background: rgb(247 247 244 / 10%);
   }
 }
 
@@ -933,7 +933,7 @@ async function handleSend() {
 
     &.active {
       background: var(--app-primary-softer);
-      border-color: rgb(93 135 255 / 30%);
+      border-color: rgb(17 17 17 / 30%);
     }
   }
 
@@ -1011,7 +1011,7 @@ async function handleSend() {
   line-height: 1.5;
   color: #1665c0;
   background: rgb(64 158 255 / 8%);
-  border-left: 2px solid #409eff;
+  border-left: 2px solid #111111;
   border-radius: 4px;
 
   .el-icon {
@@ -1021,7 +1021,7 @@ async function handleSend() {
 
   &.warn {
     color: #b45309;
-    background: rgb(245 158 11 / 10%);
+    background: rgb(247 247 244 / 10%);
     border-left-color: #f59e0b;
   }
 }
@@ -1034,15 +1034,15 @@ async function handleSend() {
   font-size: 13px;
   color: #fff;
   cursor: pointer;
-  background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%);
+  background: #111111;
   border: none;
   border-radius: 10px;
-  box-shadow: 0 2px 8px rgb(14 165 233 / 25%);
+  box-shadow: 0 2px 8px rgb(17 17 17 / 25%);
   transition: all 0.2s;
 
   /* 停止态：醒目的红色，给用户强烈视觉提示「正在执行可中断」 */
   &.stop-btn {
-    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+    background: #dc2626;
     box-shadow: 0 2px 10px rgb(220 38 38 / 30%);
     animation: pulse-stop 1.4s ease-in-out infinite;
 
@@ -1056,7 +1056,7 @@ async function handleSend() {
   }
 
   &:not(:disabled):hover {
-    box-shadow: 0 4px 14px rgb(14 165 233 / 35%);
+    box-shadow: 0 4px 14px rgb(17 17 17 / 35%);
     transform: translateY(-1px);
   }
 
@@ -1105,9 +1105,9 @@ async function handleSend() {
     height: 44px;
     font-size: 22px;
     color: #f56c6c;
-    background: linear-gradient(135deg, rgb(245 108 108 / 24%), rgb(245 108 108 / 8%));
+    background: #111111;
     border-radius: 13px;
-    box-shadow: inset 0 0 0 1px rgb(245 108 108 / 26%);
+    box-shadow: inset 0 0 0 1px rgb(247 247 244 / 26%);
   }
 
   .fa-copy {
@@ -1135,8 +1135,8 @@ async function handleSend() {
     padding: 12px 14px;
     margin: 16px 0 0;
     list-style: none;
-    background: rgb(245 108 108 / 6%);
-    border: 1px solid rgb(245 108 108 / 16%);
+    background: rgb(247 247 244 / 6%);
+    border: 1px solid rgb(247 247 244 / 16%);
     border-radius: 12px;
 
     li {
@@ -1178,9 +1178,9 @@ async function handleSend() {
     }
 
     .el-button--danger {
-      background: linear-gradient(135deg, #f56c6c, #e04848);
+      background: #dc2626;
       border: none;
-      box-shadow: 0 6px 16px rgb(245 108 108 / 28%);
+      box-shadow: 0 6px 16px rgb(247 247 244 / 28%);
     }
   }
 }

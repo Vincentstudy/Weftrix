@@ -814,8 +814,8 @@ async function installMarket(p: MarketPlugin) {
         ElMessageBox.alert(
           `<div style="line-height:1.75;font-size:13px;color:#334155">
             <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px">
-              <div style="width:34px;height:34px;border-radius:9px;background:rgb(91 76 240 / 12%);display:flex;align-items:center;justify-content:center;flex-shrink:0">
-                <svg width="18" height="18" viewBox="0 0 1024 1024" fill="#5b4cf0"><path d="M512 64a448 448 0 1 0 0 896 448 448 0 0 0 0-896zm0 64a384 384 0 1 1 0 768 384 384 0 0 1 0-768zm-32 192v64h64v-64h-64zm0 128v320h64V448h-64z"/></svg>
+              <div style="width:34px;height:34px;border-radius:9px;background:rgb(17 17 17 / 12%);display:flex;align-items:center;justify-content:center;flex-shrink:0">
+                <svg width="18" height="18" viewBox="0 0 1024 1024" fill="#111111"><path d="M512 64a448 448 0 1 0 0 896 448 448 0 0 0 0-896zm0 64a384 384 0 1 1 0 768 384 384 0 0 1 0-768zm-32 192v64h64v-64h-64zm0 128v320h64V448h-64z"/></svg>
               </div>
               <div>
                 <div style="font-weight:600;color:#0f172a;font-size:13.5px">插件已安装，仅在官方 Web GUI 生效</div>
@@ -1072,7 +1072,7 @@ onMounted(async () => {
   padding: 20px;
   overflow-y: auto;
   overflow-x: hidden;
-  background: linear-gradient(135deg, #f8fafc 0%, #f0f9ff 50%, #faf5ff 100%);
+  background: #111111;
   display: flex;
   flex-direction: column;
   gap: 16px;
@@ -1090,7 +1090,7 @@ onMounted(async () => {
     left: 6%;
     width: 420px;
     height: 420px;
-    background: radial-gradient(circle, rgb(56 189 248 / 12%), transparent 65%);
+    background: #111111;
   }
 
   &::after {
@@ -1098,7 +1098,7 @@ onMounted(async () => {
     bottom: -160px;
     width: 480px;
     height: 480px;
-    background: radial-gradient(circle, rgb(124 92 252 / 12%), transparent 65%);
+    background: #111111;
   }
 }
 
@@ -1107,7 +1107,6 @@ onMounted(async () => {
   z-index: 1;
   flex-shrink: 0;
   background: rgb(255 255 255 / 88%);
-  backdrop-filter: blur(12px);
   border: 1px solid rgb(148 163 184 / 15%);
   border-radius: 16px;
   box-shadow: 0 4px 24px rgb(15 23 42 / 5%);
@@ -1124,7 +1123,7 @@ onMounted(async () => {
     width: 280px;
     height: 280px;
     content: '';
-    background: radial-gradient(circle, rgb(99 102 241 / 14%), transparent 65%);
+    background: #111111;
     pointer-events: none;
   }
 
@@ -1147,12 +1146,12 @@ onMounted(async () => {
     width: 46px;
     height: 46px;
     border-radius: 13px;
-    background: linear-gradient(135deg, #0ea5e9 0%, #6366f1 100%);
+    background: #111111;
     display: flex;
     align-items: center;
     justify-content: center;
     color: #fff;
-    box-shadow: 0 6px 16px rgb(99 102 241 / 30%);
+    box-shadow: 0 6px 16px rgb(17 17 17 / 30%);
     flex-shrink: 0;
   }
 
@@ -1201,8 +1200,8 @@ onMounted(async () => {
   gap: 10px;
   margin-top: 18px;
   padding: 12px 14px;
-  background: linear-gradient(135deg, rgb(93 135 255 / 5%), rgb(124 92 252 / 5%));
-  border: 1px solid rgb(93 135 255 / 14%);
+  background: #111111;
+  border: 1px solid rgb(17 17 17 / 14%);
   border-radius: 12px;
 
   .flow-node {
@@ -1219,12 +1218,12 @@ onMounted(async () => {
     transition: all 0.2s;
 
     &:hover {
-      border-color: rgb(93 135 255 / 40%);
-      box-shadow: 0 4px 12px rgb(93 135 255 / 12%);
+      border-color: rgb(17 17 17 / 40%);
+      box-shadow: 0 4px 12px rgb(17 17 17 / 12%);
     }
 
     &.accent .fn-icon {
-      background: linear-gradient(135deg, #7c5cfc 0%, #5d87ff 100%);
+      background: #111111;
     }
   }
 
@@ -1235,7 +1234,7 @@ onMounted(async () => {
     width: 30px;
     height: 30px;
     color: #fff;
-    background: linear-gradient(135deg, #38bdf8 0%, #6366f1 100%);
+    background: #111111;
     border-radius: 8px;
     flex-shrink: 0;
   }
@@ -1310,7 +1309,7 @@ onMounted(async () => {
     &.active {
       color: var(--app-primary);
       background: var(--app-primary-soft);
-      box-shadow: inset 0 0 0 1px rgb(93 135 255 / 22%);
+      box-shadow: inset 0 0 0 1px rgb(17 17 17 / 22%);
     }
   }
 
@@ -1384,8 +1383,8 @@ onMounted(async () => {
   transition: all 0.2s;
 
   &:hover {
-    border-color: rgb(93 135 255 / 45%);
-    box-shadow: 0 8px 24px rgb(93 135 255 / 14%);
+    border-color: rgb(17 17 17 / 45%);
+    box-shadow: 0 8px 24px rgb(17 17 17 / 14%);
     transform: translateY(-2px);
   }
 
@@ -1489,13 +1488,13 @@ onMounted(async () => {
   transition: all 0.18s ease;
 
   &:hover {
-    border-color: rgb(99 102 241 / 45%);
+    border-color: rgb(17 17 17 / 45%);
   }
 
   &.on {
     color: var(--app-text-1);
-    background: rgb(99 102 241 / 10%);
-    border-color: rgb(99 102 241 / 55%);
+    background: rgb(17 17 17 / 10%);
+    border-color: rgb(17 17 17 / 55%);
   }
 
   .origin-dot {
@@ -1506,7 +1505,7 @@ onMounted(async () => {
   }
 
   &.builtin .origin-dot {
-    background: #6366f1;
+    background: #111111;
   }
 
   .origin-count {
@@ -1592,7 +1591,7 @@ onMounted(async () => {
   transition: all 0.18s ease;
 
   &:hover {
-    border-color: rgb(99 102 241 / 45%);
+    border-color: rgb(17 17 17 / 45%);
   }
 
   .eff-dot {
@@ -1624,11 +1623,11 @@ onMounted(async () => {
     }
   }
 
-  &.all.on { background: linear-gradient(135deg, #6366f1, #8b5cf6); }
-  &.ready.on { background: linear-gradient(135deg, #16a34a, #22c55e); }
-  &.sdk.on { background: linear-gradient(135deg, #d97706, #f59e0b); }
-  &.gui.on { background: linear-gradient(135deg, #64748b, #94a3b8); }
-  &.duplicate.on { background: linear-gradient(135deg, #9f1239, #e11d48); }
+  &.all.on { background: #111111; }
+  &.ready.on { background: #111111; }
+  &.sdk.on { background: #111111; }
+  &.gui.on { background: #111111; }
+  &.duplicate.on { background: #111111; }
 }
 
 /* ---------- 已安装市场插件：有效性徽章 ---------- */
@@ -1651,8 +1650,8 @@ onMounted(async () => {
 
   &.sdk {
     color: #b45309;
-    background: rgb(245 158 11 / 12%);
-    border-color: rgb(245 158 11 / 32%);
+    background: rgb(247 247 244 / 12%);
+    border-color: rgb(247 247 244 / 32%);
   }
 
   &.gui {
@@ -1697,14 +1696,14 @@ onMounted(async () => {
     left: 0;
     height: 2px;
     content: '';
-    background: linear-gradient(90deg, #38bdf8 0%, #6366f1 100%);
+    background: #111111;
     opacity: 0;
     transition: opacity 0.2s;
   }
 
   &:hover {
-    border-color: rgb(93 135 255 / 45%);
-    box-shadow: 0 8px 24px rgb(93 135 255 / 14%);
+    border-color: rgb(17 17 17 / 45%);
+    box-shadow: 0 8px 24px rgb(17 17 17 / 14%);
     transform: translateY(-2px);
 
     &::before {
@@ -1737,14 +1736,14 @@ onMounted(async () => {
     width: 34px;
     height: 34px;
     color: #fff;
-    background: linear-gradient(135deg, #38bdf8 0%, #6366f1 100%);
+    background: #111111;
     border-radius: 9px;
     flex-shrink: 0;
-    box-shadow: 0 4px 10px rgb(99 102 241 / 22%);
+    box-shadow: 0 4px 10px rgb(17 17 17 / 22%);
 
     &.tool {
-      background: linear-gradient(135deg, #34d399 0%, #0ea5e9 100%);
-      box-shadow: 0 4px 10px rgb(14 165 233 / 22%);
+      background: #111111;
+      box-shadow: 0 4px 10px rgb(17 17 17 / 22%);
     }
   }
 
@@ -1817,9 +1816,9 @@ onMounted(async () => {
     gap: 4px;
     padding: 3px 9px;
     font-size: 11.5px;
-    color: #0369a1;
-    background: rgb(14 165 233 / 8%);
-    border: 1px solid rgb(14 165 233 / 18%);
+    color: #111111;
+    background: rgb(17 17 17 / 8%);
+    border: 1px solid rgb(17 17 17 / 18%);
     border-radius: 999px;
   }
 
@@ -1846,19 +1845,19 @@ onMounted(async () => {
   :deep(.el-upload-dragger) {
     padding: 26px 16px;
     border-radius: 12px;
-    border: 1.5px dashed rgb(93 135 255 / 35%);
-    background: linear-gradient(135deg, rgb(93 135 255 / 4%), rgb(124 92 252 / 4%));
+    border: 1.5px dashed rgb(17 17 17 / 35%);
+    background: #111111;
     transition: all 0.2s;
 
     &:hover {
-      border-color: #5d87ff;
-      background: rgb(93 135 255 / 8%);
+      border-color: #111111;
+      background: rgb(17 17 17 / 8%);
     }
   }
 
   .upload-icon {
     font-size: 38px;
-    color: #5d87ff;
+    color: #111111;
   }
 
   .upload-text {
@@ -1867,7 +1866,7 @@ onMounted(async () => {
     color: #475569;
 
     em {
-      color: #5d87ff;
+      color: #111111;
       font-style: normal;
       font-weight: 600;
     }
@@ -1888,8 +1887,8 @@ onMounted(async () => {
   padding: 9px 12px;
   font-size: 12.5px;
   color: #1e293b;
-  background: rgb(14 165 233 / 7%);
-  border: 1px solid rgb(14 165 233 / 18%);
+  background: rgb(17 17 17 / 7%);
+  border: 1px solid rgb(17 17 17 / 18%);
   border-radius: 10px;
 
   .fsize {
@@ -1925,8 +1924,8 @@ onMounted(async () => {
 
   code {
     padding: 0 3px;
-    color: #5d87ff;
-    background: rgb(93 135 255 / 8%);
+    color: #111111;
+    background: rgb(17 17 17 / 8%);
     border-radius: 3px;
   }
 }
@@ -1971,7 +1970,7 @@ onMounted(async () => {
       height: 12px;
       margin-right: 6px;
       content: '';
-      background: linear-gradient(180deg, #38bdf8 0%, #6366f1 100%);
+      background: #111111;
       border-radius: 2px;
       vertical-align: -1px;
     }
@@ -1993,7 +1992,7 @@ onMounted(async () => {
 
   .dt-name {
     font-size: 12px;
-    color: #0369a1;
+    color: #111111;
   }
 
   .dt-desc {
@@ -2027,8 +2026,8 @@ onMounted(async () => {
 
   &.result-block {
     margin-top: 8px;
-    background: rgb(14 165 233 / 5%);
-    border-color: rgb(14 165 233 / 18%);
+    background: rgb(17 17 17 / 5%);
+    border-color: rgb(17 17 17 / 18%);
   }
 
   &.result-block.error {

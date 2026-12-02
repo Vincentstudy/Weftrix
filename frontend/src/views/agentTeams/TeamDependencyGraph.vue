@@ -458,7 +458,7 @@ function truncate(value: string, max: number): string {
   }
 
   &.st-skipped rect {
-    fill: rgb(245 158 11 / 8%);
+    fill: rgb(247 247 244 / 8%);
     stroke: #f59e0b;
   }
 
